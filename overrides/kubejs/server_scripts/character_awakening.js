@@ -159,17 +159,29 @@ const CROWN_DEBUFFS = [
   'minecraft:blindness',
   'minecraft:darkness',
   'minecraft:mining_fatigue',
-  'minecraft:hunger'
+  'minecraft:hunger',
+  'minecraft:levitation',
+  'minecraft:nausea',
+  'minecraft:unluck',
+  'minecraft:bad_omen'
 ]
 
-function applyCrownGodMode(player) {
-  player.persistentData.putBoolean('ash_crown_godmode', true)
-  player.tags.add('ash_crown_godmode')
+// 主背包 / 主手 / 副手是否持有指定物品（KubeJS 的 inventory 不包含副手）
+function hasItemInInventoryOrHand(player, itemId) {
+  return player.inventory.count(itemId) > 0 || player.isHoldingInAnyHand(itemId)
+}
 
+function applyCrownAttributes(player) {
   for (let i = 0; i < CROWN_GOD_ATTRIBUTES.length; i++) {
     let entry = CROWN_GOD_ATTRIBUTES[i]
     player.modifyAttribute(entry.attr, entry.key, entry.val, entry.op)
   }
+}
+
+function applyCrownGodMode(player) {
+  player.persistentData.putBoolean('ash_crown_godmode', true)
+  player.tags.add('ash_crown_godmode')
+  applyCrownAttributes(player)
 
   if (!player.isCreative() && !player.isSpectator()) {
     player.abilities.mayfly = true
@@ -196,24 +208,24 @@ function revokeCrownGodMode(player, server, withSlowFall) {
   }
 }
 
-// 通用圣印防丢失兜底：未选角色且背包缺失圣印时自动补发 1 枚，避免丢弃/死亡遗失后卡住觉醒
-function ensureAwakeningSigilIfMissing(server, player, isLogin) {
+// 通用圣印防丢失兜底：未选角色且主背包/副手缺失圣印时自动补发 1 枚，避免丢弃/死亡遗失后卡住觉醒
+function ensureAwakeningSigilIfMissing(server, player) {
   const pData = player.persistentData
   if (pData.getBoolean('ash_arcana_class_chosen')) return
 
-  if (isLogin && pData.getBoolean('ash_arcana_opening_popup')) {
+  if (pData.getBoolean('ash_arcana_opening_popup')) {
     pData.putBoolean('ash_arcana_opening_popup', false)
     server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:unawakened`)
-    if (player.inventory.count('kubejs:awakening_sigil') === 0) {
+    if (!hasItemInInventoryOrHand(player, 'kubejs:awakening_sigil')) {
       player.give('kubejs:awakening_sigil')
     }
     player.tell(Text.yellow('✦ 检测到上次选角尚未确认，已为你返还【宿命觉醒圣印】。'))
     return
   }
 
-  if (!pData.getBoolean('ash_arcana_opening_popup') && player.inventory.count('kubejs:awakening_sigil') === 0) {
+  if (!hasItemInInventoryOrHand(player, 'kubejs:awakening_sigil')) {
     player.give('kubejs:awakening_sigil')
-    player.tell(Text.yellow('✦ 检测到你尚未完成角色觉醒且背包缺少【宿命觉醒圣印】，已自动为你补发一枚。'))
+    player.tell(Text.yellow('✦ 检测到你尚未完成角色觉醒且背包/副手缺少【宿命觉醒圣印】，已自动为你补发一枚。'))
   }
 }
 
@@ -264,11 +276,11 @@ PlayerEvents.loggedIn(event => {
   }
 
   // 通用防丢失与断线保护：尚未选角且缺少圣印时自动补发，绝不强制弹窗
-  ensureAwakeningSigilIfMissing(event.server, player, true)
+  ensureAwakeningSigilIfMissing(event.server, player)
 
-  // 重登后若已开启【诸神黄昏桂冠】登神态且背包持有桂冠，恢复飞行与属性加成
+  // 重登后若已开启【诸神黄昏桂冠】登神态且背包/副手持有桂冠，恢复飞行与属性加成
   if (pData.getBoolean('ash_crown_godmode')) {
-    if (player.inventory.count('kubejs:crown_of_cataclysm') > 0) {
+    if (hasItemInInventoryOrHand(player, 'kubejs:crown_of_cataclysm')) {
       applyCrownGodMode(player)
     } else {
       revokeCrownGodMode(player, event.server, false)
@@ -279,9 +291,9 @@ PlayerEvents.loggedIn(event => {
 // 1.5 玩家重生保护：未觉醒前死亡丢失圣印自动补发；若处于登神态则同步恢复属性与飞行
 PlayerEvents.respawned(event => {
   const player = event.player
-  ensureAwakeningSigilIfMissing(event.server, player, false)
+  ensureAwakeningSigilIfMissing(event.server, player)
   if (player.persistentData.getBoolean('ash_crown_godmode')) {
-    if (player.inventory.count('kubejs:crown_of_cataclysm') > 0) {
+    if (hasItemInInventoryOrHand(player, 'kubejs:crown_of_cataclysm')) {
       applyCrownGodMode(player)
     } else {
       revokeCrownGodMode(player, event.server, false)
@@ -451,12 +463,16 @@ PlayerEvents.tick(event => {
     server.runCommandSilent(`particle minecraft:crimson_spore ${player.x} ${player.y + 1} ${player.z} 0.6 0.6 0.6 0.1 50`)
   }
 
-  // C. 【诸神黄昏桂冠】登神态维稳：检查桂冠仍在背包、跨维度续飞、满状态与金色神辉粒子
+  // C. 【诸神黄昏桂冠】登神态维稳：检查桂冠仍在背包/副手、跨维度续飞、重放临时属性、满状态与金色神辉粒子
   if (player.persistentData.getBoolean('ash_crown_godmode')) {
-    if (player.inventory.count('kubejs:crown_of_cataclysm') === 0) {
+    if (!hasItemInInventoryOrHand(player, 'kubejs:crown_of_cataclysm')) {
       revokeCrownGodMode(player, server, true)
-      player.tell(Text.gray('✦ 【诸神黄昏桂冠】已移出背包，登神态自动收回。'))
+      player.tell(Text.gray('✦ 【诸神黄昏桂冠】已移出背包与副手，登神态自动收回。'))
     } else {
+      // KubeJS 属性修饰符为临时修饰符，跨维度克隆后可能丢失；仅在检测到属性缺失时按需重放，避免每 5 tick 先删后加导致法力条闪烁
+      if (player.getAttributeTotalValue('minecraft:generic.attack_damage') < 500) {
+        applyCrownAttributes(player)
+      }
       if (!player.isCreative() && !player.isSpectator() && !player.abilities.mayfly) {
         player.abilities.mayfly = true
         player.onUpdateAbilities()
@@ -485,7 +501,7 @@ EntityEvents.hurt(event => {
   const ent = event.entity
   if (!ent || !ent.player) return
   if (!ent.persistentData.getBoolean('ash_crown_godmode')) return
-  if (ent.inventory.count('kubejs:crown_of_cataclysm') === 0) return
+  if (!hasItemInInventoryOrHand(ent, 'kubejs:crown_of_cataclysm')) return
 
   // 防止在末地坠入虚空无限卡在低空
   if (ent.y < -68) {
@@ -495,7 +511,7 @@ EntityEvents.hurt(event => {
   event.cancel()
 })
 
-// 4. 猩红死灵师被动【灵魂收割】 & 全纪元 Boss 击杀必掉【晨星金币】
+// 4. 猩红死灵师被动【灵魂收割】 & 玩家击杀全纪元 Boss 必掉【晨星金币】
 EntityEvents.death(event => {
   const killer = event.source && event.source.player
   if (!killer) return

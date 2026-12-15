@@ -5,7 +5,7 @@
 	filename: "06_adventurer_shop"
 	title: "&b第六章 · 晨星冒险者商店"
 	icon: "kubejs:adventurer_coin"
-	subtitle: ["完成任务、反复讨伐全纪元 Boss（必掉 3~8 币）、开地牢箱或提交底部悬赏均可赚取【晨星金币】，无限兑换重铸神材与圣物"]
+	subtitle: ["完成任务、玩家击杀全纪元 Boss（必掉 3~8 币）、开地牢箱或提交底部悬赏均可赚取【晨星金币】，无限兑换重铸神材与圣物"]
 	default_quest_shape: "rsquare"
 	default_hide_dependency_lines: false
 	quests: [
@@ -469,7 +469,7 @@
 			title: "&3【炼狱召唤】回响碎片 ×2"
 			subtitle: "售价：6 枚晨星金币（可无限重复兑换）"
 			description: [
-				"合成【灰烬唤魂号角】召唤提洛斯的关键材料"
+				"合成【寻魂烬铃】召唤提洛斯的关键材料"
 				""
 				"免去深暗之域潜行硬刚坚守者，直接备齐召唤原初受火者的材料。"
 			]
@@ -505,7 +505,7 @@
 			description: [
 				"将多余的地牢奥术源质变现为晨星金币"
 				""
-				"搭配全纪元 Boss 击杀必掉金币机制，彻底盘活中后期公会商店经济！"
+				"搭配玩家击杀全纪元 Boss 必掉金币机制，彻底盘活中后期公会商店经济！"
 			]
 			icon: "irons_spellbooks:arcane_essence"
 			shape: "diamond"
