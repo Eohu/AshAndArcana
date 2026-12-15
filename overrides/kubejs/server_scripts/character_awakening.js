@@ -116,6 +116,107 @@ const STARTER_COMBAT_SKILLS = {
   necromancer: { dodge: 'epicfight:roll', guard: 'epicfight:guard' }
 }
 
+// 各纪元 Boss 击杀保底掉落的【晨星金币】数量（反复讨伐可持续获取，支撑公会商店长期经济循环）
+const BOSS_COIN_REWARDS = {
+  // 第一纪元：荒野霸主
+  'mowziesmobs:ferrous_wroughtnaut': 3,
+  'mowziesmobs:frostmaw': 3,
+  'mowziesmobs:umvuthi': 3,
+  'bosses_of_mass_destruction:lich': 4,
+  'irons_spellbooks:dead_king': 4,
+  // 第二纪元：炼狱与深渊霸主
+  'bosses_of_mass_destruction:gauntlet': 5,
+  'bosses_of_mass_destruction:void_blossom': 5,
+  'minecraft:wither': 5,
+  'irons_spellbooks:fire_boss': 6,
+  'cataclysm:netherite_monstrosity': 6,
+  'cataclysm:ignis': 6,
+  // 第三纪元：终局灾变诸神
+  'minecraft:ender_dragon': 8,
+  'cataclysm:ender_guardian': 8,
+  'bosses_of_mass_destruction:obsidilith': 8,
+  'cataclysm:the_harbinger': 8,
+  'cataclysm:ancient_remnant': 8,
+  'cataclysm:the_leviathan': 8,
+  'cataclysm:maledictus': 8
+}
+
+// 【诸神黄昏桂冠】登神态常驻属性加成（通过 AttributeFix 突破原版上限，近战与全学派法术同步拉满）
+const CROWN_GOD_ATTRIBUTES = [
+  { attr: 'minecraft:generic.attack_damage', key: 'ash_crown_atk', val: 999.0, op: 'addition' },
+  { attr: 'irons_spellbooks:spell_power', key: 'ash_crown_sp', val: 10.0, op: 'multiply_base' },
+  { attr: 'irons_spellbooks:max_mana', key: 'ash_crown_mana', val: 9999.0, op: 'addition' },
+  { attr: 'irons_spellbooks:mana_regen', key: 'ash_crown_mregen', val: 5.0, op: 'multiply_base' },
+  { attr: 'irons_spellbooks:cooldown_reduction', key: 'ash_crown_cdr', val: 0.8, op: 'addition' },
+  { attr: 'irons_spellbooks:cast_time_reduction', key: 'ash_crown_cast', val: 0.5, op: 'addition' }
+]
+
+const CROWN_DEBUFFS = [
+  'minecraft:poison',
+  'minecraft:wither',
+  'minecraft:weakness',
+  'minecraft:slowness',
+  'minecraft:blindness',
+  'minecraft:darkness',
+  'minecraft:mining_fatigue',
+  'minecraft:hunger'
+]
+
+function applyCrownGodMode(player) {
+  player.persistentData.putBoolean('ash_crown_godmode', true)
+  player.tags.add('ash_crown_godmode')
+
+  for (let i = 0; i < CROWN_GOD_ATTRIBUTES.length; i++) {
+    let entry = CROWN_GOD_ATTRIBUTES[i]
+    player.modifyAttribute(entry.attr, entry.key, entry.val, entry.op)
+  }
+
+  if (!player.isCreative() && !player.isSpectator()) {
+    player.abilities.mayfly = true
+    player.onUpdateAbilities()
+  }
+}
+
+function revokeCrownGodMode(player, server, withSlowFall) {
+  player.persistentData.putBoolean('ash_crown_godmode', false)
+  player.tags.remove('ash_crown_godmode')
+
+  for (let i = 0; i < CROWN_GOD_ATTRIBUTES.length; i++) {
+    let entry = CROWN_GOD_ATTRIBUTES[i]
+    player.removeAttribute(entry.attr, entry.key)
+  }
+
+  if (!player.isCreative() && !player.isSpectator()) {
+    if (withSlowFall && !player.onGround()) {
+      server.runCommandSilent(`effect give ${player.username} minecraft:slow_falling 8 0 true`)
+    }
+    player.abilities.mayfly = false
+    player.abilities.flying = false
+    player.onUpdateAbilities()
+  }
+}
+
+// 通用圣印防丢失兜底：未选角色且背包缺失圣印时自动补发 1 枚，避免丢弃/死亡遗失后卡住觉醒
+function ensureAwakeningSigilIfMissing(server, player, isLogin) {
+  const pData = player.persistentData
+  if (pData.getBoolean('ash_arcana_class_chosen')) return
+
+  if (isLogin && pData.getBoolean('ash_arcana_opening_popup')) {
+    pData.putBoolean('ash_arcana_opening_popup', false)
+    server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:unawakened`)
+    if (player.inventory.count('kubejs:awakening_sigil') === 0) {
+      player.give('kubejs:awakening_sigil')
+    }
+    player.tell(Text.yellow('✦ 检测到上次选角尚未确认，已为你返还【宿命觉醒圣印】。'))
+    return
+  }
+
+  if (!pData.getBoolean('ash_arcana_opening_popup') && player.inventory.count('kubejs:awakening_sigil') === 0) {
+    player.give('kubejs:awakening_sigil')
+    player.tell(Text.yellow('✦ 检测到你尚未完成角色觉醒且背包缺少【宿命觉醒圣印】，已自动为你补发一枚。'))
+  }
+}
+
 // 0. 开服时开启史诗战斗「死亡保留技能」，魂系 Boss 战死一次不至于清空已学技能
 ServerEvents.loaded(event => {
   event.server.runCommandSilent('gamerule keepSkills true')
@@ -162,12 +263,29 @@ PlayerEvents.loggedIn(event => {
     return
   }
 
-  // 异常断线保护：若右键消耗了圣印打开弹窗、但尚未点击确认就意外掉线，重连时退还圣印并保持不自动弹窗
-  if (pData.getBoolean('ash_arcana_opening_popup') && !pData.getBoolean('ash_arcana_class_chosen')) {
-    pData.putBoolean('ash_arcana_opening_popup', false)
-    event.server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:unawakened`)
-    player.give('kubejs:awakening_sigil')
-    player.tell(Text.yellow('✦ 检测到上次选角尚未确认，已为你返还【宿命觉醒圣印】。'))
+  // 通用防丢失与断线保护：尚未选角且缺少圣印时自动补发，绝不强制弹窗
+  ensureAwakeningSigilIfMissing(event.server, player, true)
+
+  // 重登后若已开启【诸神黄昏桂冠】登神态且背包持有桂冠，恢复飞行与属性加成
+  if (pData.getBoolean('ash_crown_godmode')) {
+    if (player.inventory.count('kubejs:crown_of_cataclysm') > 0) {
+      applyCrownGodMode(player)
+    } else {
+      revokeCrownGodMode(player, event.server, false)
+    }
+  }
+})
+
+// 1.5 玩家重生保护：未觉醒前死亡丢失圣印自动补发；若处于登神态则同步恢复属性与飞行
+PlayerEvents.respawned(event => {
+  const player = event.player
+  ensureAwakeningSigilIfMissing(event.server, player, false)
+  if (player.persistentData.getBoolean('ash_crown_godmode')) {
+    if (player.inventory.count('kubejs:crown_of_cataclysm') > 0) {
+      applyCrownGodMode(player)
+    } else {
+      revokeCrownGodMode(player, event.server, false)
+    }
   }
 })
 
@@ -181,6 +299,26 @@ ItemEvents.rightClicked('kubejs:awakening_sigil', event => {
     `playsound minecraft:block.enchantment_table.use master ${player.username} ~ ~ ~ 1.0 1.1`
   )
   event.server.runCommandSilent(`origin gui ${player.username} origins:origin`)
+})
+
+// 2.5 右键使用【诸神黄昏桂冠】：一键开启 / 关闭「登神态」（自由飞行 · 真无敌 · 剑魔伤害拉满，不消耗本体）
+ItemEvents.rightClicked('kubejs:crown_of_cataclysm', event => {
+  const player = event.player
+  const server = event.server
+  if (player.persistentData.getBoolean('ash_crown_godmode')) {
+    revokeCrownGodMode(player, server, true)
+    server.runCommandSilent(`playsound minecraft:block.beacon.deactivate master ${player.username} ~ ~ ~ 0.9 1.0`)
+    player.tell(Text.gray('✦ 已关闭【诸神黄昏桂冠】登神态，恢复常规冒险状态。'))
+  } else {
+    applyCrownGodMode(player)
+    server.runCommandSilent(`playsound minecraft:block.beacon.activate master ${player.username} ~ ~ ~ 1.0 1.2`)
+    server.runCommandSilent(`particle minecraft:totem_of_undying ${player.x} ${player.y + 1.1} ${player.z} 0.6 0.8 0.6 0.2 50`)
+    player.tell(
+      Text.gold('✦ 诸神降临！已开启【诸神黄昏桂冠】登神态：')
+        .append(Text.yellow('创造级自由飞行 · 全伤害真无敌 · 近战/法术伤害拉满'))
+        .append(Text.gray('（再次手持右键可随时关闭）。'))
+    )
+  }
 })
 
 // 辅助：优先穿戴到对应空盔甲/副手栏位，若栏位已有物品则放入背包
@@ -312,13 +450,64 @@ PlayerEvents.tick(event => {
     tags.remove('ash_skill_necromancer')
     server.runCommandSilent(`particle minecraft:crimson_spore ${player.x} ${player.y + 1} ${player.z} 0.6 0.6 0.6 0.1 50`)
   }
+
+  // C. 【诸神黄昏桂冠】登神态维稳：检查桂冠仍在背包、跨维度续飞、满状态与金色神辉粒子
+  if (player.persistentData.getBoolean('ash_crown_godmode')) {
+    if (player.inventory.count('kubejs:crown_of_cataclysm') === 0) {
+      revokeCrownGodMode(player, server, true)
+      player.tell(Text.gray('✦ 【诸神黄昏桂冠】已移出背包，登神态自动收回。'))
+    } else {
+      if (!player.isCreative() && !player.isSpectator() && !player.abilities.mayfly) {
+        player.abilities.mayfly = true
+        player.onUpdateAbilities()
+      }
+      if (player.health < player.maxHealth) {
+        player.health = player.maxHealth
+      }
+      if (player.foodLevel < 20) {
+        player.foodLevel = 20
+      }
+      if (player.remainingFireTicks > 0) {
+        player.remainingFireTicks = 0
+      }
+      for (let d = 0; d < CROWN_DEBUFFS.length; d++) {
+        player.removeEffect(CROWN_DEBUFFS[d])
+      }
+      if (player.tickCount % 20 === 0) {
+        server.runCommandSilent(`particle minecraft:end_rod ${player.x} ${player.y + 0.6} ${player.z} 0.35 0.5 0.35 0.01 2`)
+      }
+    }
+  }
 })
 
-// 4. 猩红死灵师被动【灵魂收割】：亲手击杀敌对怪物时回复 3 点生命值
+// 3.5 【诸神黄昏桂冠】真·全伤害无敌：底层直接拦截一切物理/魔法/穿甲/火焰/深渊/虚空伤害
+EntityEvents.hurt(event => {
+  const ent = event.entity
+  if (!ent || !ent.player) return
+  if (!ent.persistentData.getBoolean('ash_crown_godmode')) return
+  if (ent.inventory.count('kubejs:crown_of_cataclysm') === 0) return
+
+  // 防止在末地坠入虚空无限卡在低空
+  if (ent.y < -68) {
+    ent.setMotion(0, 1.6, 0)
+    ent.hurtMarked = true
+  }
+  event.cancel()
+})
+
+// 4. 猩红死灵师被动【灵魂收割】 & 全纪元 Boss 击杀必掉【晨星金币】
 EntityEvents.death(event => {
   const killer = event.source && event.source.player
   if (!killer) return
+
   if (killer.tags.contains('ash_class_necromancer') && event.entity.monster) {
     killer.heal(3.0)
+  }
+
+  let entId = String(event.entity.type)
+  let coinReward = BOSS_COIN_REWARDS[entId]
+  if (coinReward && coinReward > 0) {
+    killer.give(`${coinReward}x kubejs:adventurer_coin`)
+    killer.tell(Text.yellow(`✦ 讨伐强敌战利品：获得 ${coinReward} 枚【晨星金币】！`))
   }
 })

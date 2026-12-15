@@ -67,6 +67,18 @@ ServerEvents.recipes(event => {
   // 2. 第一纪元 -> 第二纪元工作台阶段锁（防止首日跳过前中期养成）
   // =========================================================================
 
+  // 第三章主世界过渡配方：炼金锅（原版配方需下界灰烬源质，补一条奥术锭替代配方让第三章顺滑过渡；原配方保留）
+  event.shaped('irons_spellbooks:alchemist_cauldron', [
+    'I I',
+    'ICI',
+    'EAE'
+  ], {
+    I: 'minecraft:iron_ingot',
+    C: 'minecraft:cauldron',
+    E: 'irons_spellbooks:arcane_essence',
+    A: 'irons_spellbooks:arcane_ingot'
+  }).id('kubejs:overworld_alchemist_cauldron')
+
   // 奥术铁砧：需要初火讨伐徽记解锁武器法术注魔与法球强化
   event.remove({ output: 'irons_spellbooks:arcane_anvil' })
   event.shaped('irons_spellbooks:arcane_anvil', [
@@ -151,18 +163,18 @@ ServerEvents.recipes(event => {
   // 4. 第二纪元 -> 第三纪元终局工作台与剑魔互通保底配方
   // =========================================================================
 
-  // 神化终极词条强化台：需深渊炼狱徽记
+  // 神化终极词条强化台：仅需 1 枚深渊炼狱徽记（一次熔铸产出 2 枚，另一枚留给诸神黄昏桂冠，避免被迫重刷整条第二纪元链）
   event.remove({ output: 'apotheosis:augmenting_table' })
   event.shaped('apotheosis:augmenting_table', [
     'MPM',
-    'SAS',
-    'EEE'
+    ' A ',
+    'ESE'
   ], {
     M: 'apotheosis:mythic_material',
     P: 'minecraft:nether_star',
-    S: 'kubejs:emblem_abyssal_lord',
-    A: 'minecraft:ENCHANTING_TABLE'.toLowerCase(),
-    E: 'minecraft:end_stone_bricks'
+    A: 'minecraft:enchanting_table',
+    E: 'minecraft:end_stone_bricks',
+    S: 'kubejs:emblem_abyssal_lord'
   }).id('kubejs:gated_augmenting_table')
 
   // 剑魔互通保底 1：符文石板 (Simply Swords 符文武器锻造核心，免去纯看脸开箱坐牢)

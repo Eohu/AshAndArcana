@@ -4,7 +4,8 @@ ItemEvents.tooltip(event => {
     Text.gold('✦ 【一次性消耗品 · 剑魔角色觉醒】 ✦'),
     Text.white('手持右键使用：消耗本圣印并开启【角色选择弹窗】'),
     Text.gray('• 在弹窗中自由翻页预览 6 大角色的能力、属性与初始装备数据'),
-    Text.gray('• 点击确认选择后，永久激活角色能力并自动穿戴全套初始武装！')
+    Text.gray('• 点击确认选择后，永久激活角色能力并自动穿戴全套初始武装！'),
+    Text.darkGray('（若未觉醒前不慎遗失，重新登录或重生将自动补发一枚）')
   ])
 
   event.add('kubejs:adventurer_coin', [
@@ -34,8 +35,12 @@ ItemEvents.tooltip(event => {
   ])
 
   event.add('kubejs:crown_of_cataclysm', [
-    Text.red('【诸神黄昏 · 终局荣耀圣物】'),
-    Text.gray('唯有斩落灾变诸神、平定三纪元动乱的传奇剑魔宗师方可铸就。')
+    Text.gold('✦ 【诸神黄昏 · 登神毕业圣物】 ✦'),
+    Text.white('手持右键：一键开启 / 关闭「登神态」（不消耗本体，开启后放背包任意格即可常驻）'),
+    Text.yellow('• 创造级自由飞行：跨维度自由翱翔'),
+    Text.aqua('• 真·全伤害无敌：免疫一切物理、法术、穿甲真伤、深渊灼烧与负面状态'),
+    Text.red('• 剑魔伤害拉满：近战攻击 +999｜法术强度 +1000%｜最大法力 +9999｜冷却 -80%'),
+    Text.darkGray('（移出背包或再次右键即可平稳关闭，半空关闭自动附赠缓降防摔）')
   ])
 
   event.add('irons_spellbooks:arcane_anvil', [

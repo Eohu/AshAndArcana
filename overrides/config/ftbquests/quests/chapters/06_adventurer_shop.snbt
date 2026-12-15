@@ -5,7 +5,7 @@
 	filename: "06_adventurer_shop"
 	title: "&b第六章 · 晨星冒险者商店"
 	icon: "kubejs:adventurer_coin"
-	subtitle: ["消耗任务与讨伐所得的【晨星金币】，无限次兑换转职圣球、神秘卷轴袋与神化重铸神材"]
+	subtitle: ["完成任务、反复讨伐全纪元 Boss（必掉 3~8 币）、开地牢箱或提交底部悬赏均可赚取【晨星金币】，无限兑换重铸神材与圣物"]
 	default_quest_shape: "rsquare"
 	default_hide_dependency_lines: false
 	quests: [
@@ -254,7 +254,7 @@
 			x: 3.3d
 			y: 0.0d
 			title: "&6【神话神铸包】神铸珍珠 ×2 + 镶孔符石"
-			subtitle: "售价：16 枚晨星金币（可无限重复兑换）"
+			subtitle: "售价：12 枚晨星金币（可无限重复兑换）"
 			description: [
 				"打造顶级暗金神话词条与额外宝石孔位"
 				""
@@ -270,7 +270,7 @@
 					id: "41000000000000F0"
 					type: "item"
 					item: "kubejs:adventurer_coin"
-					count: 16L
+					count: 12L
 					consume_items: true
 				}
 			]
@@ -492,6 +492,74 @@
 					id: "510000000000010C"
 					type: "item"
 					item: "minecraft:echo_shard"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3000000000000111"
+			x: -3.3d
+			y: 4.4d
+			title: "&e【公会悬赏】奥术源质换金币"
+			subtitle: "提交：8 份奥术源质 → 赚取 2 枚晨星金币（可无限重复）"
+			description: [
+				"将多余的地牢奥术源质变现为晨星金币"
+				""
+				"搭配全纪元 Boss 击杀必掉金币机制，彻底盘活中后期公会商店经济！"
+			]
+			icon: "irons_spellbooks:arcane_essence"
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "4100000000000112"
+					type: "item"
+					item: "irons_spellbooks:arcane_essence"
+					count: 8L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000113"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3000000000000114"
+			x: 3.3d
+			y: 4.4d
+			title: "&e【公会悬赏】神化宝石粉换金币"
+			subtitle: "提交：4 份宝石粉 → 赚取 2 枚晨星金币（可无限重复）"
+			description: [
+				"将溢出神化宝石砸粉变现为晨星金币"
+				""
+				"闲置宝石不再吃灰，随时换取转职圣球、重铸包与传说墨水！"
+			]
+			icon: "apotheosis:gem_dust"
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "4100000000000115"
+					type: "item"
+					item: "apotheosis:gem_dust"
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000116"
+					type: "item"
+					item: "kubejs:adventurer_coin"
 					count: 2
 				}
 			]
