@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:axe",
+  "attributes": {
+    "common": {
+      "armor_negation": 38,
+      "impact": 3.8,
+      "max_strikes": 3
+    }
+  }
+}

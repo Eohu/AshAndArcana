@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:spellsword_stats",
+    "ash_arcana:spellsword_active",
+    "ash_arcana:spellsword_passive",
+    "ash_arcana:spellsword_loadout"
+  ],
+  "icon": {
+    "item": "simplyswords:iron_katana"
+  },
+  "order": 3,
+  "impact": 2,
+  "name": "雷鸣剑圣 · 疾风魔剑客",
+  "description": "将迅捷拔刀剑技与雷霆奥术融为一体的高机动游斗剑客，擅长高速闪避切入战场打出战法连携。"
+}

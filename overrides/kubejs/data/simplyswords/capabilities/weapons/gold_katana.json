@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:uchigatana",
+  "attributes": {
+    "common": {
+      "armor_negation": 16,
+      "impact": 2.1,
+      "max_strikes": 3
+    }
+  }
+}

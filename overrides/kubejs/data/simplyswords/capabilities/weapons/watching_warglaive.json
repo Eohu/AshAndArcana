@@ -1,0 +1,15 @@
+{
+  "type": "epicfight:sword",
+  "attributes": {
+    "one_hand": {
+      "armor_negation": 30,
+      "impact": 2.7,
+      "max_strikes": 2
+    },
+    "two_hand": {
+      "armor_negation": 30,
+      "impact": 3.1,
+      "max_strikes": 3
+    }
+  }
+}

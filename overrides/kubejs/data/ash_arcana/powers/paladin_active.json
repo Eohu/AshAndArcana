@@ -1,0 +1,47 @@
+{
+  "type": "origins:active_self",
+  "name": "【主动觉醒技】圣光祝祷（按 [Z] 释放｜冷却 45 秒）",
+  "description": "净化自身凋零与中毒负面状态，立即回复 6 点生命并赋予自身与周围友军 8 秒【生命恢复 II】与【伤害吸收】。",
+  "cooldown": 900,
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 6
+  },
+  "key": {
+    "key": "key.origins.primary_active",
+    "continuous": false
+  },
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:apply_effect",
+        "effects": [
+          {
+            "effect": "minecraft:regeneration",
+            "duration": 160,
+            "amplifier": 1,
+            "show_particles": true,
+            "show_icon": true
+          },
+          {
+            "effect": "minecraft:absorption",
+            "duration": 200,
+            "amplifier": 0,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      {
+        "type": "origins:play_sound",
+        "sound": "minecraft:block.beacon.activate"
+      },
+      {
+        "type": "origins:execute_command",
+        "command": "tag @s add ash_skill_paladin"
+      }
+    ]
+  }
+}

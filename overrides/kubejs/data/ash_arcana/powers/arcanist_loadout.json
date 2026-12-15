@@ -1,0 +1,13 @@
+{
+  "type": "apoli:action_on_callback",
+  "name": "【初始武器与防具数据】（首次确认自动穿戴发放）",
+  "description": "• 主手法器：长者手杖（法术强度加成｜双手杖战技模组）\n• 核心法典：初学者法术书（5 法术槽）+ 法术抄写台 ×1\n• 防具与补给：全套流浪法师法袍（护甲 +7 / 法力加成）、神秘卷轴袋 ×3、奥术源质 ×8、施法者茶饮 ×4",
+  "entity_action_gained": {
+    "type": "origins:execute_command",
+    "command": "tag @s add ash_gained_arcanist"
+  },
+  "entity_action_lost": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove ash_class_arcanist"
+  }
+}

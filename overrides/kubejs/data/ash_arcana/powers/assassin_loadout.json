@@ -1,0 +1,13 @@
+{
+  "type": "apoli:action_on_callback",
+  "name": "【初始武器与防具数据】（首次确认自动穿戴发放）",
+  "description": "• 双持利刃：铁三叉刺 ×2（主副手双持匕首极速连刺模组｜单把破甲 17%）\n• 轻装潜行：皮革暗影兜帽 & 软甲 + 锁链护腿 + 皮革轻靴\n• 随身补给：隐身药剂 ×2、闪避药剂 ×2、熟牛排 ×12",
+  "entity_action_gained": {
+    "type": "origins:execute_command",
+    "command": "tag @s add ash_gained_assassin"
+  },
+  "entity_action_lost": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove ash_class_assassin"
+  }
+}

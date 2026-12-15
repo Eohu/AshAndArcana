@@ -1,0 +1,11 @@
+{
+  "powers": [],
+  "icon": {
+    "item": "kubejs:awakening_sigil"
+  },
+  "unchoosable": true,
+  "order": 0,
+  "impact": 0,
+  "name": "未觉醒的旅人",
+  "description": "尚未唤醒剑魔血脉的旅人。请手持快捷栏中的一次性道具【宿命觉醒圣印】右键使用，开启角色选择弹窗。"
+}

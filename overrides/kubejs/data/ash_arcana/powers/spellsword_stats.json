@@ -1,0 +1,31 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】疾风雷体",
+  "description": "• 移动速度：+15%  |  近战攻击速度：+15%\n• 雷霆学派法术强度：+15%\n• 最大法力值：+60 Mana",
+  "modifiers": [
+    {
+      "name": "Spellsword move speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Spellsword attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Spellsword lightning power",
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Spellsword mana",
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 60,
+      "operation": "addition"
+    }
+  ]
+}

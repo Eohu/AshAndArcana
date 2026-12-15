@@ -1,0 +1,19 @@
+{
+  "type": "apoli:modify_damage_taken",
+  "damage_condition": {
+    "type": "origins:name",
+    "name": "fall"
+  },
+  "bientity_condition": "apoli:allow",
+  "apply_armor_condition": "apoli:allow",
+  "damage_armor_condition": "apoli:allow",
+  "self_action": "apoli:nothing",
+  "attacker_action": "apoli:nothing",
+  "bientity_action": "apoli:nothing",
+  "modifier": {
+    "operation": "apoli:multiply_total_multiplicative",
+    "value": -0.6
+  },
+  "name": "【被动特质】御风剑身",
+  "description": "轻盈的身法使你从高处跃下追击时受到的摔落伤害降低 60%。"
+}

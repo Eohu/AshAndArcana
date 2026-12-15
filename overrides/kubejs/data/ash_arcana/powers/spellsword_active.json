@@ -1,0 +1,47 @@
+{
+  "type": "origins:active_self",
+  "name": "【主动觉醒技】迅雷闪步（按 [Z] 释放｜冷却 25 秒）",
+  "description": "化作雷光朝准星水平方向极速突进，并获得 5 秒【力量 I】与【速度 II】，完美衔接拔刀斩与翻滚追击！",
+  "cooldown": 500,
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 2
+  },
+  "key": {
+    "key": "key.origins.primary_active",
+    "continuous": false
+  },
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:apply_effect",
+        "effects": [
+          {
+            "effect": "minecraft:strength",
+            "duration": 100,
+            "amplifier": 0,
+            "show_particles": true,
+            "show_icon": true
+          },
+          {
+            "effect": "minecraft:speed",
+            "duration": 100,
+            "amplifier": 1,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      {
+        "type": "origins:play_sound",
+        "sound": "minecraft:entity.illusioner.mirror_move"
+      },
+      {
+        "type": "origins:execute_command",
+        "command": "tag @s add ash_skill_spellsword"
+      }
+    ]
+  }
+}

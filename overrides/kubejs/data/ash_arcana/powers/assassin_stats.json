@@ -1,0 +1,31 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】暗影猎手",
+  "description": "• 近战攻击速度：+22%  |  移动速度：+18%\n• 基础近战伤害：+15%\n• 最大生命值：-2（开局 9 颗心，高风险高回报）",
+  "modifiers": [
+    {
+      "name": "Assassin attack speed",
+      "attribute": "minecraft:generic.attack_speed",
+      "value": 0.22,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Assassin move speed",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": 0.18,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Assassin attack damage",
+      "attribute": "minecraft:generic.attack_damage",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Assassin glass cannon",
+      "attribute": "minecraft:generic.max_health",
+      "value": -2,
+      "operation": "addition"
+    }
+  ]
+}

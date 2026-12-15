@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:arcanist_stats",
+    "ash_arcana:arcanist_active",
+    "ash_arcana:arcanist_passive",
+    "ash_arcana:arcanist_loadout"
+  ],
+  "icon": {
+    "item": "irons_spellbooks:copper_spell_book"
+  },
+  "order": 2,
+  "impact": 2,
+  "name": "星辉学者 · 万法咏唱师",
+  "description": "放弃肉体防御、极致追求奥术真理的高爆发远程法系大师。天生拥有充沛法力池与全学派吟唱增益。"
+}

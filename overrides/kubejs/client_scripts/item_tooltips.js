@@ -1,0 +1,52 @@
+// 《灰烬与奥术》v2.0 客户端物品悬浮提示说明
+ItemEvents.tooltip(event => {
+  event.add('kubejs:awakening_sigil', [
+    Text.gold('✦ 【一次性消耗品 · 剑魔角色觉醒】 ✦'),
+    Text.white('手持右键使用：消耗本圣印并开启【角色选择弹窗】'),
+    Text.gray('• 在弹窗中自由翻页预览 6 大角色的能力、属性与初始装备数据'),
+    Text.gray('• 点击确认选择后，永久激活角色能力并自动穿戴全套初始武装！')
+  ])
+
+  event.add('kubejs:adventurer_coin', [
+    Text.yellow('【晨星冒险者公会货币】'),
+    Text.gray('完成 FTB 任务与讨伐各纪元强敌即可获得。'),
+    Text.aqua('按 [G] 打开任务书 →【晨星公会商店】可无限次兑换稀有卷轴、墨水、重铸材料与转职圣球！')
+  ])
+
+  event.add('origins:orb_of_origin', [
+    Text.lightPurple('【转职圣球 · 重新选择角色】'),
+    Text.gray('手持右键使用可重新弹出角色选择窗口，切换你的剑魔职业属性与主动技能。'),
+    Text.darkGray('（注：二次转职仅切换角色能力，不会重复发放开局初始武器与护甲）')
+  ])
+
+  event.add('kubejs:emblem_first_flame', [
+    Text.gold('【第一纪元突破信物】'),
+    Text.gray('由主世界荒野强敌（钢铁守护者/霜冻巨兽/太阳鸟/暗夜巫妖/死者之王）'),
+    Text.gray('的讨伐战利品与奥术锭共鸣锻造而成。'),
+    Text.yellow('用途：解锁【奥术铁砧】、【高阶重铸台】与【符文石板】合成。')
+  ])
+
+  event.add('kubejs:emblem_abyssal_lord', [
+    Text.lightPurple('【第二纪元突破信物】'),
+    Text.gray('由炼狱与深渊霸主（焰魔/下界合金巨兽/下界铁掌/虚空之花）'),
+    Text.gray('的讨伐战利品与初火徽记熔铸而成。'),
+    Text.yellow('用途：解锁【神化终极强化台】与【空白升级法球】锻造。')
+  ])
+
+  event.add('kubejs:crown_of_cataclysm', [
+    Text.red('【诸神黄昏 · 终局荣耀圣物】'),
+    Text.gray('唯有斩落灾变诸神、平定三纪元动乱的传奇剑魔宗师方可铸就。')
+  ])
+
+  event.add('irons_spellbooks:arcane_anvil', [
+    Text.gold('阶段要求：第一纪元突破（需【初火讨伐徽记】合成）')
+  ])
+
+  event.add('apotheosis:reforging_table', [
+    Text.gold('阶段要求：第一纪元突破（前期词条重铸请先使用【简易重铸台】）')
+  ])
+
+  event.add('apotheosis:augmenting_table', [
+    Text.lightPurple('阶段要求：第二纪元突破（需【深渊炼狱徽记】合成）')
+  ])
+})

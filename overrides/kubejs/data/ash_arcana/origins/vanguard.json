@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:vanguard_stats",
+    "ash_arcana:vanguard_active",
+    "ash_arcana:vanguard_passive",
+    "ash_arcana:vanguard_loadout"
+  ],
+  "icon": {
+    "item": "simplyswords:iron_claymore"
+  },
+  "order": 1,
+  "impact": 1,
+  "name": "誓约重骑 · 圣铠大剑士",
+  "description": "身披重铠、挥舞巨剑正面碾碎强敌的重装战士。拥有全职业最高的生命、护甲与抗冲击韧性，容错率极高。"
+}

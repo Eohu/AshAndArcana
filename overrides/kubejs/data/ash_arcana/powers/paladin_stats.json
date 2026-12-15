@@ -1,0 +1,37 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】圣光恩典",
+  "description": "• 最大生命值：+4（开局 12 颗心）  |  基础护甲值：+2\n• 神圣学派法术强度：+20%  |  法术抗性：+10%\n• 最大法力值：+80 Mana",
+  "modifiers": [
+    {
+      "name": "Paladin max health",
+      "attribute": "minecraft:generic.max_health",
+      "value": 4,
+      "operation": "addition"
+    },
+    {
+      "name": "Paladin armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 2,
+      "operation": "addition"
+    },
+    {
+      "name": "Paladin holy power",
+      "attribute": "irons_spellbooks:holy_spell_power",
+      "value": 0.2,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Paladin spell resist",
+      "attribute": "irons_spellbooks:spell_resist",
+      "value": 0.1,
+      "operation": "addition"
+    },
+    {
+      "name": "Paladin mana",
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 80,
+      "operation": "addition"
+    }
+  ]
+}

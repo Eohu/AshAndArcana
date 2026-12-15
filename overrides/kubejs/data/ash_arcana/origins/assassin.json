@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:assassin_stats",
+    "ash_arcana:assassin_active",
+    "ash_arcana:assassin_passive",
+    "ash_arcana:assassin_loadout"
+  ],
+  "icon": {
+    "item": "simplyswords:iron_sai"
+  },
+  "order": 5,
+  "impact": 3,
+  "name": "暗影刺客 · 夜刃双持客",
+  "description": "游走于刀锋边缘的极限近战刺客。拥有全角色最快的攻速、移速与破隐爆发力，但身板较脆极吃闪避无敌帧。"
+}

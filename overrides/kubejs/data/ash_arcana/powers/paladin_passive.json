@@ -1,0 +1,9 @@
+{
+  "type": "apoli:effect_immunity",
+  "effects": [
+    "minecraft:wither",
+    "minecraft:hunger"
+  ],
+  "name": "【被动特质】圣洁躯体",
+  "description": "圣光常驻庇护你的血肉，使你完全免疫【凋零】与【饥饿】腐化效果。"
+}

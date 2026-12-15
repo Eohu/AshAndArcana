@@ -1,0 +1,18 @@
+{
+  "minecraft": {
+    "version": "1.20.1",
+    "modLoaders": [
+      {
+        "id": "forge-47.4.28",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "灰烬与奥术 Ash and Arcana",
+  "version": "2.0.0",
+  "author": "AshAndArcana",
+  "files": [],
+  "overrides": "overrides"
+}

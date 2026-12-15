@@ -1,0 +1,16 @@
+{
+  "type": "apoli:modify_damage_taken",
+  "damage_condition": "apoli:allow",
+  "bientity_condition": "apoli:allow",
+  "apply_armor_condition": "apoli:allow",
+  "damage_armor_condition": "apoli:allow",
+  "self_action": "apoli:nothing",
+  "attacker_action": "apoli:nothing",
+  "bientity_action": "apoli:nothing",
+  "modifier": {
+    "operation": "apoli:multiply_total_multiplicative",
+    "value": -0.12
+  },
+  "name": "【被动特质】钢铁壁垒",
+  "description": "久经沙场的重甲适应力，使你受到的一切物理与魔法伤害常驻额外降低 12%。"
+}

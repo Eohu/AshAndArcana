@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "order": 0,
+  "enabled": true,
+  "allow_random": false,
+  "allow_random_unchoosable": false,
+  "default_origin": "ash_arcana:unawakened",
+  "auto_choose": false,
+  "hidden": false,
+  "origins": [
+    "ash_arcana:unawakened",
+    "ash_arcana:vanguard",
+    "ash_arcana:arcanist",
+    "ash_arcana:spellsword",
+    "ash_arcana:paladin",
+    "ash_arcana:assassin",
+    "ash_arcana:necromancer"
+  ]
+}

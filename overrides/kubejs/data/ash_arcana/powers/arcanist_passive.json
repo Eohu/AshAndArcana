@@ -1,0 +1,19 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Arcanist mana regen",
+      "attribute": "irons_spellbooks:mana_regen",
+      "value": 0.2,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Arcanist cast speed",
+      "attribute": "irons_spellbooks:cast_time_reduction",
+      "value": 0.1,
+      "operation": "addition"
+    }
+  ],
+  "name": "【被动特质】源质回流",
+  "description": "法力自然回复速度常驻提升 +20%，且长读条法术吟唱时间缩短 +10%。"
+}

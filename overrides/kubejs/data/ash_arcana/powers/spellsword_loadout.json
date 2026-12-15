@@ -1,0 +1,13 @@
+{
+  "type": "apoli:action_on_callback",
+  "name": "【初始武器与防具数据】（首次确认自动穿戴发放）",
+  "description": "• 主手名刀：铁武士刀（攻击伤害 6.5｜高攻速｜打刀居合模组｜破甲 13%）\n• 副修法典：初学者法术书（5 法术槽）+ 法术抄写台 ×1 + 神秘卷轴袋 ×2\n• 防具与补给：剑客轻装混搭甲（流浪法师袍 + 锁链护腿）、闪避药剂 ×2、雷电瓶 ×2、熟牛排 ×8",
+  "entity_action_gained": {
+    "type": "origins:execute_command",
+    "command": "tag @s add ash_gained_spellsword"
+  },
+  "entity_action_lost": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove ash_class_spellsword"
+  }
+}

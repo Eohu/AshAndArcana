@@ -1,0 +1,7 @@
+# 《灰烬与奥术》全方块通用连锁：按住 ~ 键，空手或任意工具均可连锁 64 格，TPS 下降时自动降速
+[common]
+	"Limit" = 64
+	"Open Hand" = true
+	"Ignore Tool" = true
+	"TPS Guard" = true
+	"Allow Shapes" = true

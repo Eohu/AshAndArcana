@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:necromancer_stats",
+    "ash_arcana:necromancer_active",
+    "ash_arcana:necromancer_passive",
+    "ash_arcana:necromancer_loadout"
+  ],
+  "icon": {
+    "item": "irons_spellbooks:blood_vial"
+  },
+  "order": 6,
+  "impact": 2,
+  "name": "猩红死灵师 · 鲜血唤灵者",
+  "description": "驾驭禁忌鲜血魔法与亡灵召唤大军的暗黑术士。越战越勇，以杀止杀汲取敌人生机续航。"
+}

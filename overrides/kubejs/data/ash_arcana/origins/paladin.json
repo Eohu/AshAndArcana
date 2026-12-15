@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "ash_arcana:paladin_stats",
+    "ash_arcana:paladin_active",
+    "ash_arcana:paladin_passive",
+    "ash_arcana:paladin_loadout"
+  ],
+  "icon": {
+    "item": "simplyswords:iron_longsword"
+  },
+  "order": 4,
+  "impact": 1,
+  "name": "圣殿行者 · 曙光圣骑士",
+  "description": "左手持盾、右手执剑并沐浴神圣治愈魔法的守护骑士。能抗能打能自疗，单人开荒与联机辅助俱佳。"
+}

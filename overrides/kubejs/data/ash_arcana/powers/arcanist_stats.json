@@ -1,0 +1,31 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】星脉奥术体",
+  "description": "• 最大法力值：+150 Mana\n• 全学派法术强度：+12%  |  法术冷却缩减：+15%\n• 最大生命值：-2（开局 9 颗心，需注意走位拉扯）",
+  "modifiers": [
+    {
+      "name": "Arcanist max mana",
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 150,
+      "operation": "addition"
+    },
+    {
+      "name": "Arcanist spell power",
+      "attribute": "irons_spellbooks:spell_power",
+      "value": 0.12,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Arcanist cdr",
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "value": 0.15,
+      "operation": "addition"
+    },
+    {
+      "name": "Arcanist fragile body",
+      "attribute": "minecraft:generic.max_health",
+      "value": -2,
+      "operation": "addition"
+    }
+  ]
+}

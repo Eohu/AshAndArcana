@@ -1,0 +1,15 @@
+{
+  "layer.origins.origin.name": "剑魔职业角色",
+  "origins.gui.choose_origin.title": "✦ 选择你的%s ✦",
+  "origins.gui.view_origin.title": "✦ 当前觉醒的%s面板 ✦",
+  "origins.gui.select": "✦ 确认觉醒此角色 ✦",
+  "origins.gui.choose": "确认选择",
+  "origins.gui.close": "关闭面板",
+  "origins.gui.impact.impact": "操作难度",
+  "origins.gui.impact.none": "未觉醒",
+  "origins.gui.impact.low": "★☆☆ 稳健易上手",
+  "origins.gui.impact.medium": "★★☆ 进阶战法均衡",
+  "origins.gui.impact.high": "★★★ 高爆发极限操作",
+  "origins.gui.badge.active": "主动觉醒技：按下 [%s] 键释放",
+  "item.origins.orb_of_origin": "转职圣球"
+}

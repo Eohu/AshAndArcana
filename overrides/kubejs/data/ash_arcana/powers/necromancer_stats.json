@@ -1,0 +1,37 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】猩红血契",
+  "description": "• 猩红学派法术强度：+20%  |  唤魔法术强度：+15%\n• 召唤物伤害加成：+15%  |  最大法力值：+120 Mana\n• 盔甲韧性：+1",
+  "modifiers": [
+    {
+      "name": "Necro blood power",
+      "attribute": "irons_spellbooks:blood_spell_power",
+      "value": 0.2,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Necro evocation power",
+      "attribute": "irons_spellbooks:evocation_spell_power",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Necro summon damage",
+      "attribute": "irons_spellbooks:summon_damage",
+      "value": 0.15,
+      "operation": "multiply_base"
+    },
+    {
+      "name": "Necro max mana",
+      "attribute": "irons_spellbooks:max_mana",
+      "value": 120,
+      "operation": "addition"
+    },
+    {
+      "name": "Necro toughness",
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 1,
+      "operation": "addition"
+    }
+  ]
+}

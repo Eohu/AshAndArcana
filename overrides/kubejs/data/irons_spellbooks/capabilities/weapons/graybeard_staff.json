@@ -1,0 +1,10 @@
+{
+  "type": "wom:staff",
+  "attributes": {
+    "two_hand": {
+      "armor_negation": 10,
+      "impact": 2.2,
+      "max_strikes": 3
+    }
+  }
+}

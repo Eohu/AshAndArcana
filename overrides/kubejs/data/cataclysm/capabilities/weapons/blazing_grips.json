@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:fist",
+  "attributes": {
+    "common": {
+      "armor_negation": 28,
+      "impact": 3.2,
+      "max_strikes": 3
+    }
+  }
+}

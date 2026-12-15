@@ -1,0 +1,500 @@
+{
+	id: "2000000000000106"
+	group: "1000000000000003"
+	order_index: 5
+	filename: "06_adventurer_shop"
+	title: "&b第六章 · 晨星冒险者商店"
+	icon: "kubejs:adventurer_coin"
+	subtitle: ["消耗任务与讨伐所得的【晨星金币】，无限次兑换转职圣球、神秘卷轴袋与神化重铸神材"]
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "30000000000000FA"
+			x: -3.3d
+			y: -2.2d
+			title: "&d【角色转职】转职圣球"
+			subtitle: "售价：8 枚晨星金币（可无限重复兑换）"
+			description: [
+				"手持右键重新开启六大角色选择弹窗"
+				""
+				"想体验其他职业流派？使用转职圣球即可随时重新呼出角色选择窗口，切换你的常驻属性与 [Z] 主动觉醒技（注：不会重复发放初始装备）。"
+			]
+			icon: "origins:orb_of_origin"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000E0"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 8L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000DF"
+					type: "item"
+					item: "origins:orb_of_origin"
+				}
+			]
+		}
+		{
+			id: "30000000000000FB"
+			x: -1.1d
+			y: -2.2d
+			title: "&b【法术盲盒】神秘卷轴袋"
+			subtitle: "售价：3 枚晨星金币（可无限重复兑换）"
+			description: [
+				"右键开启随机获得各学派法术卷轴"
+				""
+				"快速扩充法术库的首选补给！"
+			]
+			icon: "irons_spellbooks:scroll_pouch"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000E2"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000E1"
+					type: "item"
+					item: "irons_spellbooks:scroll_pouch"
+				}
+			]
+		}
+		{
+			id: "30000000000000FC"
+			x: 1.1d
+			y: -2.2d
+			title: "&9【奥术墨迹】稀有墨水 ×2"
+			subtitle: "售价：5 枚晨星金币（可无限重复兑换）"
+			description: [
+				"中阶法术撰写与卷轴升星材料"
+				""
+				"在卷轴撰写台或奥术铁砧中大幅提升法术等级。"
+			]
+			icon: "irons_spellbooks:rare_ink"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000E4"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000E3"
+					type: "item"
+					item: "irons_spellbooks:rare_ink"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "30000000000000FD"
+			x: 3.3d
+			y: -2.2d
+			title: "&5【高阶墨迹】史诗墨水"
+			subtitle: "售价：10 枚晨星金币（可无限重复兑换）"
+			description: [
+				"高阶禁咒撰写与升阶核心墨水"
+				""
+				"省去繁琐低阶墨水合成，直达史诗法术境界。"
+			]
+			icon: "irons_spellbooks:epic_ink"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000E6"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 10L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000E5"
+					type: "item"
+					item: "irons_spellbooks:epic_ink"
+				}
+			]
+		}
+		{
+			id: "30000000000000FE"
+			x: -3.3d
+			y: 0.0d
+			title: "&e【符文基底】空白符文 ×2"
+			subtitle: "售价：4 枚晨星金币（可无限重复兑换）"
+			description: [
+				"锻造八大学派属性符文与升级法球必备"
+				""
+				"非酋福音，随时补充空白符文石！"
+			]
+			icon: "irons_spellbooks:blank_rune"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000E8"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000E7"
+					type: "item"
+					item: "irons_spellbooks:blank_rune"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "30000000000000FF"
+			x: -1.1d
+			y: 0.0d
+			title: "&b【符文神兵】符文石板"
+			subtitle: "售价：10 枚晨星金币（可无限重复兑换）"
+			description: [
+				"将钻石武器锻造升华为符文特效神兵"
+				""
+				"在锻造台搭配任意钻石刀剑戟锤即可铸就符文武器。"
+			]
+			icon: "simplyswords:runic_tablet"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000EA"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 10L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000E9"
+					type: "item"
+					item: "simplyswords:runic_tablet"
+				}
+			]
+		}
+		{
+			id: "3000000000000100"
+			x: 1.1d
+			y: 0.0d
+			title: "&5【史诗重铸包】玄奥沙 ×3 + 宝石粉 ×6"
+			subtitle: "售价：8 枚晨星金币（可无限重复兑换）"
+			description: [
+				"高阶重铸台洗炼史诗词条补给包"
+				""
+				"助你快速洗出心仪的武器暴击与施法词条。"
+			]
+			icon: "apotheosis:epic_material"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000ED"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 8L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000EB"
+					type: "item"
+					item: "apotheosis:epic_material"
+					count: 3
+				}
+				{
+					id: "51000000000000EC"
+					type: "item"
+					item: "apotheosis:gem_dust"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3000000000000101"
+			x: 3.3d
+			y: 0.0d
+			title: "&6【神话神铸包】神铸珍珠 ×2 + 镶孔符石"
+			subtitle: "售价：16 枚晨星金币（可无限重复兑换）"
+			description: [
+				"打造顶级暗金神话词条与额外宝石孔位"
+				""
+				"包含 2 颗神铸珍珠与 1 枚可直接为装备打孔的【镶孔符石】！"
+			]
+			icon: "apotheosis:mythic_material"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000F0"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000EE"
+					type: "item"
+					item: "apotheosis:mythic_material"
+					count: 2
+				}
+				{
+					id: "51000000000000EF"
+					type: "item"
+					item: "apotheosis:sigil_of_socketing"
+				}
+			]
+		}
+		{
+			id: "3000000000000102"
+			x: -3.3d
+			y: 2.2d
+			title: "&c【攻坚急救】强效治疗药水 ×3"
+			subtitle: "售价：3 枚晨星金币（可无限重复兑换）"
+			description: [
+				"巨型 Boss 战救命瞬间回血秘药"
+				""
+				"挑战焰魔与灾变诸神前建议常备一组！"
+			]
+			icon: "irons_spellbooks:greater_healing_potion"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000F2"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000F1"
+					type: "item"
+					item: "irons_spellbooks:greater_healing_potion"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3000000000000103"
+			x: -1.1d
+			y: 2.2d
+			title: "&a【猎魔秘药】强效闪避 + 强效橡肤药剂"
+			subtitle: "售价：4 枚晨星金币（可无限重复兑换）"
+			description: [
+				"大幅提升闪避能力与护甲抗性"
+				""
+				"内含【强效闪避药剂 ×2】与【强效橡肤药剂 ×2】。"
+			]
+			icon: "irons_spellbooks:greater_evasion_elixir"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000F5"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000F3"
+					type: "item"
+					item: "irons_spellbooks:greater_evasion_elixir"
+					count: 2
+				}
+				{
+					id: "51000000000000F4"
+					type: "item"
+					item: "irons_spellbooks:greater_oakskin_elixir"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3000000000000104"
+			x: 1.1d
+			y: 2.2d
+			title: "&d【星界跃迁】传送卷轴 ×5"
+			subtitle: "售价：2 枚晨星金币（可无限重复兑换）"
+			description: [
+				"地牢残血脱险一键返程卷轴"
+				""
+				"长按右键即可瞬间传回任意已激活的传送石碑。"
+			]
+			icon: "waystones:warp_scroll"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000F7"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000F6"
+					type: "item"
+					item: "waystones:warp_scroll"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3000000000000105"
+			x: 3.3d
+			y: 2.2d
+			title: "&6【奥术至宝】传说墨水"
+			subtitle: "售价：22 枚晨星金币（可无限重复兑换）"
+			description: [
+				"最高品质法术升星圣物"
+				""
+				"将你的终极奥术推向满星传说品阶！"
+			]
+			icon: "irons_spellbooks:legendary_ink"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "41000000000000F9"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 22L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "51000000000000F8"
+					type: "item"
+					item: "irons_spellbooks:legendary_ink"
+				}
+			]
+		}
+		{
+			id: "3000000000000107"
+			x: -1.1d
+			y: 4.4d
+			title: "&8【神兵进阶】下界合金升级锻造模板"
+			subtitle: "售价：12 枚晨星金币（可无限重复兑换）"
+			description: [
+				"钻石装备升级下界合金必备模板"
+				""
+				"不想反复刷猪灵堡垒？直接在公会兑换，原版下界合金武器与符文武器路线随时可走。"
+			]
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "4100000000000109"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 12L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000010A"
+					type: "item"
+					item: "minecraft:netherite_upgrade_smithing_template"
+				}
+			]
+		}
+		{
+			id: "3000000000000108"
+			x: 1.1d
+			y: 4.4d
+			title: "&3【炼狱召唤】回响碎片 ×2"
+			subtitle: "售价：6 枚晨星金币（可无限重复兑换）"
+			description: [
+				"合成【灰烬唤魂号角】召唤提洛斯的关键材料"
+				""
+				"免去深暗之域潜行硬刚坚守者，直接备齐召唤原初受火者的材料。"
+			]
+			icon: "minecraft:echo_shard"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "410000000000010B"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000010C"
+					type: "item"
+					item: "minecraft:echo_shard"
+					count: 2
+				}
+			]
+		}
+	]
+}

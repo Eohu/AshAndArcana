@@ -1,0 +1,13 @@
+{
+  "type": "apoli:action_on_callback",
+  "name": "【初始武器与防具数据】（首次确认自动穿戴发放）",
+  "description": "• 主手武器：铁阔剑（攻击伤害 9.0｜削韧冲击 3.6｜破甲 15%｜史诗巨剑模组）\n• 副手与防具：坚固铁盾 + 全套锁链重甲（总计基础护甲 +12）\n• 随身补给：金苹果 ×4、熟牛排 ×12",
+  "entity_action_gained": {
+    "type": "origins:execute_command",
+    "command": "tag @s add ash_gained_vanguard"
+  },
+  "entity_action_lost": {
+    "type": "origins:execute_command",
+    "command": "tag @s remove ash_class_vanguard"
+  }
+}

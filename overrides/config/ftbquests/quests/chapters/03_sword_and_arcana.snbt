@@ -1,0 +1,360 @@
+{
+	id: "2000000000000082"
+	group: "1000000000000002"
+	order_index: 2
+	filename: "03_sword_and_arcana"
+	title: "&d第三章 · 剑魔殿堂"
+	icon: "irons_spellbooks:arcane_anvil"
+	subtitle: ["魔剑注魔、符文神兵、深层秘银与八大法术学派精研"]
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3000000000000079"
+			x: -4.2d
+			y: -1.8d
+			title: "抄写秘仪：法术抄写台"
+			subtitle: "扩容并编排你的核心法术书"
+			description: ["在【法术抄写台】中更换高品质法术书并自由搭配各学派攻击、位移与治疗卷轴。"]
+			icon: "irons_spellbooks:inscription_table"
+			tasks: [
+				{
+					id: "4100000000000055"
+					type: "item"
+					item: "irons_spellbooks:inscription_table"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000056"
+					type: "item"
+					item: "irons_spellbooks:iron_spell_book"
+				}
+				{
+					id: "5100000000000057"
+					type: "item"
+					item: "irons_spellbooks:common_ink"
+					count: 2
+				}
+				{
+					id: "5100000000000058"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "300000000000007A"
+			x: -4.2d
+			y: 1.8d
+			title: "定向撰卷：炼金锅与卷轴撰写台"
+			subtitle: "告别纯看脸，自制定向学派卷轴"
+			description: [
+				"• &e【炼金锅】&r：融化废旧卷轴提炼各级墨水，或熬制强效法系秘药；"
+				"• &b【卷轴撰写台】&r：放入墨水、纸与对应学派媒材（烈焰棒=火、冰封骨=冰、雷电瓶=雷、猩红瓶=血、神圣珍珠=圣、末影珍珠=末影），定向撰写指定学派法术！"
+			]
+			icon: "irons_spellbooks:scroll_forge"
+			tasks: [
+				{
+					id: "4100000000000059"
+					type: "item"
+					item: "irons_spellbooks:alchemist_cauldron"
+				}
+				{
+					id: "410000000000005A"
+					type: "item"
+					item: "irons_spellbooks:scroll_forge"
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000005B"
+					type: "item"
+					item: "irons_spellbooks:blank_rune"
+					count: 2
+				}
+				{
+					id: "510000000000005C"
+					type: "item"
+					item: "irons_spellbooks:uncommon_ink"
+					count: 2
+				}
+				{
+					id: "510000000000005D"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "300000000000007B"
+			x: -1.2d
+			y: -1.8d
+			title: "&d魔剑注魔：解锁奥术铁砧"
+			subtitle: "将主动法术直接注入近战名刀巨剑"
+			description: [
+				"以【初火讨伐徽记】锻造的 &d【奥术铁砧】&r 支持："
+				"1. 将两张同级卷轴合成为更高星级；"
+				"2. &e武器法术注魔&r：把法术直接注入任意近战刀剑中，挥剑之余一键瞬发剑气或增益；"
+				"3. 为法袍与战法甲镶嵌属性升级法球！"
+			]
+			icon: "irons_spellbooks:arcane_anvil"
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: ["3000000000000079"]
+			tasks: [
+				{
+					id: "410000000000005E"
+					type: "item"
+					item: "irons_spellbooks:arcane_anvil"
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000005F"
+					type: "item"
+					item: "irons_spellbooks:lesser_spell_slot_upgrade"
+				}
+				{
+					id: "5100000000000060"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5200000000000061"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "300000000000007C"
+			x: -1.2d
+			y: 1.8d
+			title: "&6神铸词条：高阶重铸台"
+			subtitle: "解锁史诗与神话级暗金装备词条"
+			description: [
+				"以【初火讨伐徽记】升级的 &6【重铸台】&r 可消耗玄奥沙与神铸珍珠，为武器护甲赋予强悍的史诗/神话词条与多颗宝石孔位！"
+			]
+			icon: "apotheosis:reforging_table"
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: ["300000000000007A"]
+			tasks: [
+				{
+					id: "4100000000000062"
+					type: "item"
+					item: "apotheosis:reforging_table"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000063"
+					type: "item"
+					item: "apotheosis:epic_material"
+					count: 4
+				}
+				{
+					id: "5100000000000064"
+					type: "item"
+					item: "apotheosis:gem_dust"
+					count: 8
+				}
+				{
+					id: "5100000000000065"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "300000000000007D"
+			x: 1.8d
+			y: -2.6d
+			title: "符文神兵：符文石板锻造"
+			subtitle: "全部符文与神话武器均已适配史诗战斗动作"
+			description: [
+				"在锻造台以 &b【符文石板】&r 为模板，放入任意 Simply Swords 钻石武器 + 1 个【奥术锭】，即可铸造符文阔剑、符文武士刀、符文战戟等元素神兵（原版下界合金武器 + 钻石的路线同样保留；符文石板可用初火徽记合成、遗迹宝箱开出，或在公会商店兑换）。"
+			]
+			icon: "simplyswords:runic_tablet"
+			shape: "diamond"
+			dependencies: ["300000000000007B"]
+			tasks: [
+				{
+					id: "4100000000000066"
+					type: "item"
+					item: "simplyswords:runic_tablet"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000067"
+					type: "item"
+					item: "simplyswords:runefused_gem"
+				}
+				{
+					id: "5100000000000068"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "300000000000007E"
+			x: 1.8d
+			y: 0.0d
+			title: "深渊秘银：高阶奥术金属"
+			subtitle: "深板岩层中的璀璨魔银"
+			description: [
+				"在深板岩层开采【秘银矿石】冶炼【秘银锭】，用于打造高阶法典、破法者名剑与秘银织物。"
+			]
+			icon: "irons_spellbooks:mithril_ingot"
+			shape: "diamond"
+			dependencies: ["300000000000007B"]
+			tasks: [
+				{
+					id: "4100000000000069"
+					type: "item"
+					item: "irons_spellbooks:mithril_ingot"
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000006A"
+					type: "item"
+					item: "irons_spellbooks:mana_ring"
+				}
+				{
+					id: "510000000000006B"
+					type: "item"
+					item: "irons_spellbooks:epic_ink"
+				}
+				{
+					id: "510000000000006C"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "300000000000007F"
+			x: 1.8d
+			y: 2.6d
+			title: "遗迹猎手：探险家指南针"
+			subtitle: "一键定位所有下界与末地 Boss 祭坛"
+			description: [
+				"手持 &6【探险家指南针】&r 右键搜索结构名称，即可精准导航至烈焰竞技场、灵魂铁匠铺、沉没之城、远古工厂等所有 Boss 舞台！"
+			]
+			icon: "explorerscompass:explorerscompass"
+			shape: "diamond"
+			dependencies: ["300000000000007C"]
+			tasks: [
+				{
+					id: "410000000000006D"
+					type: "item"
+					item: "explorerscompass:explorerscompass"
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000006E"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "510000000000006F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5200000000000070"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3000000000000080"
+			x: 4.8d
+			y: -1.5d
+			title: "战法甲胄：奥术布匹与魔战袍"
+			subtitle: "重甲防御与高额法力兼得"
+			description: ["织造【奥术布匹】制作各学派大师法袍，或与下界合金甲融合为【下界合金战法套装】！"]
+			icon: "irons_spellbooks:netherite_mage_chestplate"
+			shape: "rsquare"
+			dependencies: ["300000000000007E"]
+			tasks: [
+				{
+					id: "4100000000000071"
+					type: "item"
+					item: "irons_spellbooks:magic_cloth"
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000072"
+					type: "item"
+					item: "irons_spellbooks:magic_cloth"
+					count: 2
+				}
+				{
+					id: "5100000000000073"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5200000000000074"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "3000000000000081"
+			x: 4.8d
+			y: 1.5d
+			title: "禁咒宗师：史诗与传说墨迹"
+			subtitle: "登峰造极的施法境界"
+			description: ["提纯获取【史诗墨水】与【传说墨水】，将你的招牌法术升至满星传说品质！"]
+			icon: "irons_spellbooks:legendary_ink"
+			shape: "rsquare"
+			dependencies: ["300000000000007E"]
+			tasks: [
+				{
+					id: "4100000000000075"
+					type: "item"
+					item: "irons_spellbooks:epic_ink"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000076"
+					type: "item"
+					item: "irons_spellbooks:legendary_ink"
+				}
+				{
+					id: "5100000000000077"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5200000000000078"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+		}
+	]
+}

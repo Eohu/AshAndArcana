@@ -1,0 +1,37 @@
+{
+  "type": "origins:attribute",
+  "name": "【常驻属性面板】重装血统",
+  "description": "• 最大生命值：+6（开局 13 颗心）\n• 基础护甲值：+4  |  盔甲韧性：+2\n• 击退抗性：+30%  |  移动速度：-5%",
+  "modifiers": [
+    {
+      "name": "Vanguard max health",
+      "attribute": "minecraft:generic.max_health",
+      "value": 6,
+      "operation": "addition"
+    },
+    {
+      "name": "Vanguard armor",
+      "attribute": "minecraft:generic.armor",
+      "value": 4,
+      "operation": "addition"
+    },
+    {
+      "name": "Vanguard toughness",
+      "attribute": "minecraft:generic.armor_toughness",
+      "value": 2,
+      "operation": "addition"
+    },
+    {
+      "name": "Vanguard knockback res",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "value": 0.3,
+      "operation": "addition"
+    },
+    {
+      "name": "Vanguard heavy stride",
+      "attribute": "minecraft:generic.movement_speed",
+      "value": -0.05,
+      "operation": "multiply_base"
+    }
+  ]
+}

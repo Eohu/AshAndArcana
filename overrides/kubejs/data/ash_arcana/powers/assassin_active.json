@@ -1,0 +1,54 @@
+{
+  "type": "origins:active_self",
+  "name": "【主动觉醒技】暗影潜袭（按 [Z] 释放｜冷却 30 秒）",
+  "description": "隐入暗影迷雾，获得 6 秒【隐身】、【速度 II】与【力量 II】（近战爆发大幅飙升），脱离仇恨或绕背一击必杀！",
+  "cooldown": 600,
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/resource_bar.png",
+    "bar_index": 4
+  },
+  "key": {
+    "key": "key.origins.primary_active",
+    "continuous": false
+  },
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:apply_effect",
+        "effects": [
+          {
+            "effect": "minecraft:invisibility",
+            "duration": 120,
+            "amplifier": 0,
+            "show_particles": false,
+            "show_icon": true
+          },
+          {
+            "effect": "minecraft:speed",
+            "duration": 120,
+            "amplifier": 1,
+            "show_particles": false,
+            "show_icon": true
+          },
+          {
+            "effect": "minecraft:strength",
+            "duration": 120,
+            "amplifier": 1,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      {
+        "type": "origins:play_sound",
+        "sound": "minecraft:entity.enderman.teleport"
+      },
+      {
+        "type": "origins:execute_command",
+        "command": "tag @s add ash_skill_assassin"
+      }
+    ]
+  }
+}

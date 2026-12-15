@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:longsword",
+  "attributes": {
+    "common": {
+      "armor_negation": 22,
+      "impact": 3.1,
+      "max_strikes": 4
+    }
+  }
+}
