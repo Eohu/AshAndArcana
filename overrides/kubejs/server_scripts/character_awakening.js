@@ -208,14 +208,213 @@ function revokeCrownGodMode(player, server, withSlowFall) {
   }
 }
 
-// 通用圣印防丢失兜底：未选角色且主背包/副手缺失圣印时自动补发 1 枚，避免丢弃/死亡遗失后卡住觉醒
+// 读取 Origins 真实职业容器（避免仅凭持久化布尔标记误判而覆盖已觉醒职业）
+let IOriginContainerClass = null
+try {
+  IOriginContainerClass = Java.loadClass('io.github.edwinmindcraft.origins.api.capabilities.IOriginContainer')
+} catch (e) {
+  IOriginContainerClass = null
+}
+
+function extractResourceLocation(resourceKey) {
+  if (!resourceKey) return ''
+  try {
+    if (typeof resourceKey.location === 'function') {
+      return String(resourceKey.location())
+    }
+  } catch (e) {}
+  // 兜底解析 ResourceKey[registry / namespace:path]
+  let raw = String(resourceKey)
+  let slashIdx = raw.lastIndexOf('/')
+  let endIdx = raw.lastIndexOf(']')
+  if (slashIdx !== -1 && endIdx > slashIdx) {
+    return raw.substring(slashIdx + 1, endIdx).trim()
+  }
+  return raw
+}
+
+function getActualOriginState(player) {
+  if (!IOriginContainerClass) {
+    return { known: false, originId: null, classId: null }
+  }
+  try {
+    let opt = IOriginContainerClass.get(player)
+    if (!opt || !opt.isPresent()) {
+      return { known: false, originId: null, classId: null }
+    }
+    let container = opt.orElse(null)
+    if (!container) {
+      return { known: false, originId: null, classId: null }
+    }
+    let originsMap = container.getOrigins()
+    let entries = originsMap.entrySet().toArray()
+    let foundOriginId = 'origins:empty'
+    for (let i = 0; i < entries.length; i++) {
+      let layerId = extractResourceLocation(entries[i].getKey())
+      if (layerId === 'origins:origin') {
+        foundOriginId = extractResourceLocation(entries[i].getValue())
+        break
+      }
+    }
+    let classId = null
+    if (foundOriginId && foundOriginId.indexOf('ash_arcana:') === 0) {
+      let candidate = foundOriginId.substring('ash_arcana:'.length)
+      if (CLASS_DATA[candidate]) {
+        classId = candidate
+      }
+    }
+    return { known: true, originId: foundOriginId, classId: classId }
+  } catch (e) {
+    return { known: false, originId: null, classId: null }
+  }
+}
+
+function syncClassTag(player, classId) {
+  if (!classId || !CLASS_DATA[classId]) return
+  let tags = player.tags
+  let classIds = Object.keys(CLASS_DATA)
+  for (let i = 0; i < classIds.length; i++) {
+    let id = classIds[i]
+    if (id !== classId) {
+      tags.remove(`ash_class_${id}`)
+    }
+  }
+  tags.add(`ash_class_${classId}`)
+}
+
+// 辅助：优先穿戴到对应空盔甲/副手栏位，若栏位已有物品则放入背包
+function equipSlotOrGive(server, player, slotName, currentItem, itemId) {
+  if (!itemId) return
+  if (!currentItem || currentItem.empty) {
+    server.runCommandSilent(`item replace entity ${player.username} ${slotName} with ${itemId}`)
+  } else {
+    player.give(itemId)
+  }
+}
+
+// 统一落地已选职业：写入持久化职业 ID、同步标签，并在首次觉醒时发放初始武装与基础战技
+function finalizeClassSelection(server, player, classId, isSilentRestore) {
+  let info = CLASS_DATA[classId]
+  if (!info) return
+
+  let pData = player.persistentData
+  syncClassTag(player, classId)
+  pData.putString('ash_arcana_class_id', classId)
+  pData.putBoolean('ash_arcana_class_chosen', true)
+  pData.putBoolean('ash_arcana_opening_popup', false)
+
+  if (!pData.getBoolean('ash_arcana_gear_granted')) {
+    pData.putBoolean('ash_arcana_gear_granted', true)
+
+    equipSlotOrGive(server, player, 'armor.head', player.headArmorItem, info.armor.head)
+    equipSlotOrGive(server, player, 'armor.chest', player.chestArmorItem, info.armor.chest)
+    equipSlotOrGive(server, player, 'armor.legs', player.legsArmorItem, info.armor.legs)
+    equipSlotOrGive(server, player, 'armor.feet', player.feetArmorItem, info.armor.feet)
+    equipSlotOrGive(server, player, 'weapon.offhand', player.offHandItem, info.armor.offhand)
+
+    for (let k = 0; k < info.items.length; k++) {
+      player.give(info.items[k])
+    }
+
+    // 自动习得闪避与格挡技能，落地即可翻滚/滑步拼刀
+    let starterSkills = STARTER_COMBAT_SKILLS[classId]
+    server.runCommandSilent(`epicfight skill add ${player.username} dodge ${starterSkills.dodge}`)
+    server.runCommandSilent(`epicfight skill add ${player.username} guard ${starterSkills.guard}`)
+
+    server.runCommandSilent(
+      `playsound minecraft:ui.toast.challenge_complete master ${player.username} ~ ~ ~ 0.85 1.1`
+    )
+    player.tell(
+      Text.gold('✦ 宿命觉醒！你已化身为 ')
+        .append(Text.yellow(info.title))
+        .append(Text.gold('，专属属性、主动觉醒技 [Z]、闪避/格挡战技与初始武装已全部就绪！'))
+    )
+    return
+  }
+
+  if (!isSilentRestore) {
+    server.runCommandSilent(
+      `playsound minecraft:block.beacon.power_select master ${player.username} ~ ~ ~ 1.0 1.15`
+    )
+    player.tell(
+      Text.lightPurple('✦ 转职完成！你的角色能力与属性已切换为 ')
+        .append(Text.yellow(info.title))
+        .append(Text.gray('（初始装备仅首次觉醒发放）。'))
+    )
+  }
+}
+
+// 消费 Origins 选角回调打上的 ash_gained_<职业> 标签（在 tick、登录、重生前都可立即调用）
+function processPendingClassSelection(server, player) {
+  let tags = player.tags
+  let classIds = Object.keys(CLASS_DATA)
+  let handled = false
+  for (let i = 0; i < classIds.length; i++) {
+    let classId = classIds[i]
+    let gainedTag = `ash_gained_${classId}`
+    if (tags.contains(gainedTag)) {
+      tags.remove(gainedTag)
+      let pData = player.persistentData
+      let silentRestore = pData.getBoolean('ash_arcana_silent_restore')
+      if (silentRestore) {
+        pData.putBoolean('ash_arcana_silent_restore', false)
+      }
+      finalizeClassSelection(server, player, classId, silentRestore)
+      handled = true
+    }
+  }
+  return handled
+}
+
+// 通用职业持久化护盾 + 圣印防丢失兜底：
+// 1. 先消费挂起的选角回调标签，并核对 Origins 真实职业，绝不把已觉醒职业洗回未觉醒；
+// 2. 若玩家已觉醒但因异常导致 Origin 为空，则按持久化职业 ID 自动恢复；
+// 3. 仅在确认尚未觉醒且主背包/副手缺失圣印时才补发圣印。
 function ensureAwakeningSigilIfMissing(server, player) {
+  processPendingClassSelection(server, player)
+
   const pData = player.persistentData
+  const actual = getActualOriginState(player)
+
+  // 情况 1：Origins 容器中已经是合法六大职业之一 -> 同步持久化状态与职业标签，绝不重置
+  if (actual.classId) {
+    if (!pData.getBoolean('ash_arcana_gear_granted')) {
+      finalizeClassSelection(server, player, actual.classId, true)
+    } else {
+      pData.putString('ash_arcana_class_id', actual.classId)
+      pData.putBoolean('ash_arcana_class_chosen', true)
+      pData.putBoolean('ash_arcana_opening_popup', false)
+      syncClassTag(player, actual.classId)
+    }
+    return
+  }
+
+  // 情况 2：持久化已记录职业（已觉醒玩家），但当前 Origin 异常丢失（例如转职弹窗中途死亡/断线）-> 自动恢复原职业
+  const savedClassId = String(pData.getString('ash_arcana_class_id') || '')
+  if (savedClassId && CLASS_DATA[savedClassId]) {
+    pData.putBoolean('ash_arcana_class_chosen', true)
+    pData.putBoolean('ash_arcana_opening_popup', false)
+    syncClassTag(player, savedClassId)
+    if (actual.known && actual.originId !== `ash_arcana:${savedClassId}`) {
+      pData.putBoolean('ash_arcana_silent_restore', true)
+      server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:${savedClassId}`)
+      player.tell(
+        Text.yellow('✦ 已为你自动恢复已觉醒职业：')
+          .append(Text.gold(CLASS_DATA[savedClassId].title))
+          .append(Text.yellow('。'))
+      )
+    }
+    return
+  }
+
   if (pData.getBoolean('ash_arcana_class_chosen')) return
 
+  // 情况 3：真正尚未觉醒的玩家
   if (pData.getBoolean('ash_arcana_opening_popup')) {
     pData.putBoolean('ash_arcana_opening_popup', false)
-    server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:unawakened`)
+    if (!actual.known || actual.originId === 'origins:empty') {
+      server.runCommandSilent(`origin set ${player.username} origins:origin ash_arcana:unawakened`)
+    }
     if (!hasItemInInventoryOrHand(player, 'kubejs:awakening_sigil')) {
       player.give('kubejs:awakening_sigil')
     }
@@ -333,79 +532,18 @@ ItemEvents.rightClicked('kubejs:crown_of_cataclysm', event => {
   }
 })
 
-// 辅助：优先穿戴到对应空盔甲/副手栏位，若栏位已有物品则放入背包
-function equipSlotOrGive(server, player, slotName, currentItem, itemId) {
-  if (!itemId) return
-  if (!currentItem || currentItem.empty) {
-    server.runCommandSilent(`item replace entity ${player.username} ${slotName} with ${itemId}`)
-  } else {
-    player.give(itemId)
-  }
-}
-
 // 3. 监听弹窗确认选角回调 & 角色主动觉醒技特效
 PlayerEvents.tick(event => {
   const player = event.player
-  // 用实体 tickCount 节流（每 5 tick 检查一次）
-  if (player.tickCount % 5 !== 0) return
+  // KubeJS EntityMixin 将 Entity.tickCount (f_19797_) 重映射为 age，不可使用 player.tickCount（恒为 undefined）
+  const tick = player.age | 0
+  if (tick % 5 !== 0) return
 
   const server = event.server
   const tags = player.tags
 
-  // A. 检测玩家在弹窗中确认选择的角色（Rhino 下避免 for-of 解构与循环内 const）
-  const classIds = Object.keys(CLASS_DATA)
-  for (let i = 0; i < classIds.length; i++) {
-    let classId = classIds[i]
-    let info = CLASS_DATA[classId]
-    let gainedTag = `ash_gained_${classId}`
-    if (tags.contains(gainedTag)) {
-      tags.remove(gainedTag)
-      for (let j = 0; j < classIds.length; j++) {
-        tags.remove(`ash_class_${classIds[j]}`)
-      }
-      tags.add(`ash_class_${classId}`)
-
-      player.persistentData.putBoolean('ash_arcana_class_chosen', true)
-      player.persistentData.putBoolean('ash_arcana_opening_popup', false)
-
-      if (!player.persistentData.getBoolean('ash_arcana_gear_granted')) {
-        player.persistentData.putBoolean('ash_arcana_gear_granted', true)
-
-        equipSlotOrGive(server, player, 'armor.head', player.headArmorItem, info.armor.head)
-        equipSlotOrGive(server, player, 'armor.chest', player.chestArmorItem, info.armor.chest)
-        equipSlotOrGive(server, player, 'armor.legs', player.legsArmorItem, info.armor.legs)
-        equipSlotOrGive(server, player, 'armor.feet', player.feetArmorItem, info.armor.feet)
-        equipSlotOrGive(server, player, 'weapon.offhand', player.offHandItem, info.armor.offhand)
-
-        for (let k = 0; k < info.items.length; k++) {
-          player.give(info.items[k])
-        }
-
-        // 自动习得闪避与格挡技能，落地即可翻滚/滑步拼刀
-        let starterSkills = STARTER_COMBAT_SKILLS[classId]
-        server.runCommandSilent(`epicfight skill add ${player.username} dodge ${starterSkills.dodge}`)
-        server.runCommandSilent(`epicfight skill add ${player.username} guard ${starterSkills.guard}`)
-
-        server.runCommandSilent(
-          `playsound minecraft:ui.toast.challenge_complete master ${player.username} ~ ~ ~ 0.85 1.1`
-        )
-        player.tell(
-          Text.gold('✦ 宿命觉醒！你已化身为 ')
-            .append(Text.yellow(info.title))
-            .append(Text.gold('，专属属性、主动觉醒技 [Z]、闪避/格挡战技与初始武装已全部就绪！'))
-        )
-      } else {
-        server.runCommandSilent(
-          `playsound minecraft:block.beacon.power_select master ${player.username} ~ ~ ~ 1.0 1.15`
-        )
-        player.tell(
-          Text.lightPurple('✦ 转职完成！你的角色能力与属性已切换为 ')
-            .append(Text.yellow(info.title))
-            .append(Text.gray('（初始装备仅首次觉醒发放）。'))
-        )
-      }
-    }
-  }
+  // A. 检测玩家在弹窗中确认选择的角色
+  processPendingClassSelection(server, player)
 
   // B. 角色主动觉醒技 [Z] 额外动作与粒子表现
   if (tags.contains('ash_skill_vanguard')) {
@@ -489,7 +627,7 @@ PlayerEvents.tick(event => {
       for (let d = 0; d < CROWN_DEBUFFS.length; d++) {
         player.removeEffect(CROWN_DEBUFFS[d])
       }
-      if (player.tickCount % 20 === 0) {
+      if (tick % 20 === 0) {
         server.runCommandSilent(`particle minecraft:end_rod ${player.x} ${player.y + 0.6} ${player.z} 0.35 0.5 0.35 0.01 2`)
       }
     }
@@ -516,7 +654,10 @@ EntityEvents.death(event => {
   const killer = event.source && event.source.player
   if (!killer) return
 
-  if (killer.tags.contains('ash_class_necromancer') && event.entity.monster) {
+  const isNecromancer =
+    killer.persistentData.getString('ash_arcana_class_id') === 'necromancer' ||
+    killer.tags.contains('ash_class_necromancer')
+  if (isNecromancer && event.entity.monster) {
     killer.heal(3.0)
   }
 
