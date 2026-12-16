@@ -1,0 +1,212 @@
+{
+	id: "2A00000000000004"
+	group: "1000000000000004"
+	order_index: 1
+	filename: "08_class_arcanist"
+	title: "&5星辉学者 · 职业专精殿堂"
+	icon: "kubejs:arcanist_myriad_staff_t3"
+	subtitle: ["五步成长：职业心法 → 一阶神器 → 二觉 → 流派组件 → 三阶觉醒"]
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3A0000000000000E"
+			x: -6.0d
+			y: 0.0d
+			title: "&5星辉学者：职业心法与配装指南"
+			subtitle: "先读心法 · 再选天赋 · 再看流派"
+			description: [
+				"你选择了 &5星辉学者&r。在开始锻造前先理解本职业的核心玩法："
+				"• &b【奥术星脉】优先法强、最大法力与回蓝；【迅影生存】补移速和生命。&r"
+				"• 按 &e[N]&r 打开 Pufferfish’s Skills 天赋树；击杀怪物会积累天赋经验并自动获得天赋点，天赋点死亡不会清空。"
+				"• 按 &e[O]&r 查看职业面板；按 &6[G]&r 打开任务书；按 &e[左 Alt]&r 打开 Relics 遗物能力栏。"
+				"• Relics / More Relics / Reliquified Artifacts 会把旧 Artifacts 饰品转换为可积累经验进阶的遗物；诅咒与圣契界面可在 Relics 轮盘中查看。"
+				"• 主手符合本职业的武器时自动触发 &6[职业专精共鸣]&r，并把提示显示在物品说明中。"
+				"完成任务后会赠送 &b2× 神秘卷轴袋&r 与 &61× 战斗技能书&r，帮助你补齐法术与战斗技能。"
+			]
+			icon: "kubejs:arcanist_starlight_staff_t1"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["300000000000001D"]
+			tasks: [
+				{
+					id: "4A00000000000010"
+					type: "checkmark"
+					title: "我已读完职业心法并打开过天赋树"
+				}
+			]
+			rewards: [
+				{
+					id: "5A0000000000001C"
+					type: "item"
+					item: "kubejs:mystery_scroll_pouch"
+					count: 2
+				}
+				{
+					id: "5A0000000000001D"
+					type: "item"
+					item: {
+						id: "epicfight:skillbook"
+						Count: 1b
+						tag: {
+							skill: "epicfight:emergency_escape"
+						}
+					}
+				}
+				{
+					id: "5A0000000000001E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A0000000000000F"
+			x: -3.0d
+			y: 0.0d
+			title: "&d一阶本命神器：&5星辉学者初铸"
+			subtitle: "工作台锻造 · 不消耗 Boss 强制进度"
+			description: [
+				"锻造一阶本命神器。配方使用 &e钻石、本职业技能材料块与奥术锭&r，可在任意工作台完成；"
+				"如果暂时缺少奥术锭，可先在主世界第一纪元/天境前期收集材料；本命神器不是主线唯一通关条件，不必强行提前。"
+				"一阶神器会在对应职业手中提供本命共鸣与基础特效。"
+			]
+			icon: "kubejs:arcanist_starlight_staff_t1"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A0000000000000E"]
+			tasks: [
+				{
+					id: "4A00000000000011"
+					type: "item"
+					item: "kubejs:arcanist_starlight_staff_t1"
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "5A0000000000001F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000020"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3A00000000000010"
+			x: 0.0d
+			y: 0.0d
+			title: "&6二阶英雄与职业二觉"
+			subtitle: "持有二阶神器即永久解锁"
+			description: [
+				"将一阶神器升级到二阶。你可以走 &b天境紫晶石路线&r，也可以使用 &e纯原版材料保底路线&r；两条路线都不依赖 Boss 强制击杀。"
+				"拿到二阶神器（或更高级的三阶神器）后，系统会在下一次检查时自动永久解锁你的 &6职业二觉&r。"
+				"二觉会强化本职业的专精共鸣：重骑更硬、学者法强与回蓝更高、剑圣雷击更频繁、圣骑圣光更强、刺客暴击更凶、死灵吸血更足。"
+				"二觉状态保存在玩家存档中，死亡/重登不会丢失。"
+			]
+			icon: "kubejs:arcanist_astral_wand_t2"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A0000000000000F"]
+			tasks: [
+				{
+					id: "4A00000000000012"
+					type: "item"
+					item: "kubejs:arcanist_astral_wand_t2"
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000021"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5A00000000000022"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000011"
+			x: 3.0d
+			y: 0.0d
+			title: "&b流派组件与配装成型"
+			subtitle: "结合新模组打造完整 Build"
+			description: [
+				"Cataclysm Spellbooks 扩展法术、Aether 法杖、Iron’s Spellbooks 法杖与法术书可作为流派组件。"
+				"这是一条可选装备路线；装备检查完成后可继续三阶觉醒。"
+				"如果你没有某件推荐装备，也可以用旧模组装备过渡；本任务不强制拥有任何外部 Boss 掉落物。"
+			]
+			icon: "kubejs:arcanist_astral_wand_t2"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000010"]
+			tasks: [
+				{
+					id: "4A00000000000013"
+					type: "checkmark"
+					title: "我已明确本职业的流派组件与配装方向"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000023"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5A00000000000024"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3A00000000000012"
+			x: 6.0d
+			y: 0.0d
+			title: "&4三阶神罚觉醒：&5星辉学者终局"
+			subtitle: "完成本命神器锻造链"
+			description: [
+				"一阶：星辉微光法杖；二阶：苍穹星轨魔杖；三阶：万法星海终焉权杖。"
+				"三阶升级可选 &b彼岸/灾变材料路线&r（强化回声碎片 + 虚空核心），也保留 &e纯下界合金与钻石块保底路线&r；不会因为无法击杀某个 Boss 而卡死。"
+				"三阶神器会进一步强化该职业的专属特效；持有三阶神器本身也会持续生效。"
+			]
+			icon: "kubejs:arcanist_myriad_staff_t3"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000011"]
+			tasks: [
+				{
+					id: "4A00000000000014"
+					type: "item"
+					item: "kubejs:arcanist_myriad_staff_t3"
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000025"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5A00000000000026"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+	]
+}

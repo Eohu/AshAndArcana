@@ -1,0 +1,78 @@
+{
+  "blade_root": {
+    "x": 0,
+    "y": 0,
+    "definition": "blade_root",
+    "root": true
+  },
+  "blade_1": {
+    "x": -224.0,
+    "y": 64,
+    "definition": "blade_1"
+  },
+  "blade_2": {
+    "x": -160.0,
+    "y": 64,
+    "definition": "blade_2"
+  },
+  "blade_3": {
+    "x": -96.0,
+    "y": 64,
+    "definition": "blade_3"
+  },
+  "blade_4": {
+    "x": -32.0,
+    "y": 64,
+    "definition": "blade_4"
+  },
+  "blade_5": {
+    "x": 32.0,
+    "y": 64,
+    "definition": "blade_5"
+  },
+  "blade_6": {
+    "x": 96.0,
+    "y": 64,
+    "definition": "blade_6"
+  },
+  "blade_7": {
+    "x": 160.0,
+    "y": 64,
+    "definition": "blade_7"
+  },
+  "blade_8": {
+    "x": 224.0,
+    "y": 64,
+    "definition": "blade_8"
+  },
+  "blade_9": {
+    "x": -144.0,
+    "y": 128,
+    "definition": "blade_9"
+  },
+  "blade_10": {
+    "x": -48.0,
+    "y": 128,
+    "definition": "blade_10"
+  },
+  "blade_11": {
+    "x": 48.0,
+    "y": 128,
+    "definition": "blade_11"
+  },
+  "blade_12": {
+    "x": 144.0,
+    "y": 128,
+    "definition": "blade_12"
+  },
+  "blade_13": {
+    "x": -72,
+    "y": 192,
+    "definition": "blade_13"
+  },
+  "blade_14": {
+    "x": 72,
+    "y": 192,
+    "definition": "blade_14"
+  }
+}

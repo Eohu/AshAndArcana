@@ -1,0 +1,378 @@
+{
+  "arcane_root": {
+    "title": {
+      "text": "星脉启蒙"
+    },
+    "description": "＋20 最大法力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:enchanted_book"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 20.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_1": {
+    "title": {
+      "text": "星辉蓝池"
+    },
+    "description": "＋20 最大法力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 20.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_2": {
+    "title": {
+      "text": "星轨增幅"
+    },
+    "description": "＋4% 法术强度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_3": {
+    "title": {
+      "text": "星海回响"
+    },
+    "description": "＋4% 法力回复",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_4": {
+    "title": {
+      "text": "秘法余韵"
+    },
+    "description": "＋3% 冷却缩减",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_5": {
+    "title": {
+      "text": "万法通达"
+    },
+    "description": "＋3% 施法时间缩减",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:experience_bottle"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_6": {
+    "title": {
+      "text": "法术护盾"
+    },
+    "description": "＋20 最大法力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 20.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_7": {
+    "title": {
+      "text": "召唤增幅"
+    },
+    "description": "＋4% 法术强度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_pearl"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_8": {
+    "title": {
+      "text": "灵能专精"
+    },
+    "description": "＋4% 法力回复",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:quartz"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_9": {
+    "title": {
+      "text": "奥术超载"
+    },
+    "description": "＋6% 法术强度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:emerald"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_10": {
+    "title": {
+      "text": "星界回廊"
+    },
+    "description": "＋40 最大法力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": 40.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_11": {
+    "title": {
+      "text": "元素支配"
+    },
+    "description": "＋4% 法术抗性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:end_crystal"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_12": {
+    "title": {
+      "text": "群星共鸣"
+    },
+    "description": "＋10% 召唤物伤害",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dragon_breath"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:summon_damage",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_13": {
+    "title": {
+      "text": "虚空星海"
+    },
+    "description": "＋10% 法术强度、＋6% 法力回复",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:echo_shard"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_power",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:mana_regen",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arcane_14": {
+    "title": {
+      "text": "万法归墟"
+    },
+    "description": "＋6% 冷却缩减、＋6% 施法时间缩减",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  }
+}

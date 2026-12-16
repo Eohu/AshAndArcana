@@ -1,3 +1,7 @@
+// LEGACY v2 分发脚本：v3.0 官方分发仅使用 build_full_zip.mjs 生成的离线 zip。
+// 本脚本仍会打包 overrides/mods，且 lock 中的 4 个 FTB 依赖来自 CurseForge；
+// 按 Modrinth .mrpack 规范这些下载域不被允许，因此不要将其产物当作 v3.0 官方安装包。
+
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
@@ -7,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PACK_ROOT = path.resolve(__dirname, "..");
 const LOCK_PATH = path.join(PACK_ROOT, "modlist.lock.json");
 const OVERRIDES_DIR = path.join(PACK_ROOT, "overrides");
-const OUT_MRPACK = path.join(PACK_ROOT, "Ash-and-Arcana-2.0.0.mrpack");
+const OUT_MRPACK = path.join(PACK_ROOT, "Ash-and-Arcana-3.0.0.mrpack");
 
 // Copy lockfile from scratch if not yet in project root
 const SCRATCH_LOCK = "C:\\Users\\Eohu\\.gemini\\antigravity\\brain\\34dbbc70-aba9-4803-b7b6-056f934bf6dd\\scratch\\resolved_mods.json";
@@ -70,10 +74,10 @@ const files = lockData.items
 const modrinthIndex = {
   formatVersion: 1,
   game: "minecraft",
-  versionId: "2.0.0",
-  name: "灰烬与奥术 Ash and Arcana v2",
+  versionId: "3.0.0",
+  name: "灰烬与奥术 Ash and Arcana v3",
   summary:
-    "1.20.1 剑与魔法整合包 v2.0：一次性圣印触发六大角色能力/装备数据选择弹窗 + 正统 FTB Quests 六章任务与公会金币商店 + 史诗战斗 180+ 武器动作适配 + 铁之咒语 + 三纪元巨型 Boss（8G~12G 高帧优化）",
+    "1.20.1 剑与魔法整合包 v3.0：六大职业专精与本命神器、Pufferfish 四系天赋、14 章 FTB Quests、天境与深暗彼岸双维度、Relics/Bountiful 联动、119 个模组（16G 内存基线）",
   files,
   dependencies: {
     minecraft: lockData.mc_version,

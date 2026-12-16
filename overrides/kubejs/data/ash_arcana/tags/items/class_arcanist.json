@@ -1,0 +1,228 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:cloud_staff",
+      "required": false
+    },
+    {
+      "id": "aether:nature_staff",
+      "required": false
+    },
+    {
+      "id": "alshanex_familiars:familiar_spellbook",
+      "required": false
+    },
+    {
+      "id": "alshanex_familiars:sound_spell_book",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:abyss_spell_book",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:bloom_stone_staff",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:codex_of_malice_spell_book",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:coral_staff",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:desert_spell_book",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:fake_wudjets_staff",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:ignis_spell_book",
+      "required": false
+    },
+    {
+      "id": "cataclysm_spellbooks:void_staff",
+      "required": false
+    },
+    {
+      "id": "celestisynth:celestial_spell_book",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sonorous_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blaze_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:copper_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cursed_doll_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:diamond_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dragonskin_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:druidic_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:evoker_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:gold_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:graybeard_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:hither_thither_wand",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:iron_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:lightning_rod",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:necronomicon_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:netherite_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyrium_staff",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:rotten_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:staff_of_the_nines",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:villager_spell_book",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:wimpy_spell_book",
+      "required": false
+    },
+    "kubejs:arcanist_astral_wand_t2",
+    "kubejs:arcanist_myriad_staff_t3",
+    "kubejs:arcanist_starlight_staff_t1",
+    {
+      "id": "mowziesmobs:sculptor_staff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:aluminum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "wom:diamond_staff",
+      "required": false
+    },
+    {
+      "id": "wom:golden_staff",
+      "required": false
+    },
+    {
+      "id": "wom:iron_staff",
+      "required": false
+    },
+    {
+      "id": "wom:netherite_staff",
+      "required": false
+    },
+    {
+      "id": "wom:stone_staff",
+      "required": false
+    },
+    {
+      "id": "wom:wooden_staff",
+      "required": false
+    }
+  ]
+}

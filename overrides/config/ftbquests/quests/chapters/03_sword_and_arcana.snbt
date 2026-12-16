@@ -3,7 +3,7 @@
 	group: "1000000000000002"
 	order_index: 2
 	filename: "03_sword_and_arcana"
-	title: "&d第三章 · 剑魔殿堂"
+	title: "&d第四章 · 剑魔殿堂"
 	icon: "irons_spellbooks:arcane_anvil"
 	subtitle: ["跨第一/二纪元核心养成：魔剑注魔、符文神兵、深层秘银与高阶神铸（高阶重铸台需下界合金）"]
 	default_quest_shape: "circle"
@@ -139,7 +139,7 @@
 			description: [
 				"以【初火讨伐徽记】升级的 &6【重铸台】&r 可消耗玄奥沙与神铸珍珠，为武器护甲赋予强悍的史诗/神话词条与多颗宝石孔位！"
 				""
-				"&7（完整配方：2 块下界合金锭[第四章进入下界获取] + 2 份玄奥沙[第二章突破奖励 / 拆解史诗装备 / 商店兑换] + 1 枚初火讨伐徽记 + 1 张简易重铸台 + 3 块下界砖）"
+				"&7（完整配方：2 块下界合金锭[第五章进入下界获取] + 2 份玄奥沙[第二章突破奖励 / 拆解史诗装备 / 商店兑换] + 1 枚初火讨伐徽记 + 1 张简易重铸台 + 3 块下界砖）"
 			]
 			icon: "apotheosis:reforging_table"
 			shape: "hexagon"

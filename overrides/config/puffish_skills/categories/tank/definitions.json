@@ -1,0 +1,378 @@
+{
+  "tank_root": {
+    "title": {
+      "text": "铁壁根基"
+    },
+    "description": "＋4 最大生命",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 4.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_1": {
+    "title": {
+      "text": "圣铠护体"
+    },
+    "description": "＋2 护甲",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_chestplate"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_2": {
+    "title": {
+      "text": "不动如山"
+    },
+    "description": "＋1 护甲韧性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_3": {
+    "title": {
+      "text": "钢铁意志"
+    },
+    "description": "＋0.1 击退抗性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_4": {
+    "title": {
+      "text": "不灭壁垒"
+    },
+    "description": "＋4 最大生命",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 4.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_5": {
+    "title": {
+      "text": "重装余威"
+    },
+    "description": "＋2 护甲",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_6": {
+    "title": {
+      "text": "铜墙铁壁"
+    },
+    "description": "＋1 护甲韧性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_chestplate"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_7": {
+    "title": {
+      "text": "生命源泉"
+    },
+    "description": "＋4 最大生命",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:totem_of_undying"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 4.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_8": {
+    "title": {
+      "text": "稳固阵线"
+    },
+    "description": "＋0.1 击退抗性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_9": {
+    "title": {
+      "text": "泰坦体魄"
+    },
+    "description": "＋6 最大生命",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_chestplate"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 6.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_10": {
+    "title": {
+      "text": "壁垒专精"
+    },
+    "description": "＋3 护甲",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 3.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_11": {
+    "title": {
+      "text": "不屈阵线"
+    },
+    "description": "＋2 护甲韧性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_12": {
+    "title": {
+      "text": "巨人之躯"
+    },
+    "description": "＋0.15 击退抗性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_13": {
+    "title": {
+      "text": "永恒堡垒"
+    },
+    "description": "＋10 最大生命、＋2 护甲",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 10.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "tank_14": {
+    "title": {
+      "text": "圣盾天穹"
+    },
+    "description": "＋5 护甲、＋3 护甲韧性",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 5.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 3.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  }
+}

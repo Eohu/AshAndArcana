@@ -1,0 +1,112 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:vampire_blade",
+      "required": false
+    },
+    {
+      "id": "aquamirae:remnants_saber",
+      "required": false
+    },
+    {
+      "id": "celestisynth:crescentia",
+      "required": false
+    },
+    "kubejs:necromancer_abyssal_scythe_t3",
+    "kubejs:necromancer_bloodreaper_scythe_t2",
+    "kubejs:necromancer_crimson_scimitar_t1",
+    {
+      "id": "spartanweaponry:aluminum_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:aluminum_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_scythe",
+      "required": false
+    },
+    {
+      "id": "wom:antitheus",
+      "required": false
+    }
+  ]
+}

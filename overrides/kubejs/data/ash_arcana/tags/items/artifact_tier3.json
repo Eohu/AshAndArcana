@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:arcanist_myriad_staff_t3",
+    "kubejs:assassin_eternal_voidblade_t3",
+    "kubejs:necromancer_abyssal_scythe_t3",
+    "kubejs:paladin_daybreak_greatsword_t3",
+    "kubejs:spellsword_heaven_tachi_t3",
+    "kubejs:vanguard_sky_verdict_t3"
+  ]
+}

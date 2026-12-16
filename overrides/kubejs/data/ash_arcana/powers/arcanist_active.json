@@ -1,6 +1,6 @@
 {
   "type": "origins:active_self",
-  "name": "【主动觉醒技】星脉涌流（按 [Z] 释放｜冷却 40 秒）",
+ "name": "【主动觉醒技】星脉涌流（按 [Q] 释放｜冷却 40 秒）",
   "description": "引动星辉护体拉开身位，立即获得 8 秒【速度 II】、【生命恢复 II】与【缓降】效果。",
   "cooldown": 800,
   "hud_render": {

@@ -1,9 +1,9 @@
 {
 	id: "20000000000000DE"
 	group: "1000000000000002"
-	order_index: 4
+	order_index: 5
 	filename: "05_era3_cataclysm_gods"
-	title: "&4第五章 · 灾变诸神"
+	title: "&4第七章 · 灾变诸神"
 	icon: "kubejs:crown_of_cataclysm"
 	subtitle: ["第三纪元：斩落六大终局灾变神明，加冕诸神黄昏桂冠"]
 	default_quest_shape: "circle"
@@ -61,7 +61,7 @@
 			description: [
 				"打造神化最高阶工作台——&6【强化台】&r，将你的毕业武器与战法铠甲推至数值巅峰！"
 				""
-				"&e完整配方材料&r：1 枚【深渊炼狱徽记】 + 1 颗【下界之星】（击败原版凋灵掉落，先驱者激活还需另备 1 颗） + 2 份【神铸珍珠】（第四章突破奖励 / 拆解神话装备 / 商店兑换） + 1 张附魔台 + 2 块末地石砖。"
+				"&e完整配方材料&r：1 枚【深渊炼狱徽记】 + 1 颗【下界之星】（击败原版凋灵掉落，先驱者激活还需另备 1 颗） + 2 份【神铸珍珠】（第五章突破奖励 / 拆解神话装备 / 商店兑换） + 1 张附魔台 + 2 块末地石砖。"
 			]
 			icon: "apotheosis:augmenting_table"
 			shape: "hexagon"
@@ -352,7 +352,7 @@
 				"&e材料来源速查&r："
 				"• 腾炎锭（焰魔）｜凋灵合金锭（先驱者）｜咒魂锭（咒翼灵骸）"
 				"• 远古金属锭（远古遗魂）｜虚空核心（末影守卫奖励/末影傀儡）"
-				"• 黑曜石之心（黑曜巨石柱）｜炽金锭 ×2（第四章灰烬源质熔铸）｜深渊炼狱徽记（第二纪元突破）"
+				"• 黑曜石之心（黑曜巨石柱）｜炽金锭 ×2（第五章灰烬源质熔铸）｜深渊炼狱徽记（第二纪元突破）"
 				""
 				"&6✦ 登神态特权（手持右键一键开关，放背包或副手即可常驻）✦&r"
 				"• &e创造级自由飞行&r（跨维度生效，半空关闭自动缓降防摔）"
@@ -393,6 +393,43 @@
 					id: "52000000000000D4"
 					type: "xp_levels"
 					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "3A00000000000028"
+			x: -4.8d
+			y: 2.2d
+			title: "&3深海奇遇：幽灵船长"
+			subtitle: "Aquamirae 可选 Boss · 不阻塞登神桂冠"
+			description: [
+				"探索冻结的深海船骸与 Aquamirae 结构，挑战 &3幽灵船长（Captain Cornelia）&r，取得深海装备与材料。",
+				"这是可选 Boss，不是完成第七章与登神桂冠的必要条件；完成可额外获得晨星金币与深海战利品。"
+			]
+			icon: "aquamirae:captain_cornelia_spawn_egg"
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			dependencies: ["30000000000000D6"]
+			tasks: [
+				{
+					id: "4A0000000000002A"
+					type: "kill"
+					entity: "aquamirae:captain_cornelia"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000055"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5A00000000000056"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 		}

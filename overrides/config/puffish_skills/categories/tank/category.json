@@ -1,0 +1,20 @@
+{
+  "title": {
+    "text": "重装铁壁",
+    "color": "gold",
+    "bold": true
+  },
+  "description": "推荐：誓约重骑 / 圣殿行者。击杀任意敌对生物积累天赋经验，升级自动获得 1 点天赋点；重甲、生命、抗性优先。",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:shield"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "starting_points": 1,
+  "exclusive_root": false,
+  "spent_points_limit": 15,
+  "erase_on_death": false
+}

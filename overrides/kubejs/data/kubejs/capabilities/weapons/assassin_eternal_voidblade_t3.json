@@ -1,0 +1,15 @@
+{
+  "type": "epicfight:dagger",
+  "attributes": {
+    "one_hand": {
+      "armor_negation": 9.0,
+      "max_strikes": 3,
+      "impact": 1.1
+    },
+    "two_hand": {
+      "armor_negation": 9.0,
+      "max_strikes": 3,
+      "impact": 1.1
+    }
+  }
+}

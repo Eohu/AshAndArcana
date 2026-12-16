@@ -3,7 +3,7 @@
 	group: "1000000000000002"
 	order_index: 3
 	filename: "04_era2_inferno_abyss"
-	title: "&c第四章 · 炼狱深渊"
+	title: "&c第五章 · 炼狱深渊"
 	icon: "kubejs:emblem_abyssal_lord"
 	subtitle: ["第二纪元：远征下界火海与深渊裂隙，迎战焰魔与炼狱霸主"]
 	default_quest_shape: "circle"

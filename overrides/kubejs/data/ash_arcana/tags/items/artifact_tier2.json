@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:arcanist_astral_wand_t2",
+    "kubejs:assassin_ghost_twinblade_t2",
+    "kubejs:necromancer_bloodreaper_scythe_t2",
+    "kubejs:paladin_seraph_sword_t2",
+    "kubejs:spellsword_violet_tachi_t2",
+    "kubejs:vanguard_bulwark_greatsword_t2"
+  ]
+}

@@ -2,35 +2,9 @@
   "mc_version": "1.20.1",
   "loader": "forge",
   "forge_version": "47.4.28",
-  "total_count": 64,
+  "total_count": 121,
   "missing": [],
-  "stillMissingModIds": [
-    {
-      "modId": "irons_lib",
-      "requiredBy": "Iron's Spells 'n Spellbooks",
-      "versionRange": "[1.20.1-2,1.20.1-3)"
-    },
-    {
-      "modId": "expandability",
-      "requiredBy": "Artifacts",
-      "versionRange": "[9.0.0,)"
-    },
-    {
-      "modId": "xaerolib",
-      "requiredBy": "Xaero's Minimap",
-      "versionRange": "[1.0,)"
-    },
-    {
-      "modId": "xaerolib",
-      "requiredBy": "Xaero's World Map",
-      "versionRange": "[1.0,)"
-    },
-    {
-      "modId": "kotlinforforge",
-      "requiredBy": "Fzzy Config",
-      "versionRange": "[4.11.0,4.99.0]"
-    }
-  ],
+  "stillMissingModIds": [],
   "items": [
     {
       "category": "combat",
@@ -1818,6 +1792,1551 @@
           "dependency_type": "required"
         }
       ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "kepjj2sy",
+      "slug": "shoulder-surfing-reloaded",
+      "title": "Shoulder Surfing Reloaded",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "wgYOwruQ",
+      "version_number": "1.20.1-5.4.0+forge",
+      "version_type": "release",
+      "filename": "ShoulderSurfing-Forge-1.20.1-5.4.0.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/wgYOwruQ/ShoulderSurfing-Forge-1.20.1-5.4.0.jar",
+      "size": 454759,
+      "hashes": {
+        "sha512": "9d17a10effd1e20050e50f538be08b3934875690c1663b1330e79e6ffd5ec13feaf592230f37211bfb6b05f53133432839c71e3ef6ef98382776826927a82209",
+        "sha1": "55e896662f42dc758f2ac837bb8e5f3fd6796ee6"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "Adega8YN",
+      "slug": "mmmmmmmmmmmm",
+      "title": "MmmMmmMmmMmm",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "c1HMqDvI",
+      "version_number": "1.20-2.0.12-forge",
+      "version_type": "release",
+      "filename": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/Adega8YN/versions/c1HMqDvI/dummmmmmy-1.20-2.0.12-forge.jar",
+      "size": 839685,
+      "hashes": {
+        "sha512": "3ad3237a847cdbfc93df1eb0eaa75552e9a1aca871e04106948317ee930b04e6e1d84fb776f3d21bd17ceb5bf033833562bf7294c7579a4e6f5abbf86f1aa32f",
+        "sha1": "3b6da54436955ea2ca6e8891ef69d0f6621ab878"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "twkfQtEc",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "QWTmZu53",
+      "slug": "loot-beams",
+      "title": "Loot Beams: Relooted!",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "Tj2fhhuD",
+      "version_number": "1.20.1",
+      "version_type": "release",
+      "filename": "lootbeams-1.20.1-1.2.2.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/QWTmZu53/versions/Tj2fhhuD/lootbeams-1.20.1-1.2.2.jar",
+      "size": 179606,
+      "hashes": {
+        "sha512": "d83a154745f206d5837d703196ed664132c91cdbf865ebd8981d0315162683cdbf033e82dbe68eaf4dee48b8ea93e5586f0c918a453e6fd1a4c34dad27ff6605",
+        "sha1": "2e32454be3a099299a3256f5a2e9a5deac04b4cb"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "atHH8NyV",
+      "slug": "legendary-tooltips",
+      "title": "Legendary Tooltips",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "JhxD2e6J",
+      "version_number": "1.4.5",
+      "version_type": "release",
+      "filename": "LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/JhxD2e6J/LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+      "size": 55258,
+      "hashes": {
+        "sha512": "20d973e57ac7c20fe8f3a6f5cd75b46d3362a7f7ec408750f15894ce98c14174f083535abeff8640c21e53411cceef6387442141bf98a694b0e3ba4d18804257",
+        "sha1": "7d83a56572d333ea352706872f565b8b8537085c"
+      },
+      "dependencies": [
+        {
+          "version_id": "hri3ka9m",
+          "project_id": "5faXoLqX",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": "FFyss87M",
+          "project_id": "1OE8wbN0",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "CYSUVOdj",
+      "slug": "equipment-compare",
+      "title": "Equipment Compare",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "x1lxEKIp",
+      "version_number": "1.3.7",
+      "version_type": "release",
+      "filename": "EquipmentCompare-1.20.1-forge-1.3.7.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/CYSUVOdj/versions/x1lxEKIp/EquipmentCompare-1.20.1-forge-1.3.7.jar",
+      "size": 31704,
+      "hashes": {
+        "sha512": "b5bcba3d91a5f278b18030160b9d74e6e8f3f0773d9de76ebef9646f4d60e57657930ab36ca63cb93bff1100c8d1ebf4a4ff35f6bbd68d41df0427fe5ee2f2dd",
+        "sha1": "ef4b24935e3fe8c9b811c4942c6f03e32405f4ca"
+      },
+      "dependencies": [
+        {
+          "version_id": "hri3ka9m",
+          "project_id": "5faXoLqX",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "JtifUr64",
+      "slug": "travelers-titles",
+      "title": "Traveler's Titles",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "oUSK4sOQ",
+      "version_number": "1.20-Forge-4.0.2",
+      "version_type": "release",
+      "filename": "TravelersTitles-1.20-Forge-4.0.2.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/JtifUr64/versions/oUSK4sOQ/TravelersTitles-1.20-Forge-4.0.2.jar",
+      "size": 228191,
+      "hashes": {
+        "sha512": "7cafbfc39305f3e384468db674e350118950201ba4d22b66ed95516a335aaad04765ae1e693b223c6c5beba404fc7411e9f78b4f962d7d9e51407b55233375a4",
+        "sha1": "64a435eaa6e08fff5af2c720c3b6a40fe292f2f7"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "UVtY3ZAC",
+      "slug": "enchantment-descriptions",
+      "title": "Enchantment Descriptions",
+      "client_side": "required",
+      "server_side": "optional",
+      "version_id": "OPgBRfTQ",
+      "version_number": "17.1.21",
+      "version_type": "release",
+      "filename": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/OPgBRfTQ/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "size": 66883,
+      "hashes": {
+        "sha512": "5581f7d706809f079bb1847637c8ce8f9abbf0102c647960b54908e0080387702fdaedb31c87ec1e30f729051e3f7194d6ca33e3016a033bc794981b492def5e",
+        "sha1": "0328a8350cf0a6d1c44265367a077649088b354b"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "uy4Cnpcm",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "Q2OqKxDG",
+      "slug": "better-advancements",
+      "title": "Better Advancements",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "zKOCnRdK",
+      "version_number": "0.6.0.73",
+      "version_type": "release",
+      "filename": "BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/zKOCnRdK/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+      "size": 100436,
+      "hashes": {
+        "sha512": "1279a47be84e5f24c2518bd75a276e09ed5262a96573657b48d4bf0160a7f3f6749a38f8d51200cd2883e9fd90dbb4a3cbca59c09ce1b998d212db98cb677dea",
+        "sha1": "a62ed641fe95d9fea041dea8689f5a037aece597"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "qol",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "qyVF9oeo",
+      "slug": "sound-physics-remastered",
+      "title": "Sound Physics Remastered",
+      "client_side": "required",
+      "server_side": "optional",
+      "version_id": "x0sJ9PeR",
+      "version_number": "forge-1.20.1-1.5.1",
+      "version_type": "alpha",
+      "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "size": 206984,
+      "hashes": {
+        "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1",
+        "sha1": "944b4673bcab118f411d050b2cd6b693262bb664"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "MmmMmmMmmMmm",
+      "project_id": "twkfQtEc",
+      "slug": "moonlight",
+      "title": "Moonlight Lib",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "rF6052yd",
+      "version_number": "1.20-2.16.39-forge",
+      "version_type": "release",
+      "filename": "moonlight-1.20-2.16.39-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
+      "size": 1423451,
+      "hashes": {
+        "sha512": "972d18375a4d028e421d755c111d0a523787b831fabb3160d5c5eced0df9b863f2fb515582b6fc117995c2abf908e17eb6fd17e88cf62e0c8f6adcbd777a3f17",
+        "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Legendary Tooltips",
+      "project_id": "5faXoLqX",
+      "slug": "iceberg",
+      "title": "Iceberg",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "hri3ka9m",
+      "version_number": "1.1.13",
+      "version_type": "release",
+      "filename": "Iceberg-1.20.1-forge-1.1.13.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/hri3ka9m/Iceberg-1.20.1-forge-1.1.13.jar",
+      "size": 132951,
+      "hashes": {
+        "sha512": "5252266a2f0190efc86660420e658d062554cd47cebe2d7c4e694f9208bf16d0bb2979ca6c0854afa6baab08a993ab9d707dd1efa3039c8ee0f4ca80c0e7c0fe",
+        "sha1": "5b32cfdf834309685d7deb70657b1bb32ae9ee58"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Legendary Tooltips",
+      "project_id": "1OE8wbN0",
+      "slug": "prism-lib",
+      "title": "Prism",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "FFyss87M",
+      "version_number": "1.0.5",
+      "version_type": "release",
+      "filename": "Prism-1.20.1-forge-1.0.5.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/FFyss87M/Prism-1.20.1-forge-1.0.5.jar",
+      "size": 52205,
+      "hashes": {
+        "sha512": "b73de6bf581f5f28d86baa3eeb8ac0ff30aa9a35280da7fa528547bbb9e0aff5f931b434e143a4dfc4d11ae03ce52bc1cfa359beb8b656880e75bf1aa8d91b81",
+        "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Enchantment Descriptions",
+      "project_id": "uy4Cnpcm",
+      "slug": "bookshelf-lib",
+      "title": "Bookshelf",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "7eS5OIHj",
+      "version_number": "20.2.15",
+      "version_type": "release",
+      "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/7eS5OIHj/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "size": 343925,
+      "hashes": {
+        "sha512": "b5e3d6031ea91aca65b059c84d813d248347a870fac4811cd1e9d649f2a37c857bbd32f2f071b69589c7b3940bf5bb4bdc0b82f62818bb03255be14d23cef170",
+        "sha1": "9df4908f606c6dc62a358b3e04e3fdedba59a12c"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "combat",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "L6jvzao4",
+      "slug": "epic-knights-shields-armor-and-weapons",
+      "title": "Epic Knights: Shields Armor and Weapons",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "gJ59URg4",
+      "version_number": "10.15",
+      "version_type": "release",
+      "filename": "epic-knights-1.20.1-forge-10.15.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/L6jvzao4/versions/gJ59URg4/epic-knights-1.20.1-forge-10.15.jar",
+      "size": 2904252,
+      "hashes": {
+        "sha512": "7ee5bb4a9ec80a2dd443846ed330b3c38b251e2a43c090900ac25aee3103672d0e11dd488b058d4b68e4177fec25e91373bf62b48c24648659b3fcd48c78fe5e",
+        "sha1": "8f6019735436fb5a0056916e25f62b363baddafa"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "9s6osm5g",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "combat",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "icU5P2Mk",
+      "slug": "spartan-weaponry",
+      "title": "Spartan Weaponry",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "4U6gwadt",
+      "version_number": "1.20.1-3.2.1",
+      "version_type": "release",
+      "filename": "SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/icU5P2Mk/versions/4U6gwadt/SpartanWeaponry-1.20.1-forge-3.2.1-all.jar",
+      "size": 2834011,
+      "hashes": {
+        "sha512": "3dd17f56dea15a1dd87b433612876fd0ebb426eca5dc2311f5cd7098cad549243ac25fe872bae28b0a18f0d7ae4a35070df2ec5c3be392cb916b8fbb44b38dfb",
+        "sha1": "187977cf09972df5773c92b8af5fd342a9d726cb"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "combat",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "2ocGk7mG",
+      "slug": "celestisynth",
+      "title": "Celestisynth",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "33ckEfkl",
+      "version_number": "1.20.1-1.3.4",
+      "version_type": "release",
+      "filename": "celestisynth-1.20.1-1.3.4-all.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/2ocGk7mG/versions/33ckEfkl/celestisynth-1.20.1-1.3.4-all.jar",
+      "size": 2664860,
+      "hashes": {
+        "sha512": "86042a836dffe98e6f81ad99b0f7934297b79fcbe69c414f9da301f659c99fc64e9bde03745335f27254799d523dc7d8c0f06de4c2fbd9b542106351b420002e",
+        "sha1": "1e0b3462ff81b012fb7914110e68a386aca3a316"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "bosses",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "k23mNPhZ",
+      "slug": "aquamirae",
+      "title": "Aquamirae",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "A6aIqoJZ",
+      "version_number": "6.4.0",
+      "version_type": "release",
+      "filename": "aquamirae-forge-1.20.1-6.4.0.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/A6aIqoJZ/aquamirae-forge-1.20.1-6.4.0.jar",
+      "size": 19073985,
+      "hashes": {
+        "sha512": "d4f689e25f691cf4bafdf1eb26901c4b6d0548c73b136537b90ac649c4f6fa52b00557abf7c82dfbcedd57be5f6931dbfb577cb88f4f9fd4b4725f088200321d",
+        "sha1": "f802327ab6c738ff3c29e4b39a28c224ee7b29fa"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "magic",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "3FEg0A8D",
+      "slug": "cataclysm-spellbooks",
+      "title": "Cataclysm: Spellbooks",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "e7VE8bSy",
+      "version_number": "1.2.9-1.20.1",
+      "version_type": "release",
+      "filename": "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/3FEg0A8D/versions/e7VE8bSy/cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "size": 1266452,
+      "hashes": {
+        "sha512": "abeda81f433753de9ecb2f6b4653eabe78f8d5bbd242e9a2072e502cc964fd3639c59df3fc5adf753226c951cd7ad70c1217650a88c8ace687329c7065e920a9",
+        "sha1": "57fbb161849fca19aa12632944b01ce12760c4c4"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "s4OWxYQQ",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "7zlUOZvb",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "46KJle7n",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "magic",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "GmF3uubs",
+      "slug": "alshanexs-familiars",
+      "title": "Alshanex's Familiars",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "vvMgpPkX",
+      "version_number": "1.20.1_v1.1.2_HotFix",
+      "version_type": "release",
+      "filename": "alshanex_familiars-1.20.1_v1.1.2_HotFix.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/GmF3uubs/versions/vvMgpPkX/alshanex_familiars-1.20.1_v1.1.2_HotFix.jar",
+      "size": 21479291,
+      "hashes": {
+        "sha512": "3b66f9dff629009093c98eb4b4ed851ccb10e1db53df33c00c6b924af0ea3e58e1cb0c1b4c6f94d32931bae57cee41168efc4c563b63e6b4ee4d9229fc4ad27d",
+        "sha1": "bccbfd68c60c272f9a5498bcffa731d2e26285f1"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "s4OWxYQQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "IuFgFiGE",
+      "slug": "weapon-leveling",
+      "title": "Lukas' Weapon Leveling",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "dwOo1F3a",
+      "version_number": "1.20.1-3.2.0-forge",
+      "version_type": "release",
+      "filename": "weaponleveling-1.20.1-3.2.0-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/IuFgFiGE/versions/dwOo1F3a/weaponleveling-1.20.1-3.2.0-forge.jar",
+      "size": 1521516,
+      "hashes": {
+        "sha512": "5204e41da720f0ea6b0f1effca3c83dc8105b2fb64ad1e83b50159bb05da4c6949c18e6116c16d37aaf5597169455295abb925cbb70c2c8bfb8871920ec84a01",
+        "sha1": "98e212af478c7f165636c6f83beee2cd83e20568"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Celestisynth",
+      "project_id": "49C5QgTK",
+      "slug": "fragmentum",
+      "title": "Fragmentum",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "J9xiBCRi",
+      "version_number": "5.6.0",
+      "version_type": "release",
+      "filename": "fragmentum-5.6.0+1.20.1-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/J9xiBCRi/fragmentum-5.6.0%2B1.20.1-forge.jar",
+      "size": 8855301,
+      "hashes": {
+        "sha512": "a1ba2643648e5ca7db725cddeaf26f3b947a3c0afd95ca610bc9c337bfadf896eb962c45d3fa9f18d128b0a90a2fbe1b1a221a3abccf3308d39aba1fe7aa9a04",
+        "sha1": "805bfa2440af5efd09bdb5396da3002f780a5e52"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Cataclysm: Spellbooks",
+      "project_id": "7zlUOZvb",
+      "slug": "azurelib",
+      "title": "AzureLib",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "I4XppIl8",
+      "version_number": "3.2.13",
+      "version_type": "release",
+      "filename": "azurelib-neo-1.20.1-3.2.13.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/I4XppIl8/azurelib-neo-1.20.1-3.2.13.jar",
+      "size": 1630451,
+      "hashes": {
+        "sha512": "6d56d85613dcfd8ecf77014c494eb686b712290d49b2fd17e879d876adbbf641ff646676072e3ae7c7a2d2a523ad2acaf041305de2612dd5404c3a39dd26b62a",
+        "sha1": "92aab7d4d0bc952f300af5bc89b5415f08cb618b"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "YhmgMVyu",
+      "slug": "aether",
+      "title": "The Aether",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "2411kUqF",
+      "version_number": "1.20.1-1.5.2-neoforge",
+      "version_type": "release",
+      "filename": "aether-1.20.1-1.5.2-neoforge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/2411kUqF/aether-1.20.1-1.5.2-neoforge.jar",
+      "size": 39746073,
+      "hashes": {
+        "sha512": "60b23e439b244645eafda5f3ddd620ac37e94bd75441d2deea9c328e1e154362f48b08aff1959849a7428ae7664422723fdbdb12aaeddfd56409ba4b54a7eaaf",
+        "sha1": "e2fdd161f35ca1b6db774906e88e266d7f12eab6"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "khv3WzAS",
+      "slug": "the-aether-redux",
+      "title": "The Aether: Redux",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "2BohuEYU",
+      "version_number": "2.0.19-1.20.1",
+      "version_type": "release",
+      "filename": "aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/khv3WzAS/versions/2BohuEYU/aether-redux-2.0.19-1.20.1-neoforge.jar",
+      "size": 29448522,
+      "hashes": {
+        "sha512": "76c92e8e4886c24d45bff46b3e4686c79d0fd5f4f17bb3a79c71b9fcd05d6d9c3f92599d43b310fc2c6f694fe381b17437130d2fed463b8a8725f906f1355d64",
+        "sha1": "d9ea324cc1503d769d07e23742dbfeab01fda7ea"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "YhmgMVyu",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "1eaq94ok",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "8BmcQJ2H",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "gcHIih5B",
+      "slug": "deep-aether",
+      "title": "Deep Aether",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "IE1ZMRN3",
+      "version_number": "1.20.1-1.1.7",
+      "version_type": "release",
+      "filename": "deep_aether-1.20.1-1.1.7.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/gcHIih5B/versions/IE1ZMRN3/deep_aether-1.20.1-1.1.7.jar",
+      "size": 40503987,
+      "hashes": {
+        "sha512": "9889ca280247a39d0053eeb25da8979bb57b48069428c95a546453cba63b1d3444fce8b63c73ab20fb96741b9e8d4cf98adc44aa61a234c6c3eec187454af7b5",
+        "sha1": "3f0240c6ae68eb55a16173d22c06689e78442f06"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "YhmgMVyu",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "kkmrDlKT",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "3P2XnNW6",
+      "slug": "aether-villages",
+      "title": "Aether Villages",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "hoWwSyiT",
+      "version_number": "1.0.7",
+      "version_type": "release",
+      "filename": "AetherVillages-1.20.1-1.0.7-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/3P2XnNW6/versions/hoWwSyiT/AetherVillages-1.20.1-1.0.7-forge.jar",
+      "size": 646120,
+      "hashes": {
+        "sha512": "0234eab5913eb6cfa24729244065fdaf81339811e0aa017b796b7bb58317a1f71920610dd69c80f262f6f5df24e2c67886d7b9a9e0ad0321745a077911745ff4",
+        "sha1": "f09c56667fe945c2d84474ee4e905815153cf52b"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "fnAffV0n",
+      "slug": "deeperdarker",
+      "title": "Deeper and Darker",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "e2oirgc2",
+      "version_number": "1.3.3-forge+1.20.1",
+      "version_type": "release",
+      "filename": "deeperdarker-forge-1.20.1-1.3.3.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/e2oirgc2/deeperdarker-forge-1.20.1-1.3.3.jar",
+      "size": 17844266,
+      "hashes": {
+        "sha512": "fcf08e2d1bfb0bf40120f426826b25e6d483a83cf7f04d221798bcc8cb46cedb9065dc5c0d33213f5c708cebd0081aba4ca7265fcd96c76b16d2f99bd4297aae",
+        "sha1": "12f95fa85c62123140d1962702a97a3bb746bbf5"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "The Aether: Redux",
+      "project_id": "1eaq94ok",
+      "slug": "aeroblender",
+      "title": "AeroBlender",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "Q9Ek6EKB",
+      "version_number": "1.20.1-1.0.1-neoforge",
+      "version_type": "release",
+      "filename": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/1eaq94ok/versions/Q9Ek6EKB/aeroblender-1.20.1-1.0.1-neoforge.jar",
+      "size": 21641,
+      "hashes": {
+        "sha512": "2506564dc44df5ef8560b66e7a92b2086425fcaa9fa64e6b0dfcbefb676b5cb711ab68243302684e6979951bf5f41f0ceb908fbcdf9d9f91a3c526a102b3af52",
+        "sha1": "98e6a2a4c312f2aae0eb674ea5a923037378c7da"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "YhmgMVyu",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "kkmrDlKT",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "AeroBlender",
+      "project_id": "kkmrDlKT",
+      "slug": "terrablender",
+      "title": "TerraBlender",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "IfcgopfA",
+      "version_number": "3.0.1.11",
+      "version_type": "beta",
+      "filename": "TerraBlender-forge-1.20.1-3.0.1.11.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/IfcgopfA/TerraBlender-forge-1.20.1-3.0.1.11.jar",
+      "size": 107575,
+      "hashes": {
+        "sha512": "a784082052e229167f52f01a4ec5d0a7d94a27f2832f5df6918a99f5b680818c8d7c0116fd4897cdff044e9d2bc3129a13ba1454d1cd3ec9d851260d8c2c97fc",
+        "sha1": "ee0e4263fe48320ee6a79939be7299497f695744"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "hqQqvaa4",
+      "slug": "skills",
+      "title": "Pufferfish's Skills",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "zfbPzmtb",
+      "version_number": "0.19.2",
+      "version_type": "beta",
+      "filename": "puffish_skills-0.19.2-1.20-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar",
+      "size": 646512,
+      "hashes": {
+        "sha512": "5e9392f66663d197b1a2c938b64f19ba2c66e593ffe514838ffb64700bd2cffaf29935c3d2f07855b3b6a9f1cc7c939031f666164f029670daca421750cbe4a6",
+        "sha1": "7646e1a377506dcdd6d3b0806321ba429392155a"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "OCJRPujW",
+      "slug": "relics-mod",
+      "title": "Relics",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "C7tM1LJR",
+      "version_number": "0.8.0.13",
+      "version_type": "release",
+      "filename": "relics-1.20.1-0.8.0.13.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/C7tM1LJR/relics-1.20.1-0.8.0.13.jar",
+      "size": 1521089,
+      "hashes": {
+        "sha512": "b3fae37b4677c9b3488b9c3059abe428c0e0b066e395120ed7936dc70fe7dd5a828c0c663d17c3a8c59fb5d5316b07427a6afe2fac39de98a12430101d25a37a",
+        "sha1": "940358d190780a9a59a69dd7e75a5e7cf07e4209"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "RH2KUdKJ",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "vvuO3ImH",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "NmYBBHLU",
+      "slug": "more-relics",
+      "title": "More Relics",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "chrDqI1c",
+      "version_number": "1.8.0",
+      "version_type": "release",
+      "filename": "morerelics-1.8.0-1.20.1.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/NmYBBHLU/versions/chrDqI1c/morerelics-1.8.0-1.20.1.jar",
+      "size": 970500,
+      "hashes": {
+        "sha512": "b20c6855f3a0f092e2b2d9eda3759c4bbb25aa5073ad0dc9e4a48389642a80f54d84ec1fd97744883f5f7e8a88e57da6fcfc42d25d06e317a756caadca113240",
+        "sha1": "fddd6db8b8d706ca4ef673844cda54ff9c8acd98"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "vvuO3ImH",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "OCJRPujW",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "RH2KUdKJ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "GnU07giL",
+      "slug": "reliquified-artifacts",
+      "title": "Reliquified Artifacts",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "HwYQ3pio",
+      "version_number": "0.5",
+      "version_type": "release",
+      "filename": "rarcompat-1.20.1-0.5.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/GnU07giL/versions/HwYQ3pio/rarcompat-1.20.1-0.5.jar",
+      "size": 409926,
+      "hashes": {
+        "sha512": "c3c4a167ce19e11c5e04bed1347df049afdc1cb1ef35f2e22fdcf4709749a210b9067d1c84eba30c67de03bb8204f4dfb7cdceeea4197250f3f44e77f6ab0653",
+        "sha1": "a6d83f41f0bff392fec5db7e392d57d8b0c818e0"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "P0Mu4wcQ",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "OCJRPujW",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "rpg",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "BpwWFOVM",
+      "slug": "bountiful",
+      "title": "Bountiful",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "EM7Su3PD",
+      "version_number": "6.0.4+1.20.1",
+      "version_type": "release",
+      "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/BpwWFOVM/versions/EM7Su3PD/Bountiful-6.0.4%2B1.20.1-forge.jar",
+      "size": 502662,
+      "hashes": {
+        "sha512": "63e460c967d4c38bad82e20eb35955f1bb22b505239fafb02aed60a43840f7417306cc99ea8da25bf7ea36d0a1c65347b3b20d0f597311dc7c4473908bd63705",
+        "sha1": "3627112f17aeef9018d98883a2469e7f90afc3c4"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "ordsPcFz",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "zfbCkvdZ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Relics",
+      "project_id": "RH2KUdKJ",
+      "slug": "shatterbyte-lib",
+      "title": "ShatterLib | OctoLib",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "DIrIERJm",
+      "version_number": "0.5.0.2",
+      "version_type": "release",
+      "filename": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar",
+      "size": 425388,
+      "hashes": {
+        "sha512": "fd60f9661bbfa532a87e9b1c40de44f2429a7ebed7e6ff4ccf680d0540ae78cf2bfa7c78910f8a36c9f6dcafb7a2fdab48c03e37397733cb3877034477248616",
+        "sha1": "e963794076d2799db02eb91c4d61278ae8d4f179"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Bountiful",
+      "project_id": "zfbCkvdZ",
+      "slug": "kambrik",
+      "title": "Kambrik",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "er56DwLJ",
+      "version_number": "6.1.1+1.20.1",
+      "version_type": "release",
+      "filename": "Kambrik-6.1.1+1.20.1-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/zfbCkvdZ/versions/er56DwLJ/Kambrik-6.1.1%2B1.20.1-forge.jar",
+      "size": 325546,
+      "hashes": {
+        "sha512": "6f19e23f0ec7f542e71d95239a322f5453cb50e6890f95c9152472cc7629b28fdcf3e4eab5a00bc768f893238fd65cd91230b5ecb8debc14b30d6721b5b0923d",
+        "sha1": "48cdc22a0f6698c9059f437538e5546f74900541"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "ordsPcFz",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "8oi3bsk5",
+      "slug": "terralith",
+      "title": "Terralith",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "WeYhEb5d",
+      "version_number": "2.5.4",
+      "version_type": "release",
+      "filename": "Terralith_1.20.x_v2.5.4.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar",
+      "size": 3156901,
+      "hashes": {
+        "sha512": "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d",
+        "sha1": "79e1409b8db4ce86df9d6d6730f09c4bd8860a30"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "8DfbfASn",
+      "slug": "when-dungeons-arise",
+      "title": "When Dungeons Arise",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "6hQpx5Tc",
+      "version_number": "2.1.58-1.20.x",
+      "version_type": "release",
+      "filename": "DungeonsArise-1.20.x-2.1.58-release.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "size": 8762342,
+      "hashes": {
+        "sha512": "021bc9558af43492c45c05874fa9f2e87f1e90298b70681f8d3b845716d29b4a5eae57d06c3c4308fd7d7cd45194dea513e78c891d1f546a8f5474acc204153d",
+        "sha1": "30b4520e4fab40a6bb6153a2c72e34bcb721f0a5"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "3IAJcJXa",
+      "slug": "dungeons-enhanced",
+      "title": "Dungeons Enhanced",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "9SSVYA1L",
+      "version_number": "5.4.3",
+      "version_type": "release",
+      "filename": "dungeons_enhanced-1.20.1-5.4.3.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/3IAJcJXa/versions/9SSVYA1L/dungeons_enhanced-1.20.1-5.4.3.jar",
+      "size": 1421681,
+      "hashes": {
+        "sha512": "60fbdead8915b40de86241fc0212379d9e485e3a45787195704039be8bd13ae9b87572e955a41081202698642703f18e56a43a3829ba7942d78b24003e7bd921",
+        "sha1": "18a8163d7b9128959091d9cc95d9a14bd1db25bf"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "T8TGycIQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "DjLobEOy",
+      "slug": "towns-and-towers",
+      "title": "Towns and Towers",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "7ZwnSrVW",
+      "version_number": "1.12",
+      "version_type": "release",
+      "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar",
+      "size": 2864275,
+      "hashes": {
+        "sha512": "ed734046c356bb996b628c2e0c47e64ba598c87016591fd77533069de68f27b8bfdcd2173d7d3db97f1981ebb806133c3d1751c330d539ade3d6c37ed2d5598f",
+        "sha1": "5a28ec56457cf1bf154e993cf73dba0428a7921b"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "cl223EMc",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "aKCwCJlY",
+      "slug": "structory",
+      "title": "Structory",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "FkaSuQb0",
+      "version_number": "1.3.5",
+      "version_type": "release",
+      "filename": "Structory_1.20.x_v1.3.5.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/FkaSuQb0/Structory_1.20.x_v1.3.5.jar",
+      "size": 1286462,
+      "hashes": {
+        "sha512": "2239b6232b32b1358f56c8095b855b7ad3032cc872e2089359682b31dc16b7cad316ba601bfcfe314ab32a51f26cb5a4eb12d27d62a8c879eeda45a251d5839a",
+        "sha1": "4196a2fa68f755b46616f4071e84c72ec4d6dacc"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "j3FONRYr",
+      "slug": "structory-towers",
+      "title": "Structory: Towers",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "fTl6NfPL",
+      "version_number": "1.0.7",
+      "version_type": "release",
+      "filename": "Structory_Towers_1.20.x_v1.0.7.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/j3FONRYr/versions/fTl6NfPL/Structory_Towers_1.20.x_v1.0.7.jar",
+      "size": 526234,
+      "hashes": {
+        "sha512": "b3a04babcdac8c66f974d10b9ec0beee2d9ba33c34144adfe9dbf80ee7cdb64e1e598168160aa10778975f6e5c3dc4bba396a2520ee609793714f22bb320ebc6",
+        "sha1": "fa147459b82e1c0a774c19b598a55a9ca0d7b0ef"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "HjmxVlSr",
+      "slug": "yungs-better-mineshafts",
+      "title": "YUNG's Better Mineshafts",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "kVO57zxB",
+      "version_number": "1.20-Forge-4.0.4",
+      "version_type": "release",
+      "filename": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "size": 492998,
+      "hashes": {
+        "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8",
+        "sha1": "e2cbc574807a994bb9610184eb4bbfe29a6c0774"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "XNlO7sBv",
+      "slug": "yungs-better-desert-temples",
+      "title": "YUNG's Better Desert Temples",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "lRK2ZA9U",
+      "version_number": "1.20-Forge-3.0.3",
+      "version_type": "release",
+      "filename": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "size": 918012,
+      "hashes": {
+        "sha512": "30ce20533c9a2cc11608120dd7d5fb0f9b48e11873eb1a653d2d88022d351f2c25b316b63df0dbc693de598e0f1c768a36865e0759dbab23e2f2e36a3918470a",
+        "sha1": "31b386b2dbaa4933e0a10ccdfb25f56da16931a6"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "z9Ve58Ih",
+      "slug": "yungs-better-jungle-temples",
+      "title": "YUNG's Better Jungle Temples",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "CXQc6EnZ",
+      "version_number": "1.20-Forge-2.0.5",
+      "version_type": "release",
+      "filename": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "size": 806652,
+      "hashes": {
+        "sha512": "433d84ca6a8f223376bc8e30c7ca2407294876c2fe8ef51fec9f12358b5b4f84c76031abba74a256eec12146817690224b141668890ebba99decd411d6b37b9c",
+        "sha1": "0b3c8556983895fea980247bb4d437ca535e7259"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "3dT9sgt4",
+      "slug": "yungs-better-ocean-monuments",
+      "title": "YUNG's Better Ocean Monuments",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "SN4iZ7wf",
+      "version_number": "1.20-Forge-3.0.4",
+      "version_type": "release",
+      "filename": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+      "size": 1033262,
+      "hashes": {
+        "sha512": "2c67db8caf355f2e3b4a6f2b99c64abfa3b084163b38e18aba7f8ad0fb297fab3bfa7a61cd6bff5391fdaad185ed8233f22080a2cd35f1428d2d04dbfdf10a1d",
+        "sha1": "d8e74ed19903752a97ed0e1d2b1a8bf378bc252f"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "t5FRdP87",
+      "slug": "yungs-better-witch-huts",
+      "title": "YUNG's Better Witch Huts",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "mwlYB7rq",
+      "version_number": "1.20-Forge-3.0.3",
+      "version_type": "release",
+      "filename": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "size": 179190,
+      "hashes": {
+        "sha512": "c17d5b07ecf44aa4539bd7af37882a63ab73ec10dd2c9675ed715e7c1f0ee73ee9d9c32bfddfb67f8f3c6f8b753cb965119e31e64926ea6d50ef33f881fc61f1",
+        "sha1": "71fee574f920c6b05004f100ba07e9b8d5844169"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "2BwBOmBQ",
+      "slug": "yungs-better-end-island",
+      "title": "YUNG's Better End Island",
+      "client_side": "unsupported",
+      "server_side": "required",
+      "version_id": "Izqhg3Va",
+      "version_number": "1.20-Forge-2.0.6",
+      "version_type": "release",
+      "filename": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/Izqhg3Va/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+      "size": 387111,
+      "hashes": {
+        "sha512": "a51b76fc41d19276bea2ebe081b153d3be53c502ef9de93593990f8b7bf644e3e4fd4cff17477abce16692f23aff3077be1762606f10ca1058771741ad652e2e",
+        "sha1": "4e7bf109981593061b8100bc8bf23e1c9bbcbb76"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "Ua7DFN59",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Dungeons Enhanced",
+      "project_id": "T8TGycIQ",
+      "slug": "structure-gel-api",
+      "title": "Structure Gel API",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "xavY0MZc",
+      "version_number": "2.16.2",
+      "version_type": "release",
+      "filename": "structure_gel-1.20.1-2.16.2.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar",
+      "size": 966028,
+      "hashes": {
+        "sha512": "643f7ae81418e2a473824f35dc06df357a16e17ae1dd0f4c6dd00958aebacc83fb15386240d4767b6ad41d6b89735778bb564080ce6174a0a374f9ac63f9ced8",
+        "sha1": "ec8c59d2a69eca3249a8da673f572b40b6d59895"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Towns and Towers",
+      "project_id": "cl223EMc",
+      "slug": "cristel-lib",
+      "title": "Cristel Lib",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "DOsSK4NK",
+      "version_number": "1.1.6-forge",
+      "version_type": "release",
+      "filename": "cristellib-1.1.6-forge.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/DOsSK4NK/cristellib-1.1.6-forge.jar",
+      "size": 431318,
+      "hashes": {
+        "sha512": "8d5c8bb59be56c49ef0fcc3593862ad09862210e5099f39bf66c29c73f1b54b637ec6e6fa01b2e1409dafe4cc3e2f2e43d9c6113c78372f49d7c2ff71d056ca0",
+        "sha1": "524ecf0f93f28be2f5db21d87dd81bdbc1a450e1"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "combat",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "I3M6rIMM",
+      "slug": "epic-fight-x-spartan-weaponry",
+      "title": "Epic Fight x Spartan Weaponry",
+      "client_side": "optional",
+      "server_side": "required",
+      "version_id": "V9BoTaFc",
+      "version_number": "1.0.0+mod",
+      "version_type": "release",
+      "filename": "epic-fight-x-spartan-weaponry-1.0.0.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/I3M6rIMM/versions/V9BoTaFc/epic-fight-x-spartan-weaponry-1.0.0.jar",
+      "size": 59696,
+      "hashes": {
+        "sha512": "5c63f8a8c0d50a42f7701be870c3f435687f36565d3abca46737d8d69eb6377283f5b973aca48fbd6a242219f64f81916ac67ecf10174f5d719293975bda09b1",
+        "sha1": "2e9d9a04940123dc018f945ca03d232936588702"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "icU5P2Mk",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Aquamirae",
+      "project_id": "fU7jbFHc",
+      "slug": "obscure-api",
+      "title": "Obscure API",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "7sZmDObM",
+      "version_number": "18",
+      "version_type": "release",
+      "filename": "obscure_api-18.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/7sZmDObM/obscure_api-18.jar",
+      "size": 1128392,
+      "hashes": {
+        "sha512": "c266efd30b8814166b457e421517c1afebdab1b3406d863acc894e778287482c2b0e63133d7fdf05c5758c480f65c008b70e6f67f82eac22c8dbb4dce5b369ce",
+        "sha1": "d395153341a9a732fc80463c475b202d78675e28"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "shader",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": "R6NEzAwj",
+      "slug": "complementary-unbound",
+      "title": "Complementary Shaders - Unbound",
+      "client_side": "required",
+      "server_side": "unsupported",
+      "version_id": "6R8q1g3h",
+      "version_number": "r5.10.1",
+      "version_type": "release",
+      "filename": "ComplementaryUnbound_r5.10.1.zip",
+      "folder": "shaderpacks",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "size": 567670,
+      "hashes": {
+        "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
+        "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
+      },
+      "dependencies": []
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "FTB Quests",
+      "project_id": null,
+      "slug": "ftb-library",
+      "title": "FTB Library",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": null,
+      "version_number": "2001.2.13",
+      "version_type": "release",
+      "filename": "ftb-library-forge-2001.2.13.jar",
+      "folder": "mods",
+      "url": "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
+      "size": 780558,
+      "hashes": {
+        "sha512": "433c890fc64b31f140cdb92c6f03f78400bcc105229d1026dbbecb027ff75a8e2f94af5b1eef083d7cf3d37a9afa176731bc59cfeb771d01738353f9f1c113bf",
+        "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e"
+      },
+      "dependencies": [],
+      "source": "curseforge",
+      "curseforge_project_id": 404465,
+      "curseforge_file_id": 8226927
+    },
+    {
+      "category": "quests_script",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": null,
+      "slug": "ftb-quests",
+      "title": "FTB Quests",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": null,
+      "version_number": "2001.4.22",
+      "version_type": "release",
+      "filename": "ftb-quests-forge-2001.4.22.jar",
+      "folder": "mods",
+      "url": "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
+      "size": 1255469,
+      "hashes": {
+        "sha512": "7ffec667d4bb73e33e1815655361c93a7564d9040af937b26035bfa3cc26f6125962f173c623eb71cf949b0b0a49181a0459648007b3054e97150bd72fcc0bf8",
+        "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa"
+      },
+      "dependencies": [],
+      "source": "curseforge",
+      "curseforge_project_id": 289412,
+      "curseforge_file_id": 8078538
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "FTB Quests",
+      "project_id": null,
+      "slug": "ftb-teams",
+      "title": "FTB Teams",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": null,
+      "version_number": "2001.3.2",
+      "version_type": "release",
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "folder": "mods",
+      "url": "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
+      "size": 252579,
+      "hashes": {
+        "sha512": "45f8980fa1cfcb7cd772f6a03abb0ac680f7c502dc569839e325553dcaa9105148a2c27a214cd1f1131f6b06bca957f8dd01dfb4a1ccb8e13d49502513480cae",
+        "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e"
+      },
+      "dependencies": [],
+      "source": "curseforge",
+      "curseforge_project_id": 404468,
+      "curseforge_file_id": 7499810
+    },
+    {
+      "category": "quests_script",
+      "is_dependency": false,
+      "required_by": null,
+      "project_id": null,
+      "slug": "ftb-xmod-compat",
+      "title": "FTB XMod Compat",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": null,
+      "version_number": "2.1.3",
+      "version_type": "release",
+      "filename": "ftb-xmod-compat-forge-2.1.3.jar",
+      "folder": "mods",
+      "url": "https://edge.forgecdn.net/files/6402/486/ftb-xmod-compat-forge-2.1.3.jar",
+      "size": 129725,
+      "hashes": {
+        "sha512": "4eb5aba1aff66721d19e54ceb40863684d0caab0735a9dcc04df86804ffcc19454f88ff89eb000db166aae2c1ef53ddbdadf61a62814db227638a8e86d37f2b9",
+        "sha1": "0584f628d2bc6a612d79dee368324357ebae1423"
+      },
+      "dependencies": [],
+      "source": "curseforge",
+      "curseforge_project_id": 889915,
+      "curseforge_file_id": 6402486
     }
   ]
 }

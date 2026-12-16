@@ -1,0 +1,169 @@
+{
+	id: "2A00000000000001"
+	group: "1000000000000002"
+	order_index: 1
+	filename: "03_aether_sanctuary"
+	title: "&b第三章 · 天境圣域"
+	icon: "aether:zanite_gemstone"
+	subtitle: ["天境之门、紫晶装备、三神挑战与 Gravitite 路线；与旧主线并行"]
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3A00000000000001"
+			x: -4.0d
+			y: 0.0d
+			title: "&b天境之门：荧石与一桶水"
+			subtitle: "平行主线 · 不依赖旧主线 Boss"
+			description: [
+				"用 &e荧石&r 搭建至少 4×5 的传送门框架（四个角可以省略），向框架内部倒入一桶水即可点亮。"
+				"天境之门完全开放，随时可进入；本章与旧主线并行，不设强制前置，不会阻塞登神桂冠。"
+				"进入后先在安全区域落脚，探索天境的地牢与浮岛。"
+			]
+			icon: "minecraft:glowstone"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4A00000000000001"
+					type: "dimension"
+					dimension: "aether:the_aether"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000001"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5A00000000000002"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3A00000000000002"
+			x: -1.0d
+			y: 0.0d
+			title: "&6天境三神：滑翔者 / 女武神女王 / 太阳之灵"
+			subtitle: "可选挑战"
+			description: [
+				"天境三座地牢分别盘踞着 &6滑翔者（Slider）&r、&e女武神女王（Valkyrie Queen）&r 与 &6太阳之灵（Sun Spirit）&r。"
+				"这是可选挑战，不要求完成也能继续本章其他任务；击败后可获得额外晨星金币并检验你的职业神器。"
+				"建议先拿到天境装备与本命一阶神器后再来挑战。"
+			]
+			icon: "minecraft:nether_star"
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			dependencies: ["3A00000000000001"]
+			tasks: [
+				{
+					id: "4A00000000000002"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1L
+				}
+				{
+					id: "4A00000000000003"
+					type: "kill"
+					entity: "aether:valkyrie_queen"
+					value: 1L
+				}
+				{
+					id: "4A00000000000004"
+					type: "kill"
+					entity: "aether:sun_spirit"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000003"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5A00000000000004"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000003"
+			x: 2.0d
+			y: 0.0d
+			title: "&d采集紫晶石与天境装备"
+			subtitle: "天境装备起点"
+			description: [
+				"开采紫晶矿石并带回 &d紫晶石&r：它可用于制作天境的紫晶武器与护甲，也是本命神器二阶天境路线的可选材料。"
+				"Aether Villages 与 Aether: Redux / Deep Aether 会加入更多天境村庄、装备与生物。"
+			]
+			icon: "aether:zanite_gemstone"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000001"]
+			tasks: [
+				{
+					id: "4A00000000000005"
+					type: "item"
+					item: "aether:zanite_gemstone"
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000005"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000006"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3A00000000000004"
+			x: 5.0d
+			y: 0.0d
+			title: "&b天境神装与村庄探索"
+			subtitle: "Gravitite 与后续路线"
+			description: [
+				"继续探索天境，制作 Gravitite 装备并访问天境村庄；这些装备能帮你挑战天境三神与后续灾变内容。"
+				"若想完成本命神器二阶天境路线，可回头查看职业章节中的配方：紫晶石路线比保底路线更省钻石块。"
+			]
+			icon: "aether:gravitite_chestplate"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000003"]
+			tasks: [
+				{
+					id: "4A00000000000006"
+					type: "checkmark"
+					title: "我已了解天境装备与村庄路线"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000007"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000008"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+  "title": {
+    "text": "锋刃暴击",
+    "color": "red",
+    "bold": true
+  },
+  "description": "推荐：雷鸣剑圣 / 暗影刺客。持续击杀获得天赋经验；近战伤害与攻速稳定增长。",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:iron_sword"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "starting_points": 1,
+  "exclusive_root": false,
+  "spent_points_limit": 15,
+  "erase_on_death": false
+}

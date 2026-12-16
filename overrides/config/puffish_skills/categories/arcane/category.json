@@ -1,0 +1,20 @@
+{
+  "title": {
+    "text": "奥术星脉",
+    "color": "light_purple",
+    "bold": true
+  },
+  "description": "推荐：星辉学者 / 猩红死灵师。击杀获得天赋经验；法强、最大法力、回蓝与冷却缩减层层提升。",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:enchanted_book"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "starting_points": 1,
+  "exclusive_root": false,
+  "spent_points_limit": 15,
+  "erase_on_death": false
+}

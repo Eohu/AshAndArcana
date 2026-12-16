@@ -1,0 +1,370 @@
+{
+  "blade_root": {
+    "title": {
+      "text": "锋刃启蒙"
+    },
+    "description": "＋1 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_sword"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_1": {
+    "title": {
+      "text": "疾风剑势"
+    },
+    "description": "＋1 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_sword"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_2": {
+    "title": {
+      "text": "淬火锋芒"
+    },
+    "description": "＋0.06 攻击速度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_sword"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_3": {
+    "title": {
+      "text": "连斩本能"
+    },
+    "description": "＋1 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_4": {
+    "title": {
+      "text": "破军重刃"
+    },
+    "description": "＋0.06 攻击速度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_5": {
+    "title": {
+      "text": "暴击极意"
+    },
+    "description": "＋1 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_6": {
+    "title": {
+      "text": "嗜血锋刃"
+    },
+    "description": "＋1 幸运",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_7": {
+    "title": {
+      "text": "迅捷剑心"
+    },
+    "description": "＋0.06 攻击速度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_8": {
+    "title": {
+      "text": "破甲专精"
+    },
+    "description": "＋1 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_9": {
+    "title": {
+      "text": "狂战血脉"
+    },
+    "description": "＋2 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_10": {
+    "title": {
+      "text": "剑舞大师"
+    },
+    "description": "＋0.12 攻击速度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.12,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_11": {
+    "title": {
+      "text": "致命一击"
+    },
+    "description": "＋2 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_12": {
+    "title": {
+      "text": "千刃风暴"
+    },
+    "description": "＋2 幸运",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_13": {
+    "title": {
+      "text": "无间连斩"
+    },
+    "description": "＋4 攻击力",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dragon_egg"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 4.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "blade_14": {
+    "title": {
+      "text": "终焉剑域"
+    },
+    "description": "＋2 攻击力、＋0.2 攻击速度",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_sword"
+      }
+    },
+    "cost": 1,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  }
+}

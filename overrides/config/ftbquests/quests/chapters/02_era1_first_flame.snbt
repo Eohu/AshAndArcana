@@ -1,7 +1,7 @@
 {
 	id: "2000000000000054"
 	group: "1000000000000002"
-	order_index: 1
+	order_index: 0
 	filename: "02_era1_first_flame"
 	title: "&6第二章 · 初火试炼"
 	icon: "kubejs:emblem_first_flame"
@@ -369,7 +369,7 @@
 			description: [
 				"利用上方&e任意一位&r荒野霸主战利品（钢铁头盔、冰霜结晶、太阳神面具参与共鸣时&a不会消耗战利品本体&r！或使用古代灵魂、死者之王命匣碎片）与奥术锭、钻石合成 &6【初火讨伐徽记】&r！"
 				""
-				"突破奖励奉上丰厚的 &e10 枚晨星金币&r 与 &52 份玄奥沙&r（用于打造第三章高阶重铸台）！"
+				"突破奖励奉上丰厚的 &e10 枚晨星金币&r 与 &52 份玄奥沙&r（用于打造第四章高阶重铸台）！"
 			]
 			icon: "kubejs:emblem_first_flame"
 			shape: "pentagon"

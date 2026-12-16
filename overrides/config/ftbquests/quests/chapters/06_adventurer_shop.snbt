@@ -1,9 +1,9 @@
 {
 	id: "2000000000000106"
 	group: "1000000000000003"
-	order_index: 5
+	order_index: 0
 	filename: "06_adventurer_shop"
-	title: "&b第六章 · 晨星冒险者商店"
+	title: "&b晨星公会商店"
 	icon: "kubejs:adventurer_coin"
 	subtitle: ["完成任务、玩家击杀全纪元 Boss（必掉 3~8 币）、开地牢箱或提交底部悬赏均可赚取【晨星金币】，无限兑换重铸神材与圣物"]
 	default_quest_shape: "rsquare"
@@ -18,7 +18,7 @@
 			description: [
 				"手持右键重新开启六大角色选择弹窗"
 				""
-				"想体验其他职业流派？使用转职圣球即可随时重新呼出角色选择窗口，切换你的常驻属性与 [Z] 主动觉醒技（注：不会重复发放初始装备）。"
+					"想体验其他职业流派？使用转职圣球即可随时重新呼出角色选择窗口，切换你的常驻属性与 [Q] 主动觉醒技（注：不会重复发放初始装备）。"
 			]
 			icon: "origins:orb_of_origin"
 			shape: "rsquare"
@@ -561,6 +561,42 @@
 					type: "item"
 					item: "kubejs:adventurer_coin"
 					count: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000027"
+			x: 1.1d
+			y: 6.6d
+			title: "&e【村庄悬赏】Bountiful 悬赏板联动"
+			subtitle: "晨星金币新来源 · 可选"
+			description: [
+				"在村庄寻找 &eBountiful 悬赏板&r：本整合包已把晨星金币加入 Bountiful 的悬赏奖励池。",
+				"完成悬赏后可获得晨星金币并回到本商店兑换重铸材料、卷轴与转职圣球；Bountiful 的悬赏令和悬赏板也可自行合成。",
+				"村庄悬赏与主线完全无关，不会阻塞任何通关任务。"
+			]
+			icon: "bountiful:bountyboard"
+			shape: "rsquare"
+			size: 1.1d
+			optional: true
+			tasks: [
+				{
+					id: "4A00000000000029"
+					type: "checkmark"
+					title: "我已了解并体验村庄悬赏板"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000053"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000054"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 		}

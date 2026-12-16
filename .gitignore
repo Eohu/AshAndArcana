@@ -1,4 +1,4 @@
-# 排除根目录成品离线压缩包（超过 Gitee 单文件 100MB 硬限制；clone 后运行 node scripts/build_full_zip.mjs 可 3 秒重建）
+# 排除根目录成品离线压缩包（体积较大；clone 后运行 node scripts/build_full_zip.mjs 可重建）
 /Ash-and-Arcana-*.zip
 /*.mrpack
 

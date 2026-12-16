@@ -67,7 +67,7 @@ ServerEvents.recipes(event => {
   // 2. 第一纪元 -> 第二纪元工作台阶段锁（防止首日跳过前中期养成）
   // =========================================================================
 
-  // 第三章主世界过渡配方：炼金锅（原版配方需下界灰烬源质，补一条奥术锭替代配方让第三章顺滑过渡；原配方保留）
+  // 第四章主世界过渡配方：炼金锅（原版配方需下界灰烬源质，补一条奥术锭替代配方让第四章顺滑过渡；原配方保留）
   event.shaped('irons_spellbooks:alchemist_cauldron', [
     'I I',
     'ICI',
@@ -212,7 +212,7 @@ ServerEvents.recipes(event => {
     A: 'kubejs:emblem_abyssal_lord'
   }).id('kubejs:craftable_upgrade_orb')
 
-  // 剑魔互通保底 4：钻石武器直通符文神兵（原版需下界合金武器，与第三章阶段错位；原配方保留）
+  // 剑魔互通保底 4：钻石武器直通符文神兵（原版需下界合金武器，与第四章阶段错位；原配方保留）
   const RUNIC_WEAPON_TYPES = [
     'chakram', 'claymore', 'cutlass', 'glaive', 'greataxe', 'greathammer', 'halberd', 'katana',
     'longsword', 'rapier', 'sai', 'scythe', 'spear', 'twinblade', 'warglaive'

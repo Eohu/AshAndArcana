@@ -1,0 +1,78 @@
+{
+  "arcane_root": {
+    "x": 0,
+    "y": 0,
+    "definition": "arcane_root",
+    "root": true
+  },
+  "arcane_1": {
+    "x": -224.0,
+    "y": 64,
+    "definition": "arcane_1"
+  },
+  "arcane_2": {
+    "x": -160.0,
+    "y": 64,
+    "definition": "arcane_2"
+  },
+  "arcane_3": {
+    "x": -96.0,
+    "y": 64,
+    "definition": "arcane_3"
+  },
+  "arcane_4": {
+    "x": -32.0,
+    "y": 64,
+    "definition": "arcane_4"
+  },
+  "arcane_5": {
+    "x": 32.0,
+    "y": 64,
+    "definition": "arcane_5"
+  },
+  "arcane_6": {
+    "x": 96.0,
+    "y": 64,
+    "definition": "arcane_6"
+  },
+  "arcane_7": {
+    "x": 160.0,
+    "y": 64,
+    "definition": "arcane_7"
+  },
+  "arcane_8": {
+    "x": 224.0,
+    "y": 64,
+    "definition": "arcane_8"
+  },
+  "arcane_9": {
+    "x": -144.0,
+    "y": 128,
+    "definition": "arcane_9"
+  },
+  "arcane_10": {
+    "x": -48.0,
+    "y": 128,
+    "definition": "arcane_10"
+  },
+  "arcane_11": {
+    "x": 48.0,
+    "y": 128,
+    "definition": "arcane_11"
+  },
+  "arcane_12": {
+    "x": 144.0,
+    "y": 128,
+    "definition": "arcane_12"
+  },
+  "arcane_13": {
+    "x": -72,
+    "y": 192,
+    "definition": "arcane_13"
+  },
+  "arcane_14": {
+    "x": 72,
+    "y": 192,
+    "definition": "arcane_14"
+  }
+}

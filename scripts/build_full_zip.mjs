@@ -7,10 +7,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PACK_ROOT = path.resolve(__dirname, "..");
 const LOCK_PATH = path.join(PACK_ROOT, "modlist.lock.json");
 const OVERRIDES_DIR = path.join(PACK_ROOT, "overrides");
-const OUT_ZIP = path.join(PACK_ROOT, "Ash-and-Arcana-2.0.0.zip");
+const OUT_ZIP = path.join(PACK_ROOT, "Ash-and-Arcana-3.0.0.zip");
 
 // Remove old .mrpack so there is no confusion about which file to drag into PCL2
-const oldMrpack = path.join(PACK_ROOT, "Ash-and-Arcana-2.0.0.mrpack");
+const oldMrpack = path.join(PACK_ROOT, "Ash-and-Arcana-3.0.0.mrpack");
 if (fs.existsSync(oldMrpack)) fs.unlinkSync(oldMrpack);
 
 const lockData = JSON.parse(fs.readFileSync(LOCK_PATH, "utf8"));
@@ -29,7 +29,7 @@ const manifest = {
   manifestType: "minecraftModpack",
   manifestVersion: 1,
   name: "灰烬与奥术 Ash and Arcana",
-  version: "2.0.0",
+  version: "3.0.0",
   author: "AshAndArcana",
   files: [],
   overrides: "overrides",

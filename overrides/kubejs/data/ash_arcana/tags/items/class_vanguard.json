@@ -1,0 +1,884 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:gravitite_axe",
+      "required": false
+    },
+    {
+      "id": "aether:hammer_of_kingbdogz",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_axe",
+      "required": false
+    },
+    {
+      "id": "aether:skyroot_axe",
+      "required": false
+    },
+    {
+      "id": "aether:valkyrie_axe",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_axe",
+      "required": false
+    },
+    {
+      "id": "aether_redux:infused_veridium_axe",
+      "required": false
+    },
+    {
+      "id": "aether_redux:veridium_axe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_axe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:brontes",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ceraunus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:infernal_forge",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_annihilator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_immolator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_incinerator",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_forge",
+      "required": false
+    },
+    {
+      "id": "celestisynth:frostbound",
+      "required": false
+    },
+    {
+      "id": "celestisynth:poltergeist",
+      "required": false
+    },
+    {
+      "id": "deep_aether:skyjade_axe",
+      "required": false
+    },
+    {
+      "id": "deep_aether:stratus_axe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_axe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_axe",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_sword",
+      "required": false
+    },
+    {
+      "id": "epicfight:diamond_greatsword",
+      "required": false
+    },
+    {
+      "id": "epicfight:golden_greatsword",
+      "required": false
+    },
+    {
+      "id": "epicfight:iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "epicfight:netherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "epicfight:stone_greatsword",
+      "required": false
+    },
+    {
+      "id": "epicfight:wooden_greatsword",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:claymore",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:keeper_flamberge",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:legionnaire_flamberge",
+      "required": false
+    },
+    "kubejs:vanguard_bulwark_greatsword_t2",
+    "kubejs:vanguard_sky_verdict_t3",
+    "kubejs:vanguard_vowblade_t1",
+    {
+      "id": "magistuarmory:barbedclub",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:blacksmith_hammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:club",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:rusted_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_chainmorgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_heavymace",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_heavywarhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_lucernhammer",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_morgenstern",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_zweihander",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:wrought_axe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:awakened_lichblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:brimstone_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:caelestis",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:frostfall",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:harbinger",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hearthflame",
+      "required": false
+    },
+    {
+      "id": "simplyswords:hiveheart",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:livyatan",
+      "required": false
+    },
+    {
+      "id": "simplyswords:mjolnir",
+      "required": false
+    },
+    {
+      "id": "simplyswords:molten_edge",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:ribboncleaver",
+      "required": false
+    },
+    {
+      "id": "simplyswords:righteous_relic",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_greataxe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_greathammer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:slumbering_lichblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:soulpyre",
+      "required": false
+    },
+    {
+      "id": "simplyswords:sunfire",
+      "required": false
+    },
+    {
+      "id": "simplyswords:tainted_relic",
+      "required": false
+    },
+    {
+      "id": "simplyswords:the_devourer",
+      "required": false
+    },
+    {
+      "id": "simplyswords:waking_lichblade",
+      "required": false
+    },
+    {
+      "id": "simplyswords:watcher_claymore",
+      "required": false
+    },
+    {
+      "id": "simplyswords:wraithmaw",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:aluminum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:aluminum_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:aluminum_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:bronze_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:constantan_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:copper_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:copper_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:copper_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:copper_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:diamond_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:diamond_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:diamond_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:electrum_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:invar_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:iron_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:iron_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:iron_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:lead_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:nickel_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:platinum_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:silver_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:steel_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:stone_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:stone_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:stone_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:stone_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:studded_club",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:tin_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_club",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_scythe",
+      "required": false
+    },
+    {
+      "id": "wom:blackstar",
+      "required": false
+    },
+    {
+      "id": "wom:diamond_greataxe",
+      "required": false
+    },
+    {
+      "id": "wom:golden_greataxe",
+      "required": false
+    },
+    {
+      "id": "wom:iron_greataxe",
+      "required": false
+    },
+    {
+      "id": "wom:jabberwocky",
+      "required": false
+    },
+    {
+      "id": "wom:netherite_greataxe",
+      "required": false
+    },
+    {
+      "id": "wom:tormented_mind",
+      "required": false
+    }
+  ]
+}

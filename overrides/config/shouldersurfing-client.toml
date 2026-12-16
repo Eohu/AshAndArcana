@@ -1,0 +1,15 @@
+[perspective]
+	# 默认以第一人称进入游戏（探索/建造/挖矿舒适）；进战按 R 切换战斗姿态时由 Epic Fight 自动切换第三人称并由本模组接管为越肩视角
+	default_perspective = "FIRST_PERSON"
+	remember_last_perspective = true
+	# 关键开关：接管原版背面第三人称，避免进战时切到角色挡准星的原版居中第三人称
+	replace_default_perspective = true
+	first_person_enabled = true
+	third_person_front_enabled = true
+	third_person_back_enabled = true
+
+[camera.offset]
+	# 右肩偏置微调，保证准星与动作视野开阔
+	offset_x = -0.75
+	offset_y = 0.2
+	offset_z = 4.0

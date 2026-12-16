@@ -1,0 +1,20 @@
+{
+  "title": {
+    "text": "迅影生存",
+    "color": "aqua",
+    "bold": true
+  },
+  "description": "推荐：暗影刺客 / 雷鸣剑圣。击杀获得天赋经验；移动速度、攻速与生存能力均衡提升。",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:feather"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png",
+  "unlocked_by_default": true,
+  "starting_points": 1,
+  "exclusive_root": false,
+  "spent_points_limit": 15,
+  "erase_on_death": false
+}

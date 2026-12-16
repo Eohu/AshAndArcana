@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:arcanist_starlight_staff_t1",
+    "kubejs:assassin_nightdagger_t1",
+    "kubejs:necromancer_crimson_scimitar_t1",
+    "kubejs:paladin_dawn_longsword_t1",
+    "kubejs:spellsword_gale_katana_t1",
+    "kubejs:vanguard_vowblade_t1"
+  ]
+}

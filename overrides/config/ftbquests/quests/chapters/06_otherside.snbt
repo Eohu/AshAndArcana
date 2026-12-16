@@ -1,0 +1,155 @@
+{
+	id: "2A00000000000002"
+	group: "1000000000000002"
+	order_index: 4
+	filename: "06_otherside"
+	title: "&5第六章 · 深暗彼岸"
+	icon: "minecraft:sculk_catalyst"
+	subtitle: ["远古城市传送门、监守者可选挑战与彼岸装备；与旧主线并行"]
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3A00000000000005"
+			x: -4.0d
+			y: 0.0d
+			title: "&8远古城市：被遗忘的彼岸之门"
+			subtitle: "强化深板岩框架"
+			description: [
+				"在 &8深暗群系&r 找到远古城市，城市中心有 &8强化深板岩&r 框架的彼岸传送门。"
+				"必须把框架内部的所有方块（包括幽匿）清空，否则无法点亮。"
+				"Heart of the Deep 通常来自监守者；若暂时不想击杀监守者，可使用保底合成：&e4× 回响碎片 + 4× 幽匿 + 1× 紫水晶碎片 → Heart of the Deep&r（详见 JEI）。"
+			]
+			icon: "minecraft:sculk_catalyst"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4A00000000000007"
+					type: "checkmark"
+					title: "我已找到远古城市传送门并清空框架内部"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000009"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5A0000000000000A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3A00000000000006"
+			x: -1.0d
+			y: 0.0d
+			title: "&5点亮彼岸之门"
+			subtitle: "进入深暗彼岸"
+			description: [
+				"对强化深板岩传送门框架使用 Heart of the Deep（或保底合成的替代品）。"
+				"彼岸环境危险，建议携带夜视、建筑方块、抗性装备和足够补给；与旧主线并行，不阻塞登神桂冠。"
+			]
+			icon: "deeperdarker:heart_of_the_deep"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000005"]
+			tasks: [
+				{
+					id: "4A00000000000008"
+					type: "dimension"
+					dimension: "deeperdarker:otherside"
+				}
+			]
+			rewards: [
+				{
+					id: "5A0000000000000B"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4
+				}
+				{
+					id: "5A0000000000000C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000007"
+			x: 2.0d
+			y: 0.0d
+			title: "&c击败监守者（可选）"
+			subtitle: "可选挑战"
+			description: [
+				"监守者掉落 Heart of the Deep 与 Warden Carapace；这是可选挑战，不是开启彼岸的唯一途径。"
+				"若不想正面作战，可采用保底合成 Heart of the Deep 后直接前往彼岸。"
+			]
+			icon: "minecraft:warden_spawn_egg"
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			dependencies: ["3A00000000000005"]
+			tasks: [
+				{
+					id: "4A00000000000009"
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5A0000000000000D"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4
+				}
+				{
+					id: "5A0000000000000E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000008"
+			x: 5.0d
+			y: 0.0d
+			title: "&9彼岸回声与守者神兵"
+			subtitle: "Deeper and Darker 装备"
+			description: [
+				"收集回响碎片并合成强化回声碎片；Deeper and Darker 的守者剑、音律法杖和其他装备可用于你的后期流派。"
+				"这些装备也是本命神器三阶保底路线之外的可选主题材料，不影响主线的达成。"
+			]
+			icon: "deeperdarker:reinforced_echo_shard"
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["3A00000000000006"]
+			tasks: [
+				{
+					id: "4A0000000000000A"
+					type: "checkmark"
+					title: "我已了解彼岸回声与守者装备路线"
+				}
+			]
+			rewards: [
+				{
+					id: "5A0000000000000F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000010"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+	]
+}

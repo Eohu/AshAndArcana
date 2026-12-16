@@ -1,5 +1,33 @@
 // 《灰烬与奥术》v2.0 角色觉醒圣印（一次性消耗弹窗触发）、自动穿戴初始武装与专属技能特效逻辑
 
+function ashCharParticle(server, entity, particleId, dy, dxSpread, dySpread, dzSpread, speed, count) {
+  if (!server || !entity) return
+  let dim = String(entity.level.dimension)
+  let x = Number(entity.x).toFixed(2)
+  let y = (Number(entity.y) + (dy || 0)).toFixed(2)
+  let z = Number(entity.z).toFixed(2)
+  server.runCommandSilent(
+    'execute in ' + dim + ' run particle ' + particleId + ' ' +
+    x + ' ' + y + ' ' + z + ' ' + dxSpread + ' ' + dySpread + ' ' + dzSpread + ' ' + speed + ' ' + count
+  )
+}
+
+function ashCharSound(server, player, soundId, volume, pitch) {
+  if (!server || !player) return
+  server.runCommandSilent(
+    'execute at ' + player.username + ' run playsound ' + soundId +
+    ' master ' + player.username + ' ~ ~ ~ ' + volume + ' ' + pitch
+  )
+}
+
+function ashCharSetMotion(entity, vx, vy, vz) {
+  if (!entity) return
+  entity.setMotionX(vx)
+  entity.setMotionY(vy)
+  entity.setMotionZ(vz)
+  entity.hurtMarked = true
+}
+
 const CLASS_DATA = {
   vanguard: {
     title: '【誓约重骑 · 圣铠大剑士】',
@@ -106,7 +134,7 @@ const CLASS_DATA = {
   }
 }
 
-// 各流派首次觉醒时自动习得的史诗战斗基础技能（史诗战斗默认不带任何闪避技能，否则教程里的 [左 Alt] 翻滚按了没反应）
+// 各流派首次觉醒时自动习得的史诗战斗基础技能（史诗战斗默认不带任何闪避技能，否则教程里的 [X] 翻滚按了没反应）
 // 重甲/施法流派用翻滚，高机动流派用滑步；全员自带格挡
 const STARTER_COMBAT_SKILLS = {
   vanguard: { dodge: 'epicfight:roll', guard: 'epicfight:guard' },
@@ -125,13 +153,20 @@ const BOSS_COIN_REWARDS = {
   'mowziesmobs:umvuthi': 3,
   'bosses_of_mass_destruction:lich': 4,
   'irons_spellbooks:dead_king': 4,
+  // v3.0 天境支线
+  'aether:slider': 4,
+  'aether:valkyrie_queen': 5,
+  'aether:sun_spirit': 5,
   // 第二纪元：炼狱与深渊霸主
   'bosses_of_mass_destruction:gauntlet': 5,
   'bosses_of_mass_destruction:void_blossom': 5,
   'minecraft:wither': 5,
+  'minecraft:warden': 5,
   'irons_spellbooks:fire_boss': 6,
   'cataclysm:netherite_monstrosity': 6,
   'cataclysm:ignis': 6,
+  // v3.0 深海灾变
+  'aquamirae:captain_cornelia': 6,
   // 第三纪元：终局灾变诸神
   'minecraft:ender_dragon': 8,
   'cataclysm:ender_guardian': 8,
@@ -322,21 +357,17 @@ function finalizeClassSelection(server, player, classId, isSilentRestore) {
     server.runCommandSilent(`epicfight skill add ${player.username} dodge ${starterSkills.dodge}`)
     server.runCommandSilent(`epicfight skill add ${player.username} guard ${starterSkills.guard}`)
 
-    server.runCommandSilent(
-      `playsound minecraft:ui.toast.challenge_complete master ${player.username} ~ ~ ~ 0.85 1.1`
-    )
+    ashCharSound(server, player, 'minecraft:ui.toast.challenge_complete', 0.85, 1.1)
     player.tell(
       Text.gold('✦ 宿命觉醒！你已化身为 ')
         .append(Text.yellow(info.title))
-        .append(Text.gold('，专属属性、主动觉醒技 [Z]、闪避/格挡战技与初始武装已全部就绪！'))
+        .append(Text.gold('，专属属性、主动觉醒技 [Q]、闪避/格挡战技与初始武装已全部就绪！'))
     )
     return
   }
 
   if (!isSilentRestore) {
-    server.runCommandSilent(
-      `playsound minecraft:block.beacon.power_select master ${player.username} ~ ~ ~ 1.0 1.15`
-    )
+    ashCharSound(server, player, 'minecraft:block.beacon.power_select', 1.0, 1.15)
     player.tell(
       Text.lightPurple('✦ 转职完成！你的角色能力与属性已切换为 ')
         .append(Text.yellow(info.title))
@@ -445,7 +476,7 @@ PlayerEvents.loggedIn(event => {
     player.give('8x minecraft:bread')
 
     player.tell(Text.gold('=================================================='))
-    player.tell(Text.gold('  ✦ 欢迎来到《灰烬与奥术：剑魔纪元》v2.0 ✦'))
+    player.tell(Text.gold('  ✦ 欢迎来到《灰烬与奥术：剑魔纪元》v3.0 ✦'))
     player.tell(
       Text.white('  1. 手持快捷栏中的 ')
         .append(Text.lightPurple('【宿命觉醒圣印】'))
@@ -466,10 +497,24 @@ PlayerEvents.loggedIn(event => {
         .append(Text.white(' 切换战斗模式 | '))
         .append(Text.aqua('[V]/[C]'))
         .append(Text.white(' 轮盘施法 | '))
-        .append(Text.green('[Z]'))
+        .append(Text.green('[Q]'))
         .append(Text.white(' 角色主动觉醒技 | '))
         .append(Text.gold('[~]'))
         .append(Text.white(' 全方块连锁挖矿。'))
+    )
+    player.tell(
+      Text.white('  4. 按 ')
+        .append(Text.yellow('[N]'))
+        .append(Text.white(' 打开 Pufferfish 天赋树；按 '))
+        .append(Text.yellow('[O]'))
+        .append(Text.white(' 查看职业面板，按 '))
+        .append(Text.yellow('[左 Alt]'))
+        .append(Text.white(' 打开 Relics 遗物能力栏。'))
+    )
+    player.tell(
+      Text.white('  5. 按 ')
+        .append(Text.yellow('[G]'))
+        .append(Text.white(' 打开任务书，查看六条职业专精线与 18 件本命神器；天境与彼岸为并行主线，不阻塞旧主线登神桂冠。'))
     )
     player.tell(Text.gold('=================================================='))
     return
@@ -507,9 +552,7 @@ ItemEvents.rightClicked('kubejs:awakening_sigil', event => {
   event.item.count--
   player.persistentData.putBoolean('ash_arcana_opening_popup', true)
 
-  event.server.runCommandSilent(
-    `playsound minecraft:block.enchantment_table.use master ${player.username} ~ ~ ~ 1.0 1.1`
-  )
+  ashCharSound(event.server, player, 'minecraft:block.enchantment_table.use', 1.0, 1.1)
   event.server.runCommandSilent(`origin gui ${player.username} origins:origin`)
 })
 
@@ -522,12 +565,8 @@ ItemEvents.rightClicked('kubejs:mystery_scroll_pouch', event => {
   }
 
   server.runCommandSilent(`loot give ${player.username} loot irons_spellbooks:magic_items/scroll_pouch`)
-  server.runCommandSilent(
-    `playsound minecraft:item.bundle.drop_contents master ${player.username} ~ ~ ~ 1.0 1.15`
-  )
-  server.runCommandSilent(
-    `particle minecraft:enchant ${player.x} ${player.y + 1.1} ${player.z} 0.45 0.45 0.45 0.35 28`
-  )
+  ashCharSound(server, player, 'minecraft:item.bundle.drop_contents', 1.0, 1.15)
+  ashCharParticle(server, player, 'minecraft:enchant', 1.1, 0.45, 0.45, 0.45, 0.35, 28)
   player.tell(Text.aqua('✦ 打开【神秘卷轴袋】，获得了 3 张随机学派法术卷轴！'))
 })
 
@@ -537,12 +576,12 @@ ItemEvents.rightClicked('kubejs:crown_of_cataclysm', event => {
   const server = event.server
   if (player.persistentData.getBoolean('ash_crown_godmode')) {
     revokeCrownGodMode(player, server, true)
-    server.runCommandSilent(`playsound minecraft:block.beacon.deactivate master ${player.username} ~ ~ ~ 0.9 1.0`)
+    ashCharSound(server, player, 'minecraft:block.beacon.deactivate', 0.9, 1.0)
     player.tell(Text.gray('✦ 已关闭【诸神黄昏桂冠】登神态，恢复常规冒险状态。'))
   } else {
     applyCrownGodMode(player)
-    server.runCommandSilent(`playsound minecraft:block.beacon.activate master ${player.username} ~ ~ ~ 1.0 1.2`)
-    server.runCommandSilent(`particle minecraft:totem_of_undying ${player.x} ${player.y + 1.1} ${player.z} 0.6 0.8 0.6 0.2 50`)
+    ashCharSound(server, player, 'minecraft:block.beacon.activate', 1.0, 1.2)
+    ashCharParticle(server, player, 'minecraft:totem_of_undying', 1.1, 0.6, 0.8, 0.6, 0.2, 50)
     player.tell(
       Text.gold('✦ 诸神降临！已开启【诸神黄昏桂冠】登神态：')
         .append(Text.yellow('创造级自由飞行 · 全伤害真无敌 · 近战/法术伤害拉满'))
@@ -564,17 +603,17 @@ PlayerEvents.tick(event => {
   // A. 检测玩家在弹窗中确认选择的角色
   processPendingClassSelection(server, player)
 
-  // B. 角色主动觉醒技 [Z] 额外动作与粒子表现
+  // B. 角色主动觉醒技 [Q] 额外动作与粒子表现
   if (tags.contains('ash_skill_vanguard')) {
     tags.remove('ash_skill_vanguard')
-    server.runCommandSilent(`particle minecraft:explosion_emitter ${player.x} ${player.y + 0.5} ${player.z} 0 0 0 0 1`)
+    ashCharParticle(server, player, 'minecraft:explosion_emitter', 0.5, 0, 0, 0, 0, 1)
     const nearby = player.level.getEntitiesWithin(player.boundingBox.inflate(5.5))
     for (let ent of nearby) {
       if (ent !== player && ent.monster && ent.living) {
         let dx = ent.x - player.x
         let dz = ent.z - player.z
         let len = Math.max(0.1, Math.sqrt(dx * dx + dz * dz))
-        ent.setMotion((dx / len) * 1.15, 0.42, (dz / len) * 1.15)
+        ashCharSetMotion(ent, (dx / len) * 1.15, 0.42, (dz / len) * 1.15)
       }
     }
   }
@@ -584,9 +623,8 @@ PlayerEvents.tick(event => {
     const yawRad = (player.yaw * Math.PI) / 180
     const vx = -Math.sin(yawRad) * 1.45
     const vz = Math.cos(yawRad) * 1.45
-    player.setMotion(vx, 0.28, vz)
-    player.hurtMarked = true
-    server.runCommandSilent(`particle minecraft:electric_spark ${player.x} ${player.y + 1} ${player.z} 0.4 0.5 0.4 0.15 35`)
+    ashCharSetMotion(player, vx, 0.28, vz)
+    ashCharParticle(server, player, 'minecraft:electric_spark', 1, 0.4, 0.5, 0.4, 0.15, 35)
   }
 
   if (tags.contains('ash_skill_paladin')) {
@@ -595,7 +633,7 @@ PlayerEvents.tick(event => {
     player.removeEffect('minecraft:wither')
     player.removeEffect('minecraft:weakness')
     player.heal(6.0)
-    server.runCommandSilent(`particle minecraft:totem_of_undying ${player.x} ${player.y + 1} ${player.z} 0.6 0.6 0.6 0.15 40`)
+    ashCharParticle(server, player, 'minecraft:totem_of_undying', 1, 0.6, 0.6, 0.6, 0.15, 40)
     const allies = player.level.getEntitiesWithin(player.boundingBox.inflate(6.0))
     for (let ent of allies) {
       if (ent !== player && ent.player) {
@@ -607,17 +645,17 @@ PlayerEvents.tick(event => {
 
   if (tags.contains('ash_skill_arcanist')) {
     tags.remove('ash_skill_arcanist')
-    server.runCommandSilent(`particle minecraft:enchant ${player.x} ${player.y + 1.2} ${player.z} 0.6 0.6 0.6 0.5 60`)
+    ashCharParticle(server, player, 'minecraft:enchant', 1.2, 0.6, 0.6, 0.6, 0.5, 60)
   }
 
   if (tags.contains('ash_skill_assassin')) {
     tags.remove('ash_skill_assassin')
-    server.runCommandSilent(`particle minecraft:large_smoke ${player.x} ${player.y + 0.8} ${player.z} 0.4 0.5 0.4 0.05 25`)
+    ashCharParticle(server, player, 'minecraft:large_smoke', 0.8, 0.4, 0.5, 0.4, 0.05, 25)
   }
 
   if (tags.contains('ash_skill_necromancer')) {
     tags.remove('ash_skill_necromancer')
-    server.runCommandSilent(`particle minecraft:crimson_spore ${player.x} ${player.y + 1} ${player.z} 0.6 0.6 0.6 0.1 50`)
+    ashCharParticle(server, player, 'minecraft:crimson_spore', 1, 0.6, 0.6, 0.6, 0.1, 50)
   }
 
   // C. 【诸神黄昏桂冠】登神态维稳：检查桂冠仍在背包/副手、跨维度续飞、重放临时属性、满状态与金色神辉粒子
@@ -647,7 +685,7 @@ PlayerEvents.tick(event => {
         player.removeEffect(CROWN_DEBUFFS[d])
       }
       if (tick % 20 === 0) {
-        server.runCommandSilent(`particle minecraft:end_rod ${player.x} ${player.y + 0.6} ${player.z} 0.35 0.5 0.35 0.01 2`)
+        ashCharParticle(server, player, 'minecraft:end_rod', 0.6, 0.35, 0.5, 0.35, 0.01, 2)
       }
     }
   }
@@ -662,8 +700,7 @@ EntityEvents.hurt(event => {
 
   // 防止在末地坠入虚空无限卡在低空
   if (ent.y < -68) {
-    ent.setMotion(0, 1.6, 0)
-    ent.hurtMarked = true
+    ashCharSetMotion(ent, 0, 1.6, 0)
   }
   event.cancel()
 })

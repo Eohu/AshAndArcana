@@ -1,6 +1,6 @@
 {
   "type": "origins:active_self",
-  "name": "【主动觉醒技】鲜血狂热（按 [Z] 释放｜冷却 35 秒）",
+ "name": "【主动觉醒技】鲜血狂热（按 [Q] 释放｜冷却 35 秒）",
   "description": "燃起猩红血焰，赋予自身 10 秒【力量 II】、【生命恢复 II】与【抗性提升 I】，近战劈砍与鲜血禁咒威力倍增！",
   "cooldown": 700,
   "hud_render": {
