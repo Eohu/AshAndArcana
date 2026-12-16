@@ -18,38 +18,6 @@
       "required": false
     },
     {
-      "id": "cataclysm_spellbooks:abyss_spell_book",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:bloom_stone_staff",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:codex_of_malice_spell_book",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:coral_staff",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:desert_spell_book",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:fake_wudjets_staff",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:ignis_spell_book",
-      "required": false
-    },
-    {
-      "id": "cataclysm_spellbooks:void_staff",
-      "required": false
-    },
-    {
       "id": "celestisynth:celestial_spell_book",
       "required": false
     },

@@ -2,7 +2,7 @@
   "mc_version": "1.20.1",
   "loader": "forge",
   "forge_version": "47.4.28",
-  "total_count": 121,
+  "total_count": 120,
   "missing": [],
   "stillMissingModIds": [],
   "items": [
@@ -2225,23 +2225,30 @@
       "category": "magic",
       "is_dependency": false,
       "required_by": null,
-      "project_id": "3FEg0A8D",
-      "slug": "cataclysm-spellbooks",
-      "title": "Cataclysm: Spellbooks",
+      "source": "curseforge",
+      "project_id": "1171602",
+      "slug": "alshanexs-familiars",
+      "title": "Alshanex's Familiars",
       "client_side": "required",
       "server_side": "required",
-      "version_id": "e7VE8bSy",
-      "version_number": "1.2.9-1.20.1",
+      "version_id": "9762602",
+      "version_number": "1.20.1_v4.1.2",
       "version_type": "release",
-      "filename": "cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
+      "filename": "alshanex_familiars-1.20.1_v4.1.2.jar",
       "folder": "mods",
-      "url": "https://cdn.modrinth.com/data/3FEg0A8D/versions/e7VE8bSy/cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
-      "size": 1266452,
+      "url": "https://mediafilez.forgecdn.net/files/9762/602/alshanex_familiars-1.20.1_v4.1.2.jar",
+      "size": 23131769,
       "hashes": {
-        "sha512": "abeda81f433753de9ecb2f6b4653eabe78f8d5bbd242e9a2072e502cc964fd3639c59df3fc5adf753226c951cd7ad70c1217650a88c8ace687329c7065e920a9",
-        "sha1": "57fbb161849fca19aa12632944b01ce12760c4c4"
+        "sha512": "f26fd61fadb75f4681ba72422fc0574ec65bf0da681fdda330b0e256088ea34a6652e8e6d16972e7ab85f0f9a45348d770bff8465d78a361e4108e84ebe44528",
+        "sha1": "9bfab5c4c947b7cb4d0d85abb32cacf24cd98066"
       },
       "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "1316458",
+          "file_name": null,
+          "dependency_type": "required"
+        },
         {
           "version_id": null,
           "project_id": "s4OWxYQQ",
@@ -2250,46 +2257,34 @@
         },
         {
           "version_id": null,
-          "project_id": "7zlUOZvb",
-          "file_name": null,
-          "dependency_type": "required"
-        },
-        {
-          "version_id": null,
-          "project_id": "46KJle7n",
+          "project_id": "8BmcQJ2H",
           "file_name": null,
           "dependency_type": "required"
         }
       ]
     },
     {
-      "category": "magic",
-      "is_dependency": false,
-      "required_by": null,
-      "project_id": "GmF3uubs",
-      "slug": "alshanexs-familiars",
-      "title": "Alshanex's Familiars",
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Alshanex's Familiars",
+      "source": "curseforge",
+      "project_id": "1316458",
+      "slug": "familiarslib",
+      "title": "FamiliarsLib",
       "client_side": "required",
       "server_side": "required",
-      "version_id": "vvMgpPkX",
-      "version_number": "1.20.1_v1.1.2_HotFix",
+      "version_id": "9762521",
+      "version_number": "1.20.1-1.11",
       "version_type": "release",
-      "filename": "alshanex_familiars-1.20.1_v1.1.2_HotFix.jar",
+      "filename": "familiarslib-1.20.1-1.11.jar",
       "folder": "mods",
-      "url": "https://cdn.modrinth.com/data/GmF3uubs/versions/vvMgpPkX/alshanex_familiars-1.20.1_v1.1.2_HotFix.jar",
-      "size": 21479291,
+      "url": "https://mediafilez.forgecdn.net/files/9762/521/familiarslib-1.20.1-1.11.jar",
+      "size": 341507,
       "hashes": {
-        "sha512": "3b66f9dff629009093c98eb4b4ed851ccb10e1db53df33c00c6b924af0ea3e58e1cb0c1b4c6f94d32931bae57cee41168efc4c563b63e6b4ee4d9229fc4ad27d",
-        "sha1": "bccbfd68c60c272f9a5498bcffa731d2e26285f1"
+        "sha512": "e84238c2f8de960dedf86b48a56cf534bac9f3716020e4eb8285506a9b80910b8196c2d6a461c693bde46571865e5f8fa84a556861a5da6ce5a769259b9eb731",
+        "sha1": "79df7c9cea9d788fcc925702cd3295b3d41146b4"
       },
-      "dependencies": [
-        {
-          "version_id": null,
-          "project_id": "s4OWxYQQ",
-          "file_name": null,
-          "dependency_type": "required"
-        }
-      ]
+      "dependencies": []
     },
     {
       "category": "rpg",
@@ -2339,28 +2334,6 @@
       "hashes": {
         "sha512": "a1ba2643648e5ca7db725cddeaf26f3b947a3c0afd95ca610bc9c337bfadf896eb962c45d3fa9f18d128b0a90a2fbe1b1a221a3abccf3308d39aba1fe7aa9a04",
         "sha1": "805bfa2440af5efd09bdb5396da3002f780a5e52"
-      },
-      "dependencies": []
-    },
-    {
-      "category": "library",
-      "is_dependency": true,
-      "required_by": "Cataclysm: Spellbooks",
-      "project_id": "7zlUOZvb",
-      "slug": "azurelib",
-      "title": "AzureLib",
-      "client_side": "required",
-      "server_side": "required",
-      "version_id": "I4XppIl8",
-      "version_number": "3.2.13",
-      "version_type": "release",
-      "filename": "azurelib-neo-1.20.1-3.2.13.jar",
-      "folder": "mods",
-      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/I4XppIl8/azurelib-neo-1.20.1-3.2.13.jar",
-      "size": 1630451,
-      "hashes": {
-        "sha512": "6d56d85613dcfd8ecf77014c494eb686b712290d49b2fd17e879d876adbbf641ff646676072e3ae7c7a2d2a523ad2acaf041305de2612dd5404c3a39dd26b62a",
-        "sha1": "92aab7d4d0bc952f300af5bc89b5415f08cb618b"
       },
       "dependencies": []
     },

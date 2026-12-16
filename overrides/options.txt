@@ -34,7 +34,8 @@ key_key.deep_aether.stratus_dash_ability.desc:key.keyboard.left.bracket
 key_key.deep_aether.slider_eye_ability:key.keyboard.right.bracket
 key_key.spartanweaponry.access_quiver:key.keyboard.apostrophe
 key_key.relics.ability_list:key.keyboard.left.alt
-key_key.alshanex_familiars.trinket_key:key.keyboard.i
+key_key.familiarslib.summoning_key:key.keyboard.i
+key_key.familiarslib.screen_key:key.keyboard.period
 key_key.deeperdarker.boost:key.keyboard.f7
 key_key.deeperdarker.transmit:key.keyboard.f6
 key_key.structure_gel.open_building_tool_gui:key.keyboard.f9
