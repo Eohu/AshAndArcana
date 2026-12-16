@@ -53,7 +53,7 @@
 				""
 				"快速扩充法术库的首选补给！"
 			]
-			icon: "irons_spellbooks:scroll_pouch"
+			icon: "kubejs:mystery_scroll_pouch"
 			shape: "rsquare"
 			size: 1.1d
 			optional: true
@@ -71,7 +71,7 @@
 				{
 					id: "51000000000000E1"
 					type: "item"
-					item: "irons_spellbooks:scroll_pouch"
+					item: "kubejs:mystery_scroll_pouch"
 				}
 			]
 		}

@@ -28,9 +28,10 @@ const CLASS_DATA = {
       'irons_spellbooks:graybeard_staff',
       'irons_spellbooks:copper_spell_book',
       'irons_spellbooks:inscription_table',
-      '3x irons_spellbooks:scroll_pouch',
+      '3x kubejs:mystery_scroll_pouch',
       '8x irons_spellbooks:arcane_essence',
-      '4x irons_spellbooks:casters_tea',
+      '2x irons_spellbooks:common_ink',
+      '2x irons_spellbooks:greater_healing_potion',
       '8x minecraft:bread'
     ]
   },
@@ -45,7 +46,7 @@ const CLASS_DATA = {
       'simplyswords:iron_katana',
       'irons_spellbooks:copper_spell_book',
       'irons_spellbooks:inscription_table',
-      '2x irons_spellbooks:scroll_pouch',
+      '2x kubejs:mystery_scroll_pouch',
       '2x irons_spellbooks:evasion_elixir',
       '2x irons_spellbooks:lightning_bottle',
       '8x minecraft:cooked_beef'
@@ -63,7 +64,7 @@ const CLASS_DATA = {
       'simplyswords:iron_longsword',
       'irons_spellbooks:copper_spell_book',
       'irons_spellbooks:inscription_table',
-      '2x irons_spellbooks:scroll_pouch',
+      '2x kubejs:mystery_scroll_pouch',
       '2x irons_spellbooks:greater_healing_potion',
       '2x irons_spellbooks:oakskin_elixir',
       '8x minecraft:cooked_beef'
@@ -97,9 +98,9 @@ const CLASS_DATA = {
       'simplyswords:iron_cutlass',
       'irons_spellbooks:copper_spell_book',
       'irons_spellbooks:inscription_table',
-      '3x irons_spellbooks:scroll_pouch',
+      '3x kubejs:mystery_scroll_pouch',
       '4x irons_spellbooks:blood_vial',
-      '2x irons_spellbooks:casters_tea',
+      '2x irons_spellbooks:greater_healing_potion',
       '8x minecraft:cooked_beef'
     ]
   }
@@ -510,6 +511,24 @@ ItemEvents.rightClicked('kubejs:awakening_sigil', event => {
     `playsound minecraft:block.enchantment_table.use master ${player.username} ~ ~ ~ 1.0 1.1`
   )
   event.server.runCommandSilent(`origin gui ${player.username} origins:origin`)
+})
+
+// 2.2 右键使用【神秘卷轴袋】：消耗 1 个，通过铁之咒语原生战利品表随机开出 3 张真实法术卷轴
+ItemEvents.rightClicked('kubejs:mystery_scroll_pouch', event => {
+  const player = event.player
+  const server = event.server
+  if (!player.isCreative()) {
+    event.item.count--
+  }
+
+  server.runCommandSilent(`loot give ${player.username} loot irons_spellbooks:magic_items/scroll_pouch`)
+  server.runCommandSilent(
+    `playsound minecraft:item.bundle.drop_contents master ${player.username} ~ ~ ~ 1.0 1.15`
+  )
+  server.runCommandSilent(
+    `particle minecraft:enchant ${player.x} ${player.y + 1.1} ${player.z} 0.45 0.45 0.45 0.35 28`
+  )
+  player.tell(Text.aqua('✦ 打开【神秘卷轴袋】，获得了 3 张随机学派法术卷轴！'))
 })
 
 // 2.5 右键使用【诸神黄昏桂冠】：一键开启 / 关闭「登神态」（自由飞行 · 真无敌 · 剑魔伤害拉满，不消耗本体）

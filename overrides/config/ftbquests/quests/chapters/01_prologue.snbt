@@ -159,7 +159,7 @@
 				{
 					id: "510000000000000F"
 					type: "item"
-					item: "irons_spellbooks:scroll_pouch"
+					item: "kubejs:mystery_scroll_pouch"
 				}
 				{
 					id: "5100000000000010"

@@ -8,6 +8,12 @@ ItemEvents.tooltip(event => {
     Text.darkGray('（若未觉醒前不慎遗失，重新登录或重生将自动补发一枚）')
   ])
 
+  event.add('kubejs:mystery_scroll_pouch', [
+    Text.aqua('✦ 【法术盲盒 · 神秘卷轴袋】 ✦'),
+    Text.white('手持右键开启：消耗 1 个袋子，随机获得 3 张各学派法术卷轴'),
+    Text.gray('• 开出的卷轴可直接右键一次性施放，或在【法术抄写台】中永久镶入法术书！')
+  ])
+
   event.add('kubejs:adventurer_coin', [
     Text.yellow('【晨星冒险者公会货币】'),
     Text.gray('完成 FTB 任务与讨伐各纪元强敌即可获得。'),

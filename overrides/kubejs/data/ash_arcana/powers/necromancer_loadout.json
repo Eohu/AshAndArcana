@@ -1,7 +1,7 @@
 {
   "type": "apoli:action_on_callback",
   "name": "【初始武器与防具数据】（首次确认自动穿戴发放）",
-  "description": "• 主手祭刃：铁弯刀（伤害 7.0｜流畅挥砍单手剑模组）\n• 禁忌法典：初学者法术书（5 法术槽）+ 法术抄写台 ×1 + 神秘卷轴袋 ×3\n• 防具与补给：流浪法师兜帽 & 法袍 + 锁链护腿 + 法师靴、猩红精华瓶 ×4、施法者茶饮 ×2",
+  "description": "• 主手祭刃：铁弯刀（伤害 7.0｜流畅挥砍单手剑模组）\n• 禁忌法典：初学者法术书（5 法术槽）+ 法术抄写台 ×1 + 神秘卷轴袋 ×3\n• 防具与补给：流浪法师兜帽 & 法袍 + 锁链护腿 + 法师靴、猩红精华瓶 ×4、强效治疗药水 ×2",
   "entity_action_gained": {
     "type": "origins:execute_command",
     "command": "tag @s add ash_gained_necromancer"

@@ -12,7 +12,7 @@ LootJS.modifiers(event => {
 
   event.addLootTypeModifier(LootType.CHEST)
     .randomChance(0.10)
-    .addLoot('irons_spellbooks:scroll_pouch')
+    .addLoot('kubejs:mystery_scroll_pouch')
 
   event.addLootTypeModifier(LootType.CHEST)
     .randomChance(0.12)

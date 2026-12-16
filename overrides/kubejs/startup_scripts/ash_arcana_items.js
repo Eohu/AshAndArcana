@@ -6,6 +6,12 @@ StartupEvents.registry('item', event => {
     .maxStackSize(1)
     .glow(true)
 
+  // 神秘卷轴袋（手持右键消耗 1 个，调用铁之咒语战利品表随机开出 3 张真实可用法术卷轴）
+  event.create('mystery_scroll_pouch')
+    .rarity('rare')
+    .maxStackSize(16)
+    .glow(true)
+
   // FTB Quests 晨星公会商店通用货币
   event.create('adventurer_coin')
     .rarity('uncommon')
