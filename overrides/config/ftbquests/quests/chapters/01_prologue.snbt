@@ -3,85 +3,47 @@
 	group: "1000000000000001"
 	order_index: 0
 	filename: "01_prologue"
-	title: "&e第一章 · 灰烬序章"
+	title: "&e第一章 · 剑魔觉醒与战斗入门"
 	icon: "kubejs:awakening_sigil"
-	subtitle: ["角色觉醒圣印、动作近战、法术吟唱与连锁采集上手指南"]
+	subtitle: ["零废话直入核心：职业觉醒、史诗动作战斗、轮盘施法、天赋树与进阶遗物"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "300000000000001C"
-			x: -4.5d
-			y: 0.0d
-			title: "&6灰烬苏醒：剑魔纪元"
-			subtitle: "欢迎踏入剑与魔法的世界"
-			description: [
-				"欢迎来到 &6《灰烬与奥术 (Ash & Arcana)》&r！"
-				""
-				"本整合包以 &e史诗战斗 180+ 武器全动作适配&r、&b铁之咒语八大学派吟唱&r 与 &c十余位巨型机制 Boss 讨伐&r 为核心，串联起波澜壮阔的三纪元冒险。"
-				""
-				"• 完成任务与讨伐 Boss 均可获得 &e【晨星金币】&r，可在左侧 &b【晨星公会商店】&r 章节无限次兑换卷轴盲盒、重铸神材与转职圣球！"
-			]
-			icon: "simplyswords:brimstone_claymore"
-			shape: "diamond"
-			size: 1.3d
-			tasks: [
-				{
-					id: "4000000000000004"
-					type: "checkmark"
-					title: "开启剑魔之旅"
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000005"
-					type: "item"
-					item: "minecraft:torch"
-					count: 16
-				}
-				{
-					id: "5100000000000006"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 2
-				}
-				{
-					id: "5200000000000007"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-		}
-		{
 			id: "300000000000001D"
-			x: -2.0d
+			x: -4.0d
 			y: 0.0d
-			title: "&d宿命觉醒：使用圣印开启角色弹窗"
-			subtitle: "一次性消耗道具触发 · 绝不强制打断进服"
+			title: "&d宿命觉醒：选择你的剑魔职业"
+			subtitle: "常驻属性 × 主动觉醒技 × 免费初始武装"
 			description: [
-				"初入世界时你的快捷栏中有一枚散发星辉的 &d【宿命觉醒圣印】&r："
+				"&6▶ 为什么做"
+				"锁定 6 大职业常驻属性、&e[Q]&r 主动觉醒技、全武器金色 &6[职业专精共鸣]&r 与全套初始武装。"
 				""
-				"1. &e手持【宿命觉醒圣印】点击右键&r：该道具作为&c一次性消耗品立即消失&r，并弹出全屏居中的 &6【角色选择弹窗】&r；"
-				"2. 在弹窗中点击左右箭头，可自由预览对比 &e6 大剑魔角色&r（誓约重骑、星辉学者、雷鸣剑圣、圣殿行者、暗影刺客、猩红死灵师）的："
-				"   • &a常驻属性加成面板&r（生命/护甲/攻速/移速/法力/学派法强/冷却）"
-				"   • &b专属主动觉醒技 [Q]&r 与 &e被动特质&r"
-				"   • &6初始武器（伤害/削韧/破甲）与防具套装详细数据&r"
-				"3. 点击底部确认后，立即获得永久角色能力并&a自动穿戴全套初始武装&r！"
+				"&b▶ 怎么操作"
+				"1. 手持快捷栏 &d【宿命觉醒圣印】&r 右键（一次性消耗），左右切换对比 6 职业数据并确认。"
+				"2. 觉醒后自动穿戴初始装备，随时按 &e[O]&r 查看当前职业面板。"
 				""
-				"&7（提示：未觉醒前若不慎遗失圣印，重登或重生将自动补发一枚；后期亦可在公会商店兑换【转职圣球】重新打开弹窗切换能力！）"
+				"&c▶ 防卡关提示"
+				"• 未选前遗失圣印重登/重生自动补发；死亡&a绝不丢职业、战技与被动&r。"
+				"• 想换流派可在 &b【晨星公会商店】&r 花 &e8 币&r 换 &d转职圣球&r 重选（不重复发初始装备）。"
 			]
 			icon: "kubejs:awakening_sigil"
 			shape: "octagon"
 			size: 1.4d
-			dependencies: ["300000000000001C"]
 			tasks: [
 				{
 					id: "4000000000000008"
 					type: "checkmark"
-					title: "我已使用圣印完成角色觉醒"
+					title: "已使用圣印完成职业觉醒"
 				}
 			]
 			rewards: [
+				{
+					id: "5C00000000000000"
+					type: "item"
+					item: "waystones:warp_scroll"
+					count: 2
+				}
 				{
 					id: "5100000000000009"
 					type: "item"
@@ -94,21 +56,31 @@
 					item: "kubejs:adventurer_coin"
 					count: 3
 				}
+				{
+					id: "5200000000000007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
 			]
 		}
 		{
 			id: "300000000000001E"
-			x: 0.5d
-			y: -1.8d
-			title: "&c剑之极意：战姿、翻滚与连锁挖矿"
-			subtitle: "动作战斗与高效采集按键速查"
+			x: -1.0d
+			y: -2.0d
+			title: "&c动作战斗：战姿、技能书与武器熟练度"
+			subtitle: "180+ 武器专属招式 × 越砍越强不爆装"
 			description: [
-				"• &e[R] 键&r：切换【史诗战斗姿态】与【原版挖掘模式】（已开启智能动画过滤，拿镐斧挖方块不穿模）。"
-				"• &e[X] 键&r：战斗模式下翻滚/滑步闪避，利用无敌帧规避 Boss 毁灭重击（角色觉醒时已自动习得闪避与格挡战技，死亡不会丢失）。"
-				"• &e[鼠标中键]&r：锁定 / 解除锁定 Boss 视角。"
-				"• 原版 [丢弃物品] 已调整至 [Delete] 键（避免误触 [Q] 角色主动觉醒技）。"
-				"• &a[按住 ~ 键]&r（Tab 上方反引号）：触发 &664 格全方块通用连锁挖矿/砍树&r！按 &7[\\]&r 可切换 1x2 / 3x3 规则形状挖掘。"
-				"• &b[K] 键&r：一键开关预置无动态模糊轻量光影（默认关闭保高帧）。"
+				"&6▶ 为什么做"
+				"掌握史诗战斗闪避/战技与 &eWeapon Leveling&r 成长机制，面对机制 Boss 不站撸暴毙。"
+				""
+				"&b▶ 怎么操作"
+				"1. &e[R]&r 切换战斗/挖掘模式（进战自动切越肩视角）；&e[X]&r 闪避无敌帧；&e[鼠标中键]&r 锁敌。"
+				"2. 右键吃掉 &6史诗战斗技能书&r 后，按 &e[U]&r 打开技能界面拖入对应槽位才生效。"
+				"3. 丢弃物品已改至 &e[Delete]&r，彻底防止实战误触 &e[Q]&r 觉醒技。"
+				""
+				"&c▶ 防卡关提示"
+				"• 拿武器按住 &e[Shift]&r 可查看熟练度等级；耐久归零会变为 &cBroken&r 但&a不会炸毁消失&r，铁砧修复即保留全部等级！"
+				"• 讨伐目标尽量由你亲自打出最后一击。护卫或无玩家归属的持续伤害收尾，可能不计入任务和金币奖励。"
 			]
 			icon: "epicfight:iron_greatsword"
 			shape: "rsquare"
@@ -117,7 +89,7 @@
 				{
 					id: "400000000000000B"
 					type: "checkmark"
-					title: "掌握动作战斗与连锁按键"
+					title: "掌握动作战斗与技能槽操作"
 				}
 			]
 			rewards: [
@@ -135,31 +107,39 @@
 			]
 		}
 		{
-			id: "300000000000001F"
-			x: 0.5d
-			y: 1.8d
-			title: "&b奥术与觉醒：法术轮盘与角色技能"
-			subtitle: "战法双修核心操作"
+			id: "3000000000000079"
+			x: -1.0d
+			y: 0.0d
+			title: "&b法术咏唱：饰品槽、抄写台与轮盘施法"
+			subtitle: "八大学派位移、回血、控制与爆发"
 			description: [
-				"• &b装备法术书&r：按 [E] 打开背包点击角色左上角【饰品栏】，将法术书放入法术书专用槽位。"
-				"• &b抄写卷轴&r：在【法术抄写台】中把法术卷轴镶入法术书（可随时无损取下更换）。"
-				"• &b[按住 V] 呼出法术轮盘&r 选定法术，按 &b[C] 键&r 立即吟唱释放！"
-				"• &d[Q] 键&r：释放你所选角色的 &6【专属主动觉醒技】&r！按 &7[O] 键&r 可随时查看当前角色能力详情面板。"
-				"• &a[N] 键&r：打开 Pufferfish's Skills 天赋树；击杀任意怪物积累天赋经验，死亡不会清空已点天赋。"
-				"• &d[左 Alt] 键&r：打开 Relics 遗物能力栏；Relics / More Relics / Reliquified Artifacts 可把旧饰品升级为可攒经验进阶的遗物。"
-				"• &6Bountiful&r：村庄悬赏板现在有概率奖励晨星金币；按 [G] 打开任务书可查看商店与悬赏说明。"
+				"&6▶ 为什么做"
+				"解锁 &bIron's Spells&r 轮盘施法体系，近战职业同样能靠护盾、位移与治疗法术战法双修。"
+				""
+				"&b▶ 怎么操作"
+				"1. 按 &e[H]&r 打开 Curios 饰品栏，把法术书放进专用【法术书槽】。"
+				"2. 放置 &b【法术抄写台】&r，左放法术书、右放卷轴即可无损装卸法术。"
+				"3. 实战 &e[按住 V]&r 呼出轮盘选法术，按 &e[C]&r 吟唱释放（JEI 搜 &7@irons_spellbooks&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 右键开奖励送的 &d【神秘卷轴袋】&r 必得 3 张真实卷轴；星辉/剑圣/圣骑/死灵觉醒自带抄写台可直接秒领奖。"
 			]
-			icon: "irons_spellbooks:copper_spell_book"
+			icon: "irons_spellbooks:inscription_table"
 			shape: "rsquare"
 			dependencies: ["300000000000001D"]
 			tasks: [
 				{
-					id: "400000000000000E"
-					type: "checkmark"
-					title: "掌握法术吟唱与角色主动技"
+					id: "4100000000000055"
+					type: "item"
+					item: "irons_spellbooks:inscription_table"
 				}
 			]
 			rewards: [
+				{
+					id: "5100000000000056"
+					type: "item"
+					item: "irons_spellbooks:iron_spell_book"
+				}
 				{
 					id: "510000000000000F"
 					type: "item"
@@ -172,6 +152,49 @@
 					count: 4
 				}
 				{
+					id: "5100000000000058"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "300000000000001F"
+			x: -1.0d
+			y: 2.0d
+			title: "&a双轨成长：四系天赋树与进阶遗物"
+			subtitle: "刷怪永久加点 × 饰品攒经验升级"
+			description: [
+				"&6▶ 为什么做"
+				"打怪与开箱同步提供永久面板成长和可升级主动遗物，大幅缓解装备过渡压力。"
+				""
+				"&b▶ 怎么操作"
+				"1. 按 &e[N]&r 打开 &aPufferfish 四系天赋树&r（铁壁/锋刃/奥术/迅影，每系 15 点，杀怪自动涨经验）。"
+				"2. 地牢/拟态怪出的 &dRelics / Artifacts&r 戴进 &e[H]&r 饰品栏，按 &e[左 Alt]&r 呼出遗物能力轮盘。"
+				"3. 在背包里把鼠标悬停遗物上按 &e[左 Shift]&r 直接打开研究与升级面板。"
+				""
+				"&c▶ 防卡关提示"
+				"• &cRelics 0.8 已移除旧版研究台方块&r，不用造台子，直接背包悬停按 &e[左 Shift]&r 即可升级；天赋点死亡不清零。"
+			]
+			icon: "relics:holy_locket"
+			shape: "rsquare"
+			dependencies: ["300000000000001D"]
+			tasks: [
+				{
+					id: "400000000000000E"
+					type: "checkmark"
+					title: "了解天赋树与遗物升级方式"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000057"
+					type: "item"
+					item: "irons_spellbooks:common_ink"
+					count: 2
+				}
+				{
 					id: "5100000000000011"
 					type: "item"
 					item: "kubejs:adventurer_coin"
@@ -180,112 +203,49 @@
 			]
 		}
 		{
-			id: "3000000000000020"
-			x: 3.0d
-			y: -1.8d
-			title: "行囊整备：精妙背包"
-			subtitle: "按 [B] 键随时开启随身大容量行囊"
-			description: [
-				"缝制一只 &e【精妙背包】&r（放入背饰槽后按 &e[B]&r 即可随时打开），并支持用铁、金、钻石与下界合金层层扩容，插入自动拾取、磁铁或自动喂食升级卡。"
-			]
-			icon: "sophisticatedbackpacks:backpack"
-			dependencies: ["300000000000001E"]
-			tasks: [
-				{
-					id: "4100000000000012"
-					type: "item"
-					item: "sophisticatedbackpacks:backpack"
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000013"
-					type: "item"
-					item: "sophisticatedbackpacks:pickup_upgrade"
-				}
-				{
-					id: "5100000000000014"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "3000000000000021"
-			x: 3.0d
-			y: 1.8d
-			title: "星界锚点：传送石碑网络"
-			subtitle: "村落与 Boss 遗迹间的跨维度跃迁"
-			description: [
-				"世界各地村庄与荒野中散落着【传送石碑】。右键激活后即可自由传送；挑战高危 Boss 前别忘了在遗迹门口立一座石碑！"
-			]
-			icon: "waystones:waystone"
-			dependencies: ["300000000000001F"]
-			tasks: [
-				{
-					id: "4000000000000015"
-					type: "checkmark"
-					title: "了解传送石碑机制"
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000016"
-					type: "item"
-					item: "waystones:warp_scroll"
-					count: 3
-				}
-				{
-					id: "5100000000000017"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 2
-				}
-			]
-		}
-		{
-			id: "3000000000000022"
-			x: 5.5d
+			id: "300000000000001C"
+			x: 2.2d
 			y: 0.0d
-			title: "寻迹双罗盘：精准锁定生态与遗迹"
-			subtitle: "保护 8G~12G 内存流畅度，拒绝盲目跑图"
+			title: "&6专精起手：前往职业专精殿堂"
+			subtitle: "免费领本职业技能书 + 2× 卷轴袋，开启三纪元征途"
 			description: [
-				"制作 &a【自然指南针】&r 可直接定位任何群系（如冰原找霜冻巨兽、热带草原找太阳鸟）；"
-				"后续制作 &6【探险家指南针】&r 更能直接搜寻任意地牢与灾变 Boss 祭坛精确坐标！"
+				"&6▶ 为什么做"
+				"每个职业在左侧 &d【职业专精殿堂】&r 都有免费起手心法礼包与三阶成长本命神器锻造链。"
+				""
+				"&b▶ 怎么操作"
+				"1. 按 &e[G]&r 点左侧 &d【职业专精殿堂】&r 进入对应职业章节，先领核心技能书与卷轴袋。"
+				"2. JEI 搜 &7@kubejs&r 预览全部本命神器、三纪元徽记与终局圣物配方。"
+				"3. 背包、双罗盘、传送石碑、连锁与试验假人归档在左下角 &b【实用工具指南】&r，按需自取。"
+				""
+				"&c▶ 防卡关提示"
+				"• 职业线、平行维度与工具章全程并行，互不阻塞主线；打 Boss 必掉 &e晨星金币&r，可在公会商店无限换稀缺神材。"
 			]
-			icon: "naturescompass:naturescompass"
-			shape: "hexagon"
+			icon: "kubejs:adventurer_coin"
+			shape: "diamond"
 			size: 1.3d
 			dependencies: [
-				"3000000000000020"
-				"3000000000000021"
+				"300000000000001E"
+				"3000000000000079"
+				"300000000000001F"
 			]
 			tasks: [
 				{
-					id: "4100000000000018"
-					type: "item"
-					item: "naturescompass:naturescompass"
+					id: "4000000000000004"
+					type: "checkmark"
+					title: "开启三纪元与职业专精之旅"
 				}
 			]
 			rewards: [
 				{
-					id: "5100000000000019"
-					type: "item"
-					item: "minecraft:ender_pearl"
-					count: 2
-				}
-				{
-					id: "510000000000001A"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 4
-				}
-				{
-					id: "510000000000001B"
+					id: "5100000000000006"
 					type: "item"
 					item: "kubejs:adventurer_coin"
 					count: 3
+				}
+				{
+					id: "5B00000000000001"
+					type: "item"
+					item: "kubejs:mystery_scroll_pouch"
 				}
 			]
 		}

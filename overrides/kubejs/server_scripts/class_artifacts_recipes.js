@@ -47,6 +47,36 @@ const ASH_V3_ARTIFACT_CLASSES = [
   }
 ]
 
+// 只迁移玩家投入。新阶的基础属性来自物品本身，不复制旧阶属性修饰符或能力缓存。
+const ASH_V3_ARTIFACT_TAGS = [
+  'level', 'levelprogress', 'levelable', 'Enchantments', 'RepairCost',
+  'display', 'HideFlags', 'Unbreakable', 'Damage', 'affix_data',
+  'irons_spellbooks:spell_container', 'irons_spellbooks:upgrade_data', 'ISB_Spells', 'ISBUpgrades'
+]
+
+function ashV3InheritArtifact(previousId) {
+  return (grid, result) => {
+    try {
+      const previous = grid.find(previousId)
+      if (!previous || previous.empty) return Item.empty
+      const nbt = previous.nbt
+      if (!nbt) return result
+
+      const inherited = nbt.copy()
+      const keys = inherited.getAllKeys().toArray()
+      for (let i = 0; i < keys.length; i++) {
+        if (ASH_V3_ARTIFACT_TAGS.indexOf(String(keys[i])) < 0) inherited.remove(keys[i])
+      }
+      if (inherited.isEmpty()) return result
+      return result.withNBT(inherited)
+    } catch (error) {
+      // 合成预览出错时不提供产物，避免玩家取走空白新武器并损失原装备。
+      console.warn('[Ash & Arcana] 已阻止神器升阶，读取强化数据失败。' + previousId + ' ' + error)
+      return Item.empty
+    }
+  }
+}
+
 ServerEvents.recipes(event => {
   for (let i = 0; i < ASH_V3_ARTIFACT_CLASSES.length; i++) {
     let c = ASH_V3_ARTIFACT_CLASSES[i]
@@ -54,7 +84,7 @@ ServerEvents.recipes(event => {
     let t2 = 'kubejs:' + c.t2
     let t3 = 'kubejs:' + c.t3
 
-    // 一阶：四钻石 + 职业基础材料块 + 奥术锭（主世界第一纪元可获取）
+    // 一阶：三钻石 + 职业基础材料块 + 奥术锭（主世界第一纪元可获取）
     event.shaped(t1, [
       ' D ',
       'DCD',
@@ -75,7 +105,7 @@ ServerEvents.recipes(event => {
       D: 'minecraft:diamond_block',
       C: c.material,
       T: t1
-    }).id('ash_arcana:' + c.id + '_artifact_t2_fallback')
+    }).modifyResult(ashV3InheritArtifact(t1)).id('ash_arcana:' + c.id + '_artifact_t2_fallback')
 
     // 二阶天境路线：紫晶石 + 下界合金锭（比保底路线更省钻石）
     event.shaped(t2, [
@@ -87,7 +117,7 @@ ServerEvents.recipes(event => {
       N: 'minecraft:netherite_ingot',
       T: t1,
       C: c.material
-    }).id('ash_arcana:' + c.id + '_artifact_t2_aether')
+    }).modifyResult(ashV3InheritArtifact(t1)).id('ash_arcana:' + c.id + '_artifact_t2_aether')
 
     // 三阶保底路线：纯下界合金锭 + 钻石块
     event.shaped(t3, [
@@ -99,7 +129,7 @@ ServerEvents.recipes(event => {
       D: 'minecraft:diamond_block',
       C: c.material,
       T: t2
-    }).id('ash_arcana:' + c.id + '_artifact_t3_fallback')
+    }).modifyResult(ashV3InheritArtifact(t2)).id('ash_arcana:' + c.id + '_artifact_t3_fallback')
 
     // 三阶彼岸/灾变路线：强化回声碎片 + 虚空核心
     event.shaped(t3, [
@@ -111,6 +141,6 @@ ServerEvents.recipes(event => {
       V: 'cataclysm:void_core',
       T: t2,
       C: c.material
-    }).id('ash_arcana:' + c.id + '_artifact_t3_abyss')
+    }).modifyResult(ashV3InheritArtifact(t2)).id('ash_arcana:' + c.id + '_artifact_t3_abyss')
   }
 })

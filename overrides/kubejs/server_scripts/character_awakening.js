@@ -174,7 +174,8 @@ const BOSS_COIN_REWARDS = {
   'cataclysm:the_harbinger': 8,
   'cataclysm:ancient_remnant': 8,
   'cataclysm:the_leviathan': 8,
-  'cataclysm:maledictus': 8
+  'cataclysm:maledictus': 8,
+  'cataclysm:scylla': 8
 }
 
 // 【诸神黄昏桂冠】登神态常驻属性加成（通过 AttributeFix 突破原版上限，近战与全学派法术同步拉满）
@@ -546,14 +547,25 @@ PlayerEvents.respawned(event => {
   }
 })
 
-// 2. 右键使用【宿命觉醒圣印】：立即消耗消失（一次性道具）并打开六大角色选择弹窗！
+// 2. 圣印只允许首次觉醒，箱中留存、转交或补发的圣印也要检查使用者当前状态。
 ItemEvents.rightClicked('kubejs:awakening_sigil', event => {
   const player = event.player
+  processPendingClassSelection(event.server, player)
+  const data = player.persistentData
+  const actual = getActualOriginState(player)
+  if (actual.classId || CLASS_DATA[String(data.getString('ash_arcana_class_id'))] ||
+      data.getBoolean('ash_arcana_class_chosen') || data.getBoolean('ash_arcana_gear_granted')) {
+    player.tell(Text.yellow('✦ 你已觉醒。转职请在晨星公会商店用 8 枚晨星金币兑换【转职圣球】。'))
+    return
+  }
+  if (data.getBoolean('ash_arcana_opening_popup')) return
+  if (event.server.runCommandSilent(`origin gui ${player.username} origins:origin`) <= 0) {
+    player.tell(Text.yellow('✦ 未能打开选角界面，圣印已保留。请稍后再试。'))
+    return
+  }
   event.item.count--
-  player.persistentData.putBoolean('ash_arcana_opening_popup', true)
-
+  data.putBoolean('ash_arcana_opening_popup', true)
   ashCharSound(event.server, player, 'minecraft:block.enchantment_table.use', 1.0, 1.1)
-  event.server.runCommandSilent(`origin gui ${player.username} origins:origin`)
 })
 
 // 2.2 右键使用【神秘卷轴袋】：消耗 1 个，通过铁之咒语原生战利品表随机开出 3 张真实法术卷轴

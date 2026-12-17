@@ -1,0 +1,312 @@
+{
+	id: "2B00000000000001"
+	group: "1000000000000005"
+	order_index: 2
+	filename: "14_fantasy_sidestories"
+	title: "&3第八章 · 奇幻支线：冰海幽灵船与奥术魔宠"
+	icon: "alshanex_familiars:pet_bed"
+	subtitle: ["上排 Aquamirae 冻洋冰海线 × 下排 Alshanex 奥术魔宠线（含全部 13 种魔宠获取驯服全表），全程 100% 可选"]
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3B0000000000000B"
+			x: -3.6d
+			y: -1.8d
+			title: "&b【冰海线】寒冰迷宫与氧气罐"
+			subtitle: "探索冻洋水下迷宫，顺便搞定水下呼吸神器"
+			description: [
+				"&6▶ 为什么做"
+				"解锁 &3Aquamirae&r 冻洋寒冰迷宫探索，打造可长期水下呼吸的【氧气罐】（兼顾第五章水下战利维坦！）。"
+				""
+				"&b▶ 怎么操作"
+				"1. 用自然指南针搜 &7frozen_ocean&r（冻洋），寻找冰面下的【寒冰迷宫】与冻结沉船。"
+				"2. 采集水下发光的 &b【氧化凝胶】&r（&7aquamirae:oxygelium&r），合成 &b【氧气罐】&r（&7aquamirae:oxygen_tank&r，JEI 搜 &7@aquamirae&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 冻洋冰层下水温极冷且视线昏暗，备好深海探索者附魔、夜视护符与传送石碑再潜入。"
+			]
+			icon: "aquamirae:oxygen_tank"
+			optional: true
+			tasks: [
+				{
+					id: "4B0000000000000A"
+					type: "item"
+					item: "aquamirae:oxygen_tank"
+				}
+			]
+			rewards: [
+				{
+					id: "5B0000000000001A"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5B0000000000001B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000028"
+			x: 0.0d
+			y: -1.8d
+			title: "&3【冰海线】吹响号角：幽灵船长科妮莉亚"
+			subtitle: "在寒冰迷宫找船夺号角，再寻找足够深的水域"
+			description: [
+				"&6▶ 为什么打"
+				"必掉开启迷宫秘宝的【冰冻钥匙】与 &e6 枚晨星金币&r，解锁晦暗深海套与高特效兵器。"
+				""
+				"&b▶ 怎么操作"
+				"1. 在寒冰迷宫寻找船只，击杀船上手持号角的掠夺者，取得 &b【贝壳号角】&r（&7aquamirae:shell_horn&r）。"
+				"2. 留在&e寒冰迷宫群系&r，找一片深水。在 &bY=62&r 选一个中心点，中心与东南西北紧邻的 4 格都要是水，正下方 &bY=58&r 也要是水。"
+				"3. 站到距中心点 X、Z 方向各不超过 &e6 格&r 的位置，右键吹响号角。遇到浅水或冰层时换个位置再试。"
+				""
+				"&c▶ 防卡关提示"
+				"• &c在非寒冰迷宫水域吹响号角无效！&r 船长攻击附带强击退与冰海小怪支援，建议搭冰面平台作战。"
+			]
+			icon: "aquamirae:shell_horn"
+			shape: "octagon"
+			size: 1.2d
+			optional: true
+			dependencies: ["3B0000000000000B"]
+			tasks: [
+				{
+					id: "4A0000000000002A"
+					type: "kill"
+					entity: "aquamirae:captain_cornelia"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000055"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5A00000000000056"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3B0000000000000C"
+			x: 3.6d
+			y: -1.8d
+			title: "&9【冰海线】冰冻钥匙与晦暗深海套"
+			subtitle: "重盔锁血延迟死亡 × 头饰致盲减速 50%"
+			description: [
+				"&6▶ 为什么做"
+				"晦暗深海套（&7aquamirae:abyssal_*&r）半套即给 &a+25% 护甲 +4 韧性&r，全套拥有极品生存或控场神技！"
+				""
+				"&b▶ 怎么操作"
+				"1. 用船长掉落的 &b【冰冻钥匙】&r（&7aquamirae:frozen_key&r）打开迷宫深处上锁的冰冻宝箱获取深海素材。"
+				"2. 按流派二选一头盔：&c重盔（Heaume）&r 受致命伤锁血延迟死亡；&d头饰（Tiara）&r 致盲并减速周围怪物 50%。"
+				"3. 刺客/死灵强推同步关注 &7divider&r（分裂者，削目标最大生命）、&7maze_rose&r（迷宫玫瑰）与 &7poisoned_blade&r（剧毒之刃）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 晦暗深海套可正常丢进神化重铸台洗暗金词条与打孔，坦度拉满！"
+			]
+			icon: "aquamirae:abyssal_heaume"
+			shape: "diamond"
+			optional: true
+			dependencies: ["3A00000000000028"]
+			tasks: [
+				{
+					id: "4B0000000000000B"
+					type: "item"
+					item: "aquamirae:frozen_key"
+				}
+			]
+			rewards: [
+				{
+					id: "5B0000000000001C"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5B0000000000001D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "3B0000000000000D"
+			x: -4.5d
+			y: 1.8d
+			title: "&d【魔宠线】结伴同行：驯服与操控奥术魔宠"
+			subtitle: "13 种会放铁之咒语法术的强力战斗伙伴！"
+			description: [
+				"&6▶ 为什么玩"
+				"&dAlshanex's Familiars&r 提供 13 种会施放铁之咒语法术的战斗伙伴（雷法/大法师/奶妈牧师/死灵/龙骑士等），单人开荒极佳帮手！"
+				""
+				"&b▶ 怎么操作"
+				"1. 遇到野生魔宠后，统一用 &b【奥术源质】&r（&7irons_spellbooks:arcane_essence&r）右键驯服！"
+				"2. 驯服后按 &e[.]&r（句号键）打开魔宠选择界面勾选出战，实战按 &e[I]&r 一键召唤/收回。"
+				"3. 合成 &d【魔宠的床】&r（&7alshanex_familiars:pet_bed&r）可让魔宠在基地休息回血。"
+				""
+				"&c▶ 防卡关提示"
+				"• 击败第二章【死者之王】后将解锁魔宠死亡复活能力；右侧任务附带&e全部 13 种魔宠完整获取表&r！"
+			]
+			icon: "alshanex_familiars:pet_bed"
+			optional: true
+			tasks: [
+				{
+					id: "4B0000000000000C"
+					type: "checkmark"
+					title: "掌握魔宠驯服与 [I] / [.] 操控按键"
+				}
+			]
+			rewards: [
+				{
+					id: "5B0000000000001E"
+					type: "item"
+					item: "irons_spellbooks:arcane_essence"
+					count: 8
+				}
+				{
+					id: "5B0000000000001F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3B0000000000000E"
+			x: -1.5d
+			y: 1.8d
+			title: "&6【魔宠线】全 13 种魔宠获取与驯服图鉴"
+			subtitle: "全部 13 种均用【奥术源质】驯服 · 4 种隐藏转化必看！"
+			description: [
+				"&6▶ 野外群系直接生成（6 种 · 见怪直接喂奥术源质驯服）"
+				"1. &a猎人&r：森林/针叶林/丛林及【猎人营地】｜2. &a德鲁伊&r：森林群系"
+				"3. &b雷霆术士&r：山地群系｜4. &b冰霜&r：积雪针叶林/雪林（雪狐群系）"
+				"5. &c炽热&r：下界（非灵魂沙峡谷）｜6. &5龙骑士(Dragoon)&r：末地城群系（驯服后空瓶右键可接龙息！）"
+				""
+				"&b▶ 专属遗迹生成（3 种 · 探险家指南针定位后喂奥术源质）"
+				"7. &d大法师&r：末地【末地实验室】(&7end_laboratory&r)｜8. &4死灵法师&r：下界灵魂沙峡谷【墓地】(&7graveyard&r)"
+				"9. &3唤魔师&r：在主世界用探险家指南针搜索 &7ancient_city&r，进入【远古城市】内部寻找【唤魔实验室】。实验室是城内房间，无法单独定位。"
+				""
+				"&c▶ 隐藏特殊转化（4 种 · 不看攻略极难发现！）"
+				"10. &e牧师(奶妈)&r：对&e野生的死灵法师魔宠&r施放铁之咒语神圣法术【净化 Cleanse】即净化为牧师，再喂奥术源质驯服！"
+				"11. &2瘟疫医生&r：炼金锅用【剧毒药水 II + 毒蜘蛛牙】煮出 &7poison_vial&r，右键&e已驯服的德鲁伊&r直接转化！"
+				"12. &5幻术师&r：在起源岛仪式台合 &7truth_mirror&r（真理之镜），右键野外伪装成其他魔宠的冒牌货照出真身再驯服！"
+				"13. &6吟游诗人&r：集齐上述 12 种魔宠成就，在起源岛合成神秘宝珠（&7mysterious_orb&r）。"
+				"&c右键使用宝珠前，务必在背包至少留出 2 格空位！&r 宝珠会消耗并发放【竖琴】和【吟游诗人饰品】，装不下的物品会丢失。"
+				"拿到竖琴后，手持竖琴在&e野生魔宠旁施放律灵系法术&r，即可将其转化为吟游诗人。"
+			]
+			icon: "alshanex_familiars:familiar_tome"
+			shape: "hexagon"
+			size: 1.2d
+			optional: true
+			dependencies: ["3B0000000000000D"]
+			tasks: [
+				{
+					id: "4B0000000000000D"
+					type: "checkmark"
+					title: "收藏全部 13 种魔宠获取攻略"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000020"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3B0000000000000F"
+			x: 1.5d
+			y: 1.8d
+			title: "&e【魔宠线】魔宠小屋：收纳与扩容"
+			subtitle: "突破随身携带上限 · 拆搬前务必先取出所有魔宠！"
+			description: [
+				"&6▶ 为什么做"
+				"将暂不参战的魔宠存进【魔宠小屋】，轻松收藏全部 13 种魔宠并随时轮换阵容。"
+				""
+				"&b▶ 怎么操作"
+				"1. 用【魔宠的床】+ 末影箱 + 红蘑菇 + 原木 + 石头合成 &e【魔宠小屋】&r（&7alshanex_familiars:familiar_storage&r）。"
+				"2. 放置后右键即可存取魔宠，并可切换小屋交互模式。"
+				""
+				"&c▶ 防卡关提示（必看警告！）"
+				"• &c拆搬魔宠小屋前必须先切回 Store 模式并把里面所有魔宠全部取出&r，否则方块受保护无法破坏！"
+			]
+			icon: "alshanex_familiars:familiar_storage"
+			optional: true
+			dependencies: ["3B0000000000000D"]
+			tasks: [
+				{
+					id: "4B0000000000000E"
+					type: "item"
+					item: "alshanex_familiars:familiar_storage"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000021"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4
+				}
+				{
+					id: "5B00000000000022"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3B00000000000010"
+			x: 4.5d
+			y: 1.8d
+			title: "&5【魔宠线】属性共享：校准宝典与起源岛仪式"
+			subtitle: "把你的高额法强共享给魔宠，后期输出拉满！"
+			description: [
+				"&6▶ 为什么做"
+				"装备【校准的魔宠宝典】把你自身全部铁之咒语法术属性共享给魔宠，让魔宠在灾变终局依然打出成吨伤害！"
+				""
+				"&b▶ 怎么操作"
+				"1. 让原版&a嗅探兽&r挖出 &d【晶化浆果】&r（&7crystal_berry&r）→ 喂给魔宠掉 &b【记忆碎片】&r（&7memory_fragment&r）。"
+				"2. 用记忆碎片指引找到深海【起源岛】(&7origin_island&r)，在岛上【仪式核心】可合成真理之镜、神秘宝珠等高阶仪式物。"
+				"3. 用魔宠碎片 + 记忆碎片 + 秘银锭 + 奥术布匹 + 钻石法术书合 &5【校准的魔宠宝典】&r（&7familiar_spellbook&r），另可查律灵系 &7sound_spell_book&r（JEI 搜 &7@alshanex_familiars&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 给魔宠佩戴对应的饰品（如 &7archmage_trinket&r）或给玩家戴上魔宠复生之戒/圣水饰品可大幅提高魔宠法术等级与生存！"
+			]
+			icon: "alshanex_familiars:familiar_spellbook"
+			shape: "diamond"
+			optional: true
+			dependencies: ["3B0000000000000F"]
+			tasks: [
+				{
+					id: "4B0000000000000F"
+					type: "item"
+					item: "alshanex_familiars:familiar_spellbook"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000023"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5B00000000000024"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+	]
+}

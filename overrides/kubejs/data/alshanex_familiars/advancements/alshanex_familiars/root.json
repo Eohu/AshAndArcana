@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "alshanex_familiars:pet_bed"
+    },
+    "title": {
+      "translate": "advancement.alshanex_familiars.root"
+    },
+    "description": {
+      "translate": "advancement.alshanex_familiars.root.desc"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "arcane_essence": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "irons_spellbooks:arcane_essence"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

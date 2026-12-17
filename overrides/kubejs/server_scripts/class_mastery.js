@@ -101,7 +101,7 @@ function ashV3DealPlayerDamage(attacker, target, amount, useTrueDamage) {
     : target.damageSources().playerAttack(attacker)
   ashV3InInternalDamage = true
   try {
-    target.hurt(src, amount)
+    target.attack(src, amount)
   } finally {
     ashV3InInternalDamage = false
   }
@@ -112,18 +112,42 @@ function ashV3DealBonusDamage(server, attacker, target, bonusDmg, useTrueDamage)
   server.scheduleInTicks(1, () => {
     if (!attacker || !target || !target.alive) return
     let prevInvul = target.invulnerableTime
-    target.invulnerableTime = 0
-    ashV3DealPlayerDamage(attacker, target, bonusDmg, useTrueDamage)
-    target.invulnerableTime = prevInvul
+    try {
+      target.invulnerableTime = 0
+      ashV3DealPlayerDamage(attacker, target, bonusDmg, useTrueDamage)
+    } finally {
+      target.invulnerableTime = prevInvul
+    }
   })
 }
 
-function ashV3DespawnNecroGuard(server, tag, dim) {
-  if (!server || !tag || !dim) return
-  // 清理命令必须在护卫所在的维度执行；@e 选择器不会跨维度搜索实体
-  server.runCommandSilent('execute in ' + dim + ' run tp @e[type=minecraft:iron_golem,tag=' + tag + '] 0 -1000 0')
-  server.runCommandSilent('execute in ' + dim + ' run kill @e[type=minecraft:iron_golem,tag=' + tag + ']')
+// 旧版用玩家名和随机数成对打标。仅清理同时符合两枚标签和专属名称的旧护卫。
+function ashV3LegacyGuard(guard) {
+  const tags = guard.tags.toArray()
+  for (let i = 0; i < tags.length; i++) {
+    const match = /^(ash_v3_nec_guard_.+)_\d{1,9}$/.exec(String(tags[i]))
+    if (match && guard.tags.contains(match[1]) && guard.customName &&
+        String(guard.customName.string) === '猩红骸骨护卫') return true
+  }
+  return false
 }
+
+// Forge 在召唤、区块重载和读档时都会触发实体加入。只为本次实体实例安排剩余寿命。
+EntityEvents.spawned('minecraft:iron_golem', event => {
+  const guard = event.entity
+  if (!guard.tags.contains('ash_v3_nec_guard')) {
+    if (!guard.tags.isEmpty() && ashV3LegacyGuard(guard)) event.cancel()
+    return
+  }
+  const remaining = Number(guard.persistentData.getLong('ash_v3_guard_until')) - Number(guard.level.time)
+  if (!isFinite(remaining) || remaining <= 0) {
+    event.cancel()
+    return
+  }
+  event.server.scheduleInTicks(Math.min(remaining, 600), () => {
+    if (guard.alive) guard.discard()
+  })
+})
 
 function ashV3TryAwaken2(player, cls, server) {
   if (!cls || ashV3Awake2(player, cls)) return
@@ -391,23 +415,27 @@ EntityEvents.death(event => {
     let chance = 0.25 + tier * 0.10 + (awake2 ? 0.15 : 0)
     if (Math.random() < chance && ashV3Cooldown(killer, 'ash_v3_cd_necro_guard', 300)) {
       let server = event.server
-      let username = String(killer.username)
-      let baseTag = 'ash_v3_nec_guard_' + username
-      let uniqueTag = baseTag + '_' + Math.floor(Math.random() * 1000000000)
+      let ownerTag = 'ash_v3_nec_owner_' + String(killer.uuid)
       let target = event.entity
+      const until = Math.floor(Number(target.level.time)) + 600
+      if (!isFinite(until)) return
       let dim = String(target.level.dimension)
       let x = Number(target.x).toFixed(2)
       let y = Number(target.y).toFixed(2)
       let z = Number(target.z).toFixed(2)
-      // 按实体自身所在维度传送至虚空并清除旧护卫，避免跨维拉回主世界与死亡掉落
-      ashV3DespawnNecroGuard(server, baseTag, dim)
-      server.runCommandSilent(
+      // 先取当前维度已加载的旧护卫快照，避免误删新护卫或在召唤失败时丢掉旧护卫。
+      const guards = target.level.entities.filterSelector('@e[type=minecraft:iron_golem,tag=ash_v3_nec_guard]')
+      let summoned = server.runCommandSilent(
         'execute in ' + dim + ' run summon minecraft:iron_golem ' + x + ' ' + y + ' ' + z +
-        ' {PlayerCreated:1b,DeathLootTable:"minecraft:empty",Tags:["' + baseTag + '","' + uniqueTag + '"],CustomName:\'"猩红骸骨护卫"\',PersistenceRequired:1b,Health:30.0f}'
+        ' {PlayerCreated:1b,DeathLootTable:"minecraft:empty",Tags:["ash_v3_nec_guard","' + ownerTag + '"],' +
+        'KubeJSPersistentData:{ash_v3_guard_until:' + until + 'L},CustomName:\'"猩红骸骨护卫"\',PersistenceRequired:1b,Health:30.0f}'
       )
-      server.scheduleInTicks(600, () => {
-        ashV3DespawnNecroGuard(server, uniqueTag, dim)
-      })
+      if (summoned <= 0) return
+      for (let i = 0; i < guards.length; i++) {
+        const guard = guards[i]
+        if (String(guard.type) === 'minecraft:iron_golem' && guard.tags.contains('ash_v3_nec_guard') &&
+            guard.tags.contains(ownerTag)) guard.discard()
+      }
       killer.tell(Text.gold('✦ 猩红死灵术唤起了一具临时【猩红骸骨护卫】！'))
     }
   }

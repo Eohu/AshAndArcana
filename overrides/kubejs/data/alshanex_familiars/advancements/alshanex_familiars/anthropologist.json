@@ -1,0 +1,68 @@
+{
+  "parent": "alshanex_familiars:alshanex_familiars/root",
+  "display": {
+    "icon": {
+      "item": "alshanex_familiars:mysterious_orb"
+    },
+    "title": {
+      "translate": "advancement.alshanex_familiars.anthropologist"
+    },
+    "description": {
+      "translate": "advancement.alshanex_familiars.anthropologist.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tame_archmage": {
+      "trigger": "familiarslib:archmage_taming",
+      "conditions": {}
+    },
+    "tame_cleric": {
+      "trigger": "familiarslib:cleric_taming",
+      "conditions": {}
+    },
+    "tame_druid": {
+      "trigger": "familiarslib:druid_taming",
+      "conditions": {}
+    },
+    "tame_hunter": {
+      "trigger": "familiarslib:hunter_taming",
+      "conditions": {}
+    },
+    "tame_illusionist": {
+      "trigger": "familiarslib:illusionist_taming",
+      "conditions": {}
+    },
+    "tame_mage": {
+      "trigger": "familiarslib:mage_taming",
+      "conditions": {}
+    },
+    "tame_necromancer": {
+      "trigger": "familiarslib:necromancer_taming",
+      "conditions": {}
+    },
+    "tame_plague": {
+      "trigger": "familiarslib:plague_taming",
+      "conditions": {}
+    },
+    "tame_scorcher": {
+      "trigger": "familiarslib:scorcher_taming",
+      "conditions": {}
+    },
+    "tame_summoner": {
+      "trigger": "familiarslib:summoner_taming",
+      "conditions": {}
+    },
+    "tame_frostling": {
+      "trigger": "familiarslib:frostling_taming",
+      "conditions": {}
+    },
+    "tame_dragoon": {
+      "trigger": "alshanex_familiars:dragoon_taming",
+      "conditions": {}
+    }
+  }
+}

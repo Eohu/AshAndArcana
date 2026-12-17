@@ -1,109 +1,37 @@
 {
 	id: "2000000000000082"
 	group: "1000000000000002"
-	order_index: 2
+	order_index: 1
 	filename: "03_sword_and_arcana"
-	title: "&d第四章 · 剑魔殿堂"
+	title: "&d第三章 · 剑魔神铸：高阶法术与神化"
 	icon: "irons_spellbooks:arcane_anvil"
-	subtitle: ["跨第一/二纪元核心养成：魔剑注魔、符文神兵、深层秘银与高阶神铸（高阶重铸台需下界合金）"]
+	subtitle: ["魔剑注魔、全系冷兵器军火库、神化附魔图书馆、永久药水护符与史诗重铸"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "3000000000000079"
-			x: -4.2d
-			y: -1.8d
-			title: "抄写秘仪：法术抄写台"
-			subtitle: "扩容并编排你的核心法术书"
-			description: ["在【法术抄写台】中更换高品质法术书并自由搭配各学派攻击、位移与治疗卷轴。"]
-			icon: "irons_spellbooks:inscription_table"
-			tasks: [
-				{
-					id: "4100000000000055"
-					type: "item"
-					item: "irons_spellbooks:inscription_table"
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000056"
-					type: "item"
-					item: "irons_spellbooks:iron_spell_book"
-				}
-				{
-					id: "5100000000000057"
-					type: "item"
-					item: "irons_spellbooks:common_ink"
-					count: 2
-				}
-				{
-					id: "5100000000000058"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "300000000000007A"
-			x: -4.2d
-			y: 1.8d
-			title: "定向撰卷：炼金锅与卷轴撰写台"
-			subtitle: "告别纯看脸，自制定向学派卷轴"
-			description: [
-				"• &e【炼金锅】&r：融化废旧卷轴提炼各级墨水，或熬制强效法系秘药（已新增主世界奥术锭过渡配方，无需先闯下界即可合成）；"
-				"• &b【卷轴撰写台】&r：放入墨水、纸与对应学派媒材（烈焰棒=火、冰封骨=冰、雷电瓶=雷、猩红瓶=血、神圣珍珠=圣、末影珍珠=末影），定向撰写指定学派法术（所需哭泣的黑曜石可在主世界废弃传送门或下界猪灵交易获取）！"
-			]
-			icon: "irons_spellbooks:scroll_forge"
-			tasks: [
-				{
-					id: "4100000000000059"
-					type: "item"
-					item: "irons_spellbooks:alchemist_cauldron"
-				}
-				{
-					id: "410000000000005A"
-					type: "item"
-					item: "irons_spellbooks:scroll_forge"
-				}
-			]
-			rewards: [
-				{
-					id: "510000000000005B"
-					type: "item"
-					item: "irons_spellbooks:blank_rune"
-					count: 2
-				}
-				{
-					id: "510000000000005C"
-					type: "item"
-					item: "irons_spellbooks:uncommon_ink"
-					count: 2
-				}
-				{
-					id: "510000000000005D"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "300000000000007B"
-			x: -1.2d
-			y: -1.8d
-			title: "&d魔剑注魔：解锁奥术铁砧"
-			subtitle: "将主动法术直接注入近战名刀巨剑"
+			x: -4.2d
+			y: -1.6d
+			title: "&d魔剑注魔：奥术铁砧"
+			subtitle: "把主动法术直接注入近战刀剑，挥剑即瞬发"
 			description: [
-				"以【初火讨伐徽记】锻造的 &d【奥术铁砧】&r 支持："
-				"1. 将两张同级卷轴合成为更高星级；"
-				"2. &e武器法术注魔&r：把法术直接注入任意近战刀剑中，挥剑之余一键瞬发剑气或增益；"
-				"3. 为法袍与战法甲镶嵌属性升级法球！"
+				"&6▶ 为什么做"
+				"奥术铁砧可给卷轴升级、给兼容武器注魔，也可用成品升级法球强化装备。"
+				""
+				"&b▶ 怎么操作"
+				"1. 用第二章获得的 &6【初火讨伐徽记】&r 合成奥术铁砧（JEI 搜 &7arcane_anvil&r）。"
+				"2. &e升卷轴&r：左格放卷轴，右格放与该法术&b下一级稀有度&r匹配的墨水。满级卷轴不能继续提升。"
+				"3. &e注魔&r：左格放可注魔武器（如普通钻石剑），右格放法术卷轴。部分独特武器无法注魔。"
+				"4. &e强化&r：先在工作台用 8 枚火焰符文围住空白法球（&7upgrade_orb&r），制成火焰升级法球。铁砧左格放可升级的法术书、施法装备或护甲，右格放成品法球。"
+				""
+				"&c▶ 防卡关提示"
+				"• 可注魔的武器未必能用升级法球。先看输出预览，确认属性再取出。"
+				"• 空白符文与升级法球均有保底配方（JEI 搜 &7@irons_spellbooks&r），空白符文也能在公会商店 &e4 币&r 直买。"
 			]
 			icon: "irons_spellbooks:arcane_anvil"
 			shape: "hexagon"
 			size: 1.3d
-			dependencies: ["3000000000000079"]
 			tasks: [
 				{
 					id: "410000000000005E"
@@ -131,55 +59,22 @@
 			]
 		}
 		{
-			id: "300000000000007C"
-			x: -1.2d
-			y: 1.8d
-			title: "&6神铸词条：高阶重铸台"
-			subtitle: "解锁史诗与神话级暗金装备词条（需下界合金）"
-			description: [
-				"以【初火讨伐徽记】升级的 &6【重铸台】&r 可消耗玄奥沙与神铸珍珠，为武器护甲赋予强悍的史诗/神话词条与多颗宝石孔位！"
-				""
-				"&7（完整配方：2 块下界合金锭[第五章进入下界获取] + 2 份玄奥沙[第二章突破奖励 / 拆解史诗装备 / 商店兑换] + 1 枚初火讨伐徽记 + 1 张简易重铸台 + 3 块下界砖）"
-			]
-			icon: "apotheosis:reforging_table"
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{
-					id: "4100000000000062"
-					type: "item"
-					item: "apotheosis:reforging_table"
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000063"
-					type: "item"
-					item: "apotheosis:epic_material"
-					count: 4
-				}
-				{
-					id: "5100000000000064"
-					type: "item"
-					item: "apotheosis:gem_dust"
-					count: 8
-				}
-				{
-					id: "5100000000000065"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 5
-				}
-			]
-		}
-		{
 			id: "300000000000007D"
-			x: 1.8d
-			y: -2.6d
-			title: "符文神兵：符文石板锻造"
-			subtitle: "全部符文与神话武器均已适配史诗战斗动作"
+			x: -1.2d
+			y: -2.8d
+			title: "&b符文神兵与冷兵器军火库"
+			subtitle: "Simply Swords × Epic Knights × Spartan 全动作适配"
 			description: [
-				"在锻造台以 &b【符文石板】&r 为模板，放入任意 Simply Swords 钻石武器 + 1 个【奥术锭】，即可铸造符文阔剑、符文武士刀、符文战戟等元素神兵（原版下界合金武器 + 钻石的路线同样保留；符文石板可用初火徽记合成、遗迹宝箱开出，或在公会商店兑换）。"
+				"&6▶ 为什么做"
+				"解锁高伤特效符文武器，以及哥特板甲、长柄战戟、战锤与弓弩箭袋等全套动作兵器池。"
+				""
+				"&b▶ 怎么操作"
+				"1. &bSimply Swords&r：锻造台用 &b【符文石板】&r + 该模组 15 种对应钻石兵器之一 + &e奥术锭&r 直通符文神兵（本包专属省料配方）。"
+				"2. &7Epic Knights&r：把原版铁锭直接塞进&e高炉&r烧成 &7steel_ingot&r（钢锭），锻造高护甲骑士板甲与双手兵器（JEI 搜 &7@magistuarmory&r）。"
+				"3. &eSpartan Weaponry&r：JEI 搜 &7@spartanweaponry&r 查长杆武器、飞刀与箭袋（装填后按 &e[']&r 随时开箭袋）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 符文石板除地牢开箱外，可直接用初火徽记合成或在公会商店 &e10 币&r 兑换，无需强刷下界合金。"
 			]
 			icon: "simplyswords:runic_tablet"
 			shape: "diamond"
@@ -207,12 +102,20 @@
 		}
 		{
 			id: "300000000000007E"
-			x: 1.8d
-			y: 0.0d
-			title: "深渊秘银：高阶奥术金属"
-			subtitle: "深板岩层中的璀璨魔银"
+			x: -1.2d
+			y: -0.4d
+			title: "&3深层秘银：高阶法典与魔银锻造"
+			subtitle: "升级高槽位法术书的核心深层金属"
 			description: [
-				"在深板岩层开采【秘银矿石】冶炼【秘银锭】，用于打造高阶法典、破法者名剑与秘银织物。"
+				"&6▶ 为什么做"
+				"冶炼秘银锭升级高槽位法术书（钻石/下界合金/龙鳞法典），大幅增加同时携带的法术数量与法力上限。"
+				""
+				"&b▶ 怎么操作"
+				"1. 在主世界深板岩层（Y < 0）连锁开采【深层秘银矿】，收集粗秘银。用 &e高炉&r 烧出秘银碎片，每 &e4 片&r 摆成 2×2 合成 &b1 枚秘银锭&r。"
+				"2. 在 JEI 搜 &7@irons_spellbooks spell_book&r 查看高阶法术书与破法者武器配方。"
+				""
+				"&c▶ 防卡关提示"
+				"• 更换高级法术书时，先在【法术抄写台】把旧书里的卷轴全取出再装入新书，零损耗。"
 			]
 			icon: "irons_spellbooks:mithril_ingot"
 			shape: "diamond"
@@ -245,51 +148,22 @@
 			]
 		}
 		{
-			id: "300000000000007F"
-			x: 1.8d
-			y: 2.6d
-			title: "遗迹猎手：探险家指南针"
-			subtitle: "一键定位所有下界与末地 Boss 祭坛"
-			description: [
-				"手持 &6【探险家指南针】&r 右键搜索结构名称，即可精准导航至烈焰竞技场、灵魂铁匠铺、沉没之城、远古工厂等所有 Boss 舞台！"
-			]
-			icon: "explorerscompass:explorerscompass"
-			shape: "diamond"
-			dependencies: ["300000000000007C"]
-			tasks: [
-				{
-					id: "410000000000006D"
-					type: "item"
-					item: "explorerscompass:explorerscompass"
-				}
-			]
-			rewards: [
-				{
-					id: "510000000000006E"
-					type: "item"
-					item: "minecraft:diamond"
-					count: 4
-				}
-				{
-					id: "510000000000006F"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 5
-				}
-				{
-					id: "5200000000000070"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-			]
-		}
-		{
 			id: "3000000000000080"
-			x: 4.8d
-			y: -1.5d
-			title: "战法甲胄：奥术布匹与魔战袍"
-			subtitle: "重甲防御与高额法力兼得"
-			description: ["织造【奥术布匹】制作各学派大师法袍，或与下界合金甲融合为【下界合金战法套装】！"]
+			x: 2.0d
+			y: -1.6d
+			title: "&d战法甲胄：奥术布匹与魔战袍"
+			subtitle: "兼顾高护甲与高额法力、冷却缩减"
+			description: [
+				"&6▶ 为什么做"
+				"解决“法师身板脆、重甲没蓝条”的痛点，打造专属学派大师袍或下界合金战法套。"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成 &b【奥术布匹】&r（JEI 搜 &7magic_cloth&r），按本职业主打学派缝制对应法袍，或后期与下界合金甲融合为【下界合金战法甲】。"
+				"2. 成品直接丢进【奥术铁砧】使用已制成的对应属性升级法球，再丢进神化重铸台洗出护甲/生命/法强词条。"
+				""
+				"&c▶ 防卡关提示"
+				"• 魔战甲同样吃满神化词条与宝石孔位，是攻克第二、三纪元 Boss 的万金油底材。"
+			]
 			icon: "irons_spellbooks:netherite_mage_chestplate"
 			shape: "rsquare"
 			dependencies: ["300000000000007E"]
@@ -323,11 +197,21 @@
 		}
 		{
 			id: "3000000000000081"
-			x: 4.8d
-			y: 1.5d
-			title: "禁咒宗师：史诗与传说墨迹"
-			subtitle: "登峰造极的施法境界"
-			description: ["提纯获取【史诗墨水】与【传说墨水】，将你的招牌法术升至满星传说品质！"]
+			x: 2.0d
+			y: 0.4d
+			title: "&6禁咒宗师：史诗与传说墨迹"
+			subtitle: "把主力法术推到满星传说品阶"
+			description: [
+				"&6▶ 为什么做"
+				"高阶法术的伤害倍率、持续时间与范围随品质跃升，史诗/传说级法术输出产生质变。"
+				""
+				"&b▶ 怎么操作"
+				"1. 两条路线任选：在【炼金锅】逐级把低阶墨水煮高，或直接去【晨星公会商店】用金币换史诗/传说墨水。"
+				"2. 在【卷轴撰写台】直接撰出高阶卷轴，或在【奥术铁砧】左格放卷轴、右格放&b法术下一级稀有度对应的墨水&r，逐级强化。"
+				""
+				"&c▶ 防卡关提示"
+				"• 仅把常用 2~3 个主力法术升到传说即可，省下墨水给二、三纪元换高阶法典。"
+			]
 			icon: "irons_spellbooks:legendary_ink"
 			shape: "rsquare"
 			dependencies: ["300000000000007E"]
@@ -354,6 +238,144 @@
 					id: "5200000000000078"
 					type: "xp_levels"
 					xp_levels: 6
+				}
+			]
+		}
+		{
+			id: "3B00000000000001"
+			x: -4.2d
+			y: 1.8d
+			title: "&5神化附魔：进阶书架与魔咒图书馆"
+			subtitle: "突破 30 级附魔天花板，彻底告别“过于昂贵”"
+			description: [
+				"&6▶ 为什么做"
+				"突破原版 30 级附魔上限，并把满箱杂乱附魔书存入一座方块，随时无损合并提取最高级魔咒！"
+				""
+				"&b▶ 怎么操作"
+				"1. 绕附魔台逐级升级书架：先做 &b海洋书架&r（&7seashelf&r）/ &c下界书架&r（&7hellshelf&r）→ 放进附魔台&e灌注&r成灌注书架 → 后期冲 &d末地书架&r（&7endshelf&r）。"
+				"2. 用 &e4× 任意灌注书架 + 4× 末影箱 + 1× 附魔台&r 合 &5【魔咒图书馆】&r（&7apotheosis:library&r）：把附魔书全塞进去，点左侧魔咒即提取合并后的最高等级书。"
+				""
+				"&c▶ 防卡关提示"
+				"• 本包已&c关闭神化 Spawner（刷怪笼魔改）与 Garden（百格花园）&r，请专注词条、宝石、附魔与药水护符四大核心模块。"
+			]
+			icon: "apotheosis:library"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4B00000000000001"
+					type: "item"
+					item: "apotheosis:library"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000002"
+					type: "item"
+					item: "apotheosis:hellshelf"
+					count: 2
+				}
+				{
+					id: "5B00000000000003"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5B00000000000004"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3B00000000000002"
+			x: -1.2d
+			y: 2.2d
+			title: "&a常驻神 Buff：神化药水护符（可选）"
+			subtitle: "把抗火/夜视/水肺/力量变成可开关随身护符，后期可灌注永不损坏"
+			description: [
+				"&6▶ 为什么做"
+				"把抗火、夜视、水肺、力量、再生等常用药水变成随身开关，下界/深暗/海底 Boss 战彻底解放药水格！"
+				""
+				"&b▶ 怎么操作"
+				"1. 工作台用 &e6× 烈焰粉 + 3× 同种药水&r 合成任意 &a【药水护符】&r（JEI 搜 &7potion_charm&r）。"
+				"2. 手持右键开启/关闭，放背包或 &e[H]&r 饰品栏即自动续杯生效。"
+				"3. 后期用高阶神化书架凑齐附魔台灌注条件，可对其&6灌注附魔变成永久不毁无限护符&r！"
+				""
+				"&c▶ 防卡关提示"
+				"• 本任务接受任意种类药水护符；推荐优先做&c抗火&r（第四章焰魔）与&b水肺&r（第五章深海利维坦）。"
+			]
+			icon: "apotheosis:potion_charm"
+			shape: "circle"
+			optional: true
+			dependencies: ["3B00000000000001"]
+			tasks: [
+				{
+					id: "4B00000000000002"
+					type: "item"
+					item: "apotheosis:potion_charm"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000005"
+					type: "item"
+					item: "minecraft:blaze_powder"
+					count: 4
+				}
+				{
+					id: "5B00000000000006"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "300000000000007C"
+			x: 2.0d
+			y: 2.4d
+			title: "&6神铸暗金：高阶重铸台（需下界合金）"
+			subtitle: "洗出史诗/神话词条与多镶孔毕业神装"
+			description: [
+				"&6▶ 为什么做"
+				"突破简易重铸台蓝装上限，直接把毕业武器与铠甲洗到史诗/暗金神话并附带多颗宝石槽。"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成公式：&e2× 下界合金锭 + 2× 玄奥沙 + 1× 初火徽记 + 1× 简易重铸台 + 3× 下界砖&r。"
+				"2. 重铸燃料为 &d新生符石&r（&7apotheosis:sigil_of_rebirth&r，JEI 搜 &7@apotheosis sigil&r）+ 史诗玄奥沙 / 神话神铸珍珠。"
+				""
+				"&c▶ 防卡关提示"
+				"• 下界合金锭需去第四章下界获取，本节点不阻塞第三章其他任务；玄奥沙与神铸珍珠均可拆装或在公会商店兑换。"
+			]
+			icon: "apotheosis:reforging_table"
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4100000000000062"
+					type: "item"
+					item: "apotheosis:reforging_table"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000063"
+					type: "item"
+					item: "apotheosis:epic_material"
+					count: 4
+				}
+				{
+					id: "5100000000000064"
+					type: "item"
+					item: "apotheosis:gem_dust"
+					count: 8
+				}
+				{
+					id: "5100000000000065"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
 				}
 			]
 		}

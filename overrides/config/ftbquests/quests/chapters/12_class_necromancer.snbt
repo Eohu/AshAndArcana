@@ -5,7 +5,7 @@
 	filename: "12_class_necromancer"
 	title: "&c猩红死灵师 · 职业专精殿堂"
 	icon: "kubejs:necromancer_abyssal_scythe_t3"
-	subtitle: ["五步成长：职业心法 → 一阶神器 → 二觉 → 流派组件 → 三阶觉醒"]
+	subtitle: ["命中吸血续航 × 杀敌唤骸骨护卫 × 三阶范围猩红凋零斩"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
@@ -14,25 +14,28 @@
 			x: -6.0d
 			y: 0.0d
 			title: "&c猩红死灵师：职业心法与配装指南"
-			subtitle: "先读心法 · 再选天赋 · 再看流派"
+			subtitle: "血刃吸血 × 骸骨护卫助战 × 免费领【死亡收割】技能书"
 			description: [
-				"你选择了 &c猩红死灵师&r。在开始锻造前先理解本职业的核心玩法："
-				"• &b【奥术星脉】优先法强、法力与回蓝；【重装铁壁】补生命与护甲，保证近战吸血安全。&r"
-				"• 按 &e[N]&r 打开 Pufferfish’s Skills 天赋树；击杀怪物会积累天赋经验并自动获得天赋点，天赋点死亡不会清空。"
-				"• 按 &e[O]&r 查看职业面板；按 &6[G]&r 打开任务书；按 &e[左 Alt]&r 打开 Relics 遗物能力栏。"
-				"• Relics / More Relics / Reliquified Artifacts 会把旧 Artifacts 饰品转换为可积累经验进阶的遗物；诅咒与圣契界面可在 Relics 轮盘中查看。"
-				"• 主手符合本职业的武器时自动触发 &6[职业专精共鸣]&r，并把提示显示在物品说明中。"
-				"完成任务后会赠送 &b2× 神秘卷轴袋&r 与 &61× 战斗技能书&r，帮助你补齐法术与战斗技能。"
+				"&6▶ 职业核心玩法"
+				"主手持镰刀/弯刀类武器即触发金色 &6[职业专精共鸣]&r：命中按伤害 &c15%~26% 吸血&r（单次最高回 6 点），击杀怪物概率召唤 30 秒【猩红骸骨护卫】助战抗伤！"
+				""
+				"&b▶ 怎么操作"
+				"1. 领本任务送的 &b2× 神秘卷轴袋&r 与技能书【死亡收割 &7death_harvest&r】：&e右键吃书学习 → 按 [U] 装入技能槽&r。"
+				"2. 按 &e[N]&r 打开天赋树：&d主点【奥术星脉】&r强化鲜血/唤灵法术与回蓝，&6副点【重装铁壁】&r撑血甲保证近战吸血不断。"
+				"3. 抄写台优先插鲜血系吸血/召唤亡灵卷轴，实战 &e[C]&r 甩血魔法、近身挥镰刀回血、&e[Q]&r 放觉醒技。"
+				""
+				"&c▶ 防卡关提示"
+				"• 召唤出的骸骨护卫 30 秒自动消散且无掉落物，只管拉着它帮你吃 Boss 仇恨疯狂输出！"
 			]
 			icon: "kubejs:necromancer_crimson_scimitar_t1"
-			shape: "circle"
-			size: 1.0d
+			shape: "rsquare"
+			size: 1.2d
 			dependencies: ["300000000000001D"]
 			tasks: [
 				{
 					id: "4A00000000000024"
 					type: "checkmark"
-					title: "我已读完职业心法并打开过天赋树"
+					title: "领起手技能书并掌握死灵心法"
 				}
 			]
 			rewards: [
@@ -64,23 +67,28 @@
 			id: "3A00000000000023"
 			x: -3.0d
 			y: 0.0d
-			title: "&d一阶本命神器：&c猩红死灵师初铸"
-			subtitle: "工作台锻造 · 不消耗 Boss 强制进度"
+			title: "&d一阶本命神器：猩红祭礼弯刀"
+			subtitle: "工作台直铸 · 精确配方：3 钻石 + 1 奥术锭 + 1 红石块"
 			description: [
-				"锻造一阶本命神器。配方使用 &e钻石、本职业技能材料块与奥术锭&r，可在任意工作台完成；"
-				"如果暂时缺少奥术锭，可先在主世界第一纪元/天境前期收集材料；本命神器不是主线唯一通关条件，不必强行提前。"
-				"一阶神器会在对应职业手中提供本命共鸣与基础特效。"
+				"&6▶ 为什么做"
+				"自带 17% 吸血与 35% 杀敌唤护卫概率，第一纪元刷怪地牢几乎不消耗回复药水！"
+				""
+				"&b▶ 怎么操作"
+				"1. 准备 &e3× 钻石 + 1× 奥术锭 + 1× 红石块&r，工作台合成 &cnecromancer_crimson_scimitar_t1&r（JEI 搜 &7necromancer_crimson&r）。"
+				"2. 放进【简易重铸台】洗出攻速/生命窃取/鲜血法强，叠出双倍吸血永动机！"
+				""
+				"&c▶ 防卡关提示"
+				"• 第二章打完【死者之王】不仅送鲜血符文，还能解锁第八章魔宠复活——死灵师带死灵魔宠简直绝配！"
 			]
 			icon: "kubejs:necromancer_crimson_scimitar_t1"
 			shape: "circle"
-			size: 1.0d
+			size: 1.1d
 			dependencies: ["3A00000000000022"]
 			tasks: [
 				{
 					id: "4A00000000000025"
 					type: "item"
 					item: "kubejs:necromancer_crimson_scimitar_t1"
-					count: 1
 				}
 			]
 			rewards: [
@@ -101,24 +109,29 @@
 			id: "3A00000000000024"
 			x: 0.0d
 			y: 0.0d
-			title: "&6二阶英雄与职业二觉"
-			subtitle: "持有二阶神器即永久解锁"
+			title: "&6二阶英雄与永久二觉：蚀血收割魔镰"
+			subtitle: "持有即永久解锁二觉 · 吸血提升 + 命中附凋零！"
 			description: [
-				"将一阶神器升级到二阶。你可以走 &b天境紫晶石路线&r，也可以使用 &e纯原版材料保底路线&r；两条路线都不依赖 Boss 强制击杀。"
-				"拿到二阶神器（或更高级的三阶神器）后，系统会在下一次检查时自动永久解锁你的 &6职业二觉&r。"
-				"二觉会强化本职业的专精共鸣：重骑更硬、学者法强与回蓝更高、剑圣雷击更频繁、圣骑圣光更强、刺客暴击更凶、死灵吸血更足。"
-				"二觉状态保存在玩家存档中，死亡/重登不会丢失。"
+				"&6▶ 为什么做"
+				"拿到手自动&6永久解锁【死灵二觉】&r（死亡不丢）：吸血比例 +5%、杀敌唤护卫概率 +15%（合计 60%），且二阶镰刀起命中概率附加&8凋零&r！"
+				""
+				"&b▶ 怎么操作"
+				"1. &b天境省料路线（推荐）&r：一阶弯刀 + &d1× 天境紫晶石&r + 2× 下界合金锭 + 1× 红石块。"
+				"2. &e原版保底路线&r：一阶弯刀 + 2× 下界合金锭 + &e3× 钻石块&r + 1× 红石块（JEI 搜 &7necromancer_bloodreaper&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 二、三阶两条路线均继承熟练度、附魔、神化词条与宝石、注魔及法球强化，耐久损耗也会保留。额外自定义数据请先备份。"
+				"• 进第三章【奥术铁砧】给魔镰注入【猩红收割】或【血步】，挥镰同时瞬发鲜血禁咒体验极爽！"
 			]
 			icon: "kubejs:necromancer_bloodreaper_scythe_t2"
-			shape: "circle"
-			size: 1.0d
+			shape: "diamond"
+			size: 1.2d
 			dependencies: ["3A00000000000023"]
 			tasks: [
 				{
 					id: "4A00000000000026"
 					type: "item"
 					item: "kubejs:necromancer_bloodreaper_scythe_t2"
-					count: 1
 				}
 			]
 			rewards: [
@@ -139,22 +152,29 @@
 			id: "3A00000000000025"
 			x: 3.0d
 			y: 0.0d
-			title: "&b流派组件与配装成型"
-			subtitle: "结合新模组打造完整 Build"
+			title: "&b流派配装：猩红死灵师毕业组件速查"
+			subtitle: "死灵法典 × 亡灵大军 × 高伤镰刀战法套"
 			description: [
-				"Cataclysm Spellbooks 亡灵法术、Aquamirae 镰刀、Celestisynth Crescentia、Deeper and Darker 武器可作为流派组件。"
-				"这是一条可选装备路线；装备检查完成后可继续三阶觉醒。"
-				"如果你没有某件推荐装备，也可以用旧模组装备过渡；本任务不强制拥有任何外部 Boss 掉落物。"
+				"&6▶ 核心思路"
+				"吸血魔镰 + 鲜血法典 + 死灵魔宠 + 骸骨护卫四线联动，打造一人成军的亡灵军团！"
+				""
+				"&b▶ 推荐组件（直接复制进 JEI 搜索）"
+				"1. &4法典与法袍&r：&7irons_spellbooks:necronomicon_spell_book&r（死灵之书）+ &7@irons_spellbooks&r 鲜血法袍/下界合金战法套，或 &7@alshanex_familiars familiar_spellbook&r 共享属性。"
+				"2. &c备选共鸣魔镰/弯刀&r：&7celestisynth:crescentia&r（月镰）、&7aquamirae:remnants_saber&r、&7aether:vampire_blade&r（另可备一把 &7aquamirae:divider&r 分裂者作切手削上限副武）。"
+				"3. &d召唤军团&r：第八章下界灵魂沙峡谷墓地驯服【死灵法师魔宠】，搭配【召唤亡灵】卷轴与被动骸骨护卫群殴 Boss！"
+				""
+				"&c▶ 防卡关提示"
+				"• 堆高最大生命上限配合吸血与【晦暗重盔】（&7aquamirae:abyssal_heaume&r）锁血，站撸能力全职业顶尖！"
 			]
 			icon: "kubejs:necromancer_bloodreaper_scythe_t2"
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.0d
 			dependencies: ["3A00000000000024"]
 			tasks: [
 				{
 					id: "4A00000000000027"
 					type: "checkmark"
-					title: "我已明确本职业的流派组件与配装方向"
+					title: "明确猩红死灵师流派配装方向"
 				}
 			]
 			rewards: [
@@ -175,23 +195,28 @@
 			id: "3A00000000000026"
 			x: 6.0d
 			y: 0.0d
-			title: "&4三阶神罚觉醒：&c猩红死灵师终局"
-			subtitle: "完成本命神器锻造链"
+			title: "&4三阶神罚觉醒：冥狱猩红唤灵圣镰"
+			subtitle: "专属质变：命中触发 2.8 格范围猩红凋零斩（群体凋零 + 真伤）！"
 			description: [
-				"一阶：猩红祭礼弯刀；二阶：蚀血收割魔镰；三阶：冥狱猩红唤灵圣镰。"
-				"三阶升级可选 &b彼岸/灾变材料路线&r（强化回声碎片 + 虚空核心），也保留 &e纯下界合金与钻石块保底路线&r；不会因为无法击杀某个 Boss 而卡死。"
-				"三阶神器会进一步强化该职业的专属特效；持有三阶神器本身也会持续生效。"
+				"&6▶ 三阶专属质变"
+				"满级 26% 吸血 + 70% 杀敌唤骸骨护卫，并解锁&c三阶范围猩红凋零斩（2 秒 CD）&r：命中瞬间对 2.8 格内全部敌怪挂凋零并附加范围真伤，清群怪如同割麦子！"
+				""
+				"&b▶ 怎么操作（双路线任选）"
+				"1. &5彼岸/灾变路线（推荐）&r：二阶魔镰 + &92× 强化回声碎片&r + &51× 虚空核心&r + 1× 红石块。"
+				"2. &e纯原版保底路线&r：二阶魔镰 + 4× 下界合金锭 + 3× 钻石块 + 1× 红石块（JEI 搜 &7necromancer_abyssal&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 进【终极强化台】洗出攻速、吸血与生命词条，配合【死亡收割】与范围凋零斩，打任何多怪地牢与灾变神明都越打越满血！"
 			]
 			icon: "kubejs:necromancer_abyssal_scythe_t3"
-			shape: "circle"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.3d
 			dependencies: ["3A00000000000025"]
 			tasks: [
 				{
 					id: "4A00000000000028"
 					type: "item"
 					item: "kubejs:necromancer_abyssal_scythe_t3"
-					count: 1
 				}
 			]
 			rewards: [

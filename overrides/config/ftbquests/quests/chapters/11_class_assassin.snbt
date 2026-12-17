@@ -5,7 +5,7 @@
 	filename: "11_class_assassin"
 	title: "&d暗影刺客 · 职业专精殿堂"
 	icon: "kubejs:assassin_eternal_voidblade_t3"
-	subtitle: ["五步成长：职业心法 → 一阶神器 → 二觉 → 流派组件 → 三阶觉醒"]
+	subtitle: ["背刺/隐身巨额爆发 × 剧毒迅捷 × 三阶杀敌自动隐身脱战"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
@@ -14,25 +14,28 @@
 			x: -6.0d
 			y: 0.0d
 			title: "&d暗影刺客：职业心法与配装指南"
-			subtitle: "先读心法 · 再选天赋 · 再看流派"
+			subtitle: "滑步绕背爆发 × 隐身必爆 × 免费领【技巧专家】技能书"
 			description: [
-				"你选择了 &d暗影刺客&r。在开始锻造前先理解本职业的核心玩法："
-				"• &b【锋刃暴击】优先近战伤害与攻速；【迅影生存】补移速、生命与生存。&r"
-				"• 按 &e[N]&r 打开 Pufferfish’s Skills 天赋树；击杀怪物会积累天赋经验并自动获得天赋点，天赋点死亡不会清空。"
-				"• 按 &e[O]&r 查看职业面板；按 &6[G]&r 打开任务书；按 &e[左 Alt]&r 打开 Relics 遗物能力栏。"
-				"• Relics / More Relics / Reliquified Artifacts 会把旧 Artifacts 饰品转换为可积累经验进阶的遗物；诅咒与圣契界面可在 Relics 轮盘中查看。"
-				"• 主手符合本职业的武器时自动触发 &6[职业专精共鸣]&r，并把提示显示在物品说明中。"
-				"完成任务后会赠送 &b2× 神秘卷轴袋&r 与 &61× 战斗技能书&r，帮助你补齐法术与战斗技能。"
+				"&6▶ 职业核心玩法"
+				"主手持匕首/短刃/双刀，在&c敌人背后（背刺）或自身隐身时&r命中触发金色 &6[职业专精共鸣]&r：引爆 &d+80%~190%&r 额外伤害 + 中毒 + 自身迅捷（1 秒 CD）！"
+				""
+				"&b▶ 怎么操作"
+				"1. 领本任务送的 &b2× 神秘卷轴袋&r 与技能书【技巧专家 &7technician&r】：&e右键吃书学习 → 按 [U] 装入被动槽&r。"
+				"2. 按 &e[N]&r 打开天赋树：&c主点【锋刃暴击】&r叠满暴击/攻速/攻击，&a副点【迅影生存】&r拉满移速与容错。"
+				"3. 刺客自带高速滑步（&e[X]&r），实战滑步绕到 Boss 身后打背刺，配合 &e[Q]&r 觉醒隐身强开爆发！"
+				""
+				"&c▶ 防卡关提示"
+				"• &c正面非隐身平砍不触发高额背刺加成！&r 多用 &e[X]&r 滑步穿背，或用隐身药水护符/觉醒技/隐身法术随时正面触发背刺！"
 			]
 			icon: "kubejs:assassin_nightdagger_t1"
-			shape: "circle"
-			size: 1.0d
+			shape: "rsquare"
+			size: 1.2d
 			dependencies: ["300000000000001D"]
 			tasks: [
 				{
 					id: "4A0000000000001F"
 					type: "checkmark"
-					title: "我已读完职业心法并打开过天赋树"
+					title: "领起手技能书并掌握刺客心法"
 				}
 			]
 			rewards: [
@@ -64,23 +67,28 @@
 			id: "3A0000000000001E"
 			x: -3.0d
 			y: 0.0d
-			title: "&d一阶本命神器：&d暗影刺客初铸"
-			subtitle: "工作台锻造 · 不消耗 Boss 强制进度"
+			title: "&d一阶本命神器：夜刃影钢刺"
+			subtitle: "工作台直铸 · 精确配方：3 钻石 + 1 奥术锭 + 1 紫水晶块"
 			description: [
-				"锻造一阶本命神器。配方使用 &e钻石、本职业技能材料块与奥术锭&r，可在任意工作台完成；"
-				"如果暂时缺少奥术锭，可先在主世界第一纪元/天境前期收集材料；本命神器不是主线唯一通关条件，不必强行提前。"
-				"一阶神器会在对应职业手中提供本命共鸣与基础特效。"
+				"&6▶ 为什么做"
+				"高攻速匕首底材，背刺额外增伤直接推升至 &d+100%&r，且平时正面攻击也有 25% 概率给敌人挂毒。"
+				""
+				"&b▶ 怎么操作"
+				"1. 准备 &e3× 钻石 + 1× 奥术锭 + 1× 紫水晶块&r，工作台合成 &dassassin_nightdagger_t1&r（JEI 搜 &7assassin_nightdagger&r）。"
+				"2. 丢进【简易重铸台】优先洗&c暴击率 + 暴击伤害 + 穿甲&r，一刀背刺伤害直接翻倍！"
+				""
+				"&c▶ 防卡关提示"
+				"• 刺客背刺额外伤害受目标护甲减免，因此武器洗出&e护甲穿透&r词条或附魔锋利收益极高！"
 			]
 			icon: "kubejs:assassin_nightdagger_t1"
 			shape: "circle"
-			size: 1.0d
+			size: 1.1d
 			dependencies: ["3A0000000000001D"]
 			tasks: [
 				{
 					id: "4A00000000000020"
 					type: "item"
 					item: "kubejs:assassin_nightdagger_t1"
-					count: 1
 				}
 			]
 			rewards: [
@@ -101,24 +109,29 @@
 			id: "3A0000000000001F"
 			x: 0.0d
 			y: 0.0d
-			title: "&6二阶英雄与职业二觉"
-			subtitle: "持有二阶神器即永久解锁"
+			title: "&6二阶英雄与永久二觉：幽影弑魂双刃"
+			subtitle: "持有即永久解锁二觉 · 背刺倍率暴涨 +50%！"
 			description: [
-				"将一阶神器升级到二阶。你可以走 &b天境紫晶石路线&r，也可以使用 &e纯原版材料保底路线&r；两条路线都不依赖 Boss 强制击杀。"
-				"拿到二阶神器（或更高级的三阶神器）后，系统会在下一次检查时自动永久解锁你的 &6职业二觉&r。"
-				"二觉会强化本职业的专精共鸣：重骑更硬、学者法强与回蓝更高、剑圣雷击更频繁、圣骑圣光更强、刺客暴击更凶、死灵吸血更足。"
-				"二觉状态保存在玩家存档中，死亡/重登不会丢失。"
+				"&6▶ 为什么做"
+				"拿到手自动&6永久解锁【刺客二觉】&r（死亡不丢）：背刺/隐身倍率直接额外 &6+50%&r（二阶合计 &d+170%&r 额外伤害），中毒时长翻倍！"
+				""
+				"&b▶ 怎么操作"
+				"1. &b天境省料路线（推荐）&r：一阶短刺 + &d1× 天境紫晶石&r + 2× 下界合金锭 + 1× 紫水晶块。"
+				"2. &e原版保底路线&r：一阶短刺 + 2× 下界合金锭 + &e3× 钻石块&r + 1× 紫水晶块（JEI 搜 &7assassin_ghost&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 二、三阶两条路线均继承熟练度、附魔、神化词条与宝石、注魔及法球强化，耐久损耗也会保留。额外自定义数据请先备份。"
+				"• 搭配第三章【药水护符】（隐身）或第六章天境【隐身斗篷】（&e[;]&r 键）可随时拉满二觉背刺输出！"
 			]
 			icon: "kubejs:assassin_ghost_twinblade_t2"
-			shape: "circle"
-			size: 1.0d
+			shape: "diamond"
+			size: 1.2d
 			dependencies: ["3A0000000000001E"]
 			tasks: [
 				{
 					id: "4A00000000000021"
 					type: "item"
 					item: "kubejs:assassin_ghost_twinblade_t2"
-					count: 1
 				}
 			]
 			rewards: [
@@ -139,22 +152,29 @@
 			id: "3A00000000000020"
 			x: 3.0d
 			y: 0.0d
-			title: "&b流派组件与配装成型"
-			subtitle: "结合新模组打造完整 Build"
+			title: "&b流派配装：暗影刺客毕业组件速查"
+			subtitle: "高爆短刃 × 穿甲暴击词条 × 隐身控制护甲"
 			description: [
-				"Aquamirae 匕首、Deeper and Darker 武器、Spartan 匕首、Celestisynth Keres 可作为流派组件。"
-				"这是一条可选装备路线；装备检查完成后可继续三阶觉醒。"
-				"如果你没有某件推荐装备，也可以用旧模组装备过渡；本任务不强制拥有任何外部 Boss 掉落物。"
+				"&6▶ 核心思路"
+				"极限堆叠暴击率、暴击伤害与护甲穿透，利用机动与控场把每一轮背刺打成毁灭斩杀！"
+				""
+				"&b▶ 推荐组件（直接复制进 JEI 搜索）"
+				"1. &d备选共鸣利刃&r：&7@aquamirae poisoned_blade / dagger_of_greed&r、&7@simplyswords&r 符文双刃/刺剑、&7@spartanweaponry dagger&r、&7celestisynth:keres&r（另可副手带 &7aquamirae:maze_rose&r 放脉轮）。"
+				"2. &3控场防具&r：&7@aquamirae abyssal_tiara&r（晦暗头饰，致盲并减速周围怪物 50%，极易绕背！）或 &7@deep_aether stratus&r 云母套。"
+				"3. &a核心法术&r：抄写台必带【末影瞬步 Teleport】与【真实隐身 Invisibility】，随时闪现贴背一刀秒！"
+				""
+				"&c▶ 防卡关提示"
+				"• 刺客身板相对偏脆，务必在防具洗 1~2 条百分比生命或配合吸血宝石防被 Boss 擦边秒杀。"
 			]
 			icon: "kubejs:assassin_ghost_twinblade_t2"
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.0d
 			dependencies: ["3A0000000000001F"]
 			tasks: [
 				{
 					id: "4A00000000000022"
 					type: "checkmark"
-					title: "我已明确本职业的流派组件与配装方向"
+					title: "明确暗影刺客流派配装方向"
 				}
 			]
 			rewards: [
@@ -175,23 +195,28 @@
 			id: "3A00000000000021"
 			x: 6.0d
 			y: 0.0d
-			title: "&4三阶神罚觉醒：&d暗影刺客终局"
-			subtitle: "完成本命神器锻造链"
+			title: "&4三阶神罚觉醒：永夜虚空绝影魔刃"
+			subtitle: "专属质变：击杀怪物自动触发 4 秒隐身 + 迅捷，连环背刺割草！"
 			description: [
-				"一阶：夜刃影钢刺；二阶：幽影弑魂双刃；三阶：永夜虚空绝影魔刃。"
-				"三阶升级可选 &b彼岸/灾变材料路线&r（强化回声碎片 + 虚空核心），也保留 &e纯下界合金与钻石块保底路线&r；不会因为无法击杀某个 Boss 而卡死。"
-				"三阶神器会进一步强化该职业的专属特效；持有三阶神器本身也会持续生效。"
+				"&6▶ 三阶专属质变"
+				"除高达 &d+190%&r 的满级背刺/隐身爆发外，解锁&d击杀脱战被动&r：每击杀 1 只怪物立刻获得 &b4 秒隐身 + 迅捷&r，切入下一目标直接无条件触发满额隐身斩杀！"
+				""
+				"&b▶ 怎么操作（双路线任选）"
+				"1. &5彼岸/灾变路线（推荐）&r：二阶双刃 + &92× 强化回声碎片&r + &51× 虚空核心&r + 1× 紫水晶块。"
+				"2. &e纯原版保底路线&r：二阶双刃 + 4× 下界合金锭 + 3× 钻石块 + 1× 紫水晶块（JEI 搜 &7assassin_eternal&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 进【终极强化台】把穿甲、暴击与暴伤拉满，面对 Boss 招出的小怪随手补一刀就能刷新隐身直接背刺 Boss 本体！"
 			]
 			icon: "kubejs:assassin_eternal_voidblade_t3"
-			shape: "circle"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.3d
 			dependencies: ["3A00000000000020"]
 			tasks: [
 				{
 					id: "4A00000000000023"
 					type: "item"
 					item: "kubejs:assassin_eternal_voidblade_t3"
-					count: 1
 				}
 			]
 			rewards: [

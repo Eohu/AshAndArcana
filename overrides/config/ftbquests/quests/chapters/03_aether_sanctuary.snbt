@@ -1,28 +1,35 @@
 {
 	id: "2A00000000000001"
-	group: "1000000000000002"
-	order_index: 1
+	group: "1000000000000005"
+	order_index: 0
 	filename: "03_aether_sanctuary"
-	title: "&b第三章 · 天境圣域"
+	title: "&b第六章 · 天境圣域（Aether）"
 	icon: "aether:zanite_gemstone"
-	subtitle: ["天境之门、紫晶装备、三神挑战与 Gravitite 路线；与旧主线并行"]
+	subtitle: ["平行浮空维度：三大生存铁律、紫晶省钻路线、防飞走重力矿与三神独立机制挑战"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
 		{
 			id: "3A00000000000001"
-			x: -4.0d
+			x: -4.8d
 			y: 0.0d
-			title: "&b天境之门：荧石与一桶水"
-			subtitle: "平行主线 · 不依赖旧主线 Boss"
+			title: "&b登临云海：天境之门与生存铁律"
+			subtitle: "无前置随时可进 · 进门前必读 3 条防坑铁律"
 			description: [
-				"用 &e荧石&r 搭建至少 4×5 的传送门框架（四个角可以省略），向框架内部倒入一桶水即可点亮。"
-				"天境之门完全开放，随时可进入；本章与旧主线并行，不设强制前置，不会阻塞登神桂冠。"
-				"进入后先在安全区域落脚，探索天境的地牢与浮岛。"
+				"&6▶ 为什么来"
+				"获取紫晶石走&e二阶本命神器省钻路线&r（省 3 个钻石块），并解锁重力套、云母套与天境地牢秘宝。"
+				""
+				"&b▶ 怎么操作"
+				"1. 用&e荧石&r搭 4×5 传送门框架（四角可省），向框内倒一桶水即可点亮进入。"
+				"2. 落地第一时间挖天根木/圣石做天境工具，并插一座传送石碑方便往返。"
+				""
+				"&c▶ 防卡关提示（三大铁律！）"
+				"• &c原版火把与打火石在天境完全失效&r，照明改做 &e神能火把&r（&7aether:ambrosium_torch&r）。"
+				"• &c原版工具挖天境方块极慢&r，立刻换天根木/圣石/紫晶工具；掉落虚空会传回主世界高空，备好保命手段。"
 			]
 			icon: "minecraft:glowstone"
-			shape: "circle"
-			size: 1.0d
+			shape: "diamond"
+			size: 1.3d
 			tasks: [
 				{
 					id: "4A00000000000001"
@@ -38,6 +45,12 @@
 					count: 3
 				}
 				{
+					id: "5B00000000000011"
+					type: "item"
+					item: "aether:ambrosium_torch"
+					count: 16
+				}
+				{
 					id: "5A00000000000002"
 					type: "xp_levels"
 					xp_levels: 1
@@ -45,75 +58,36 @@
 			]
 		}
 		{
-			id: "3A00000000000002"
-			x: -1.0d
-			y: 0.0d
-			title: "&6天境三神：滑翔者 / 女武神女王 / 太阳之灵"
-			subtitle: "可选挑战"
-			description: [
-				"天境三座地牢分别盘踞着 &6滑翔者（Slider）&r、&e女武神女王（Valkyrie Queen）&r 与 &6太阳之灵（Sun Spirit）&r。"
-				"这是可选挑战，不要求完成也能继续本章其他任务；击败后可获得额外晨星金币并检验你的职业神器。"
-				"建议先拿到天境装备与本命一阶神器后再来挑战。"
-			]
-			icon: "minecraft:nether_star"
-			shape: "circle"
-			size: 1.0d
-			optional: true
-			dependencies: ["3A00000000000001"]
-			tasks: [
-				{
-					id: "4A00000000000002"
-					type: "kill"
-					entity: "aether:slider"
-					value: 1L
-				}
-				{
-					id: "4A00000000000003"
-					type: "kill"
-					entity: "aether:valkyrie_queen"
-					value: 1L
-				}
-				{
-					id: "4A00000000000004"
-					type: "kill"
-					entity: "aether:sun_spirit"
-					value: 1L
-				}
-			]
-			rewards: [
-				{
-					id: "5A00000000000003"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 6
-				}
-				{
-					id: "5A00000000000004"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-		}
-		{
 			id: "3A00000000000003"
-			x: 2.0d
-			y: 0.0d
-			title: "&d采集紫晶石与天境装备"
-			subtitle: "天境装备起点"
+			x: -1.6d
+			y: -1.6d
+			title: "&d紫晶石与附神器：省钻升二阶神器"
+			subtitle: "紫晶装越残耐久越猛 × 附神器修复强化天境矿装"
 			description: [
-				"开采紫晶矿石并带回 &d紫晶石&r：它可用于制作天境的紫晶武器与护甲，也是本命神器二阶天境路线的可选材料。"
-				"Aether Villages 与 Aether: Redux / Deep Aether 会加入更多天境村庄、装备与生物。"
+				"&6▶ 为什么做"
+				"紫晶石是&e二阶本命神器天境路线&r核心材料，而【附神器】是精炼天境重力矿与修复天境装备的唯一工作台。"
+				""
+				"&b▶ 怎么操作"
+				"1. 开采紫晶矿收集 &d4× 紫晶石&r，用 8 圣石 + 1 紫晶石合成 &b【附神器】&r（&7aether:altar&r）。"
+				"2. 向附神器下格塞 &e神能晶片&r（&7aether:ambrosium_shard&r）当燃料，上格放天境装备修复或炼矿。"
+				""
+				"&c▶ 防卡关提示"
+				"• 紫晶工具/武器耐久越低伤害与挖掘越快；回职业章节看二阶配方，1 颗紫晶石即可省下 3 个钻石块！"
 			]
 			icon: "aether:zanite_gemstone"
-			shape: "circle"
-			size: 1.0d
+			shape: "rsquare"
 			dependencies: ["3A00000000000001"]
 			tasks: [
 				{
 					id: "4A00000000000005"
 					type: "item"
 					item: "aether:zanite_gemstone"
-					count: 4
+					count: 4L
+				}
+				{
+					id: "4B00000000000007"
+					type: "item"
+					item: "aether:altar"
 				}
 			]
 			rewards: [
@@ -121,34 +95,83 @@
 					id: "5A00000000000005"
 					type: "item"
 					item: "kubejs:adventurer_coin"
-					count: 2
+					count: 3
 				}
 				{
 					id: "5A00000000000006"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3B00000000000007"
+			x: 1.6d
+			y: -1.6d
+			title: "&d重力神炼：防飞走采矿与重力套"
+			subtitle: "必看防飞走机制 · 不能用原版熔炉烧！"
+			description: [
+				"&6▶ 为什么做"
+				"精炼【神炼重力晶矿】可打造全套超级跳重力甲与浮空工具，同时解锁 &bDeep Aether&r 顶阶云母套（Stratus）前置。"
+				""
+				"&b▶ 怎么操作"
+				"1. 用紫晶镐采集重力晶矿，放进 &b【附神器】&r 用神能晶片炼成 &d【神炼重力晶矿】&r（&7aether:enchanted_gravitite&r）。"
+				"2. JEI 搜 &7@aether gravitite&r 或 &7@deep_aether stratus&r 查看套装配方。"
+				""
+				"&c▶ 防卡关提示（头号大坑！）"
+				"• &c重力晶矿下方一旦挖空会直接逆重力飞向天空消失！&r 挖矿前务必在矿体&e正上方封顶&r或下方垫块。"
+				"• 重力原矿&c无法放进原版熔炉烧制&r，必须用【附神器】精炼！"
+			]
+			icon: "aether:enchanted_gravitite"
+			shape: "diamond"
+			dependencies: ["3A00000000000003"]
+			tasks: [
+				{
+					id: "4B00000000000008"
+					type: "item"
+					item: "aether:enchanted_gravitite"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000012"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 4
+				}
+				{
+					id: "5B00000000000013"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 		}
 		{
 			id: "3A00000000000004"
-			x: 5.0d
-			y: 0.0d
-			title: "&b天境神装与村庄探索"
-			subtitle: "Gravitite 与后续路线"
+			x: 4.8d
+			y: -1.6d
+			title: "&b天境扩展：村庄、Redux 与 Deep Aether"
+			subtitle: "扩展按键与神装速查"
 			description: [
-				"继续探索天境，制作 Gravitite 装备并访问天境村庄；这些装备能帮你挑战天境三神与后续灾变内容。"
-				"若想完成本命神器二阶天境路线，可回头查看职业章节中的配方：紫晶石路线比保底路线更省钻石块。"
+				"&6▶ 为什么看"
+				"本包内置 &bAether Villages + Redux + Deep Aether&r 三大扩展，提供天境村庄交易与强力主动套装。"
+				""
+				"&b▶ 怎么操作"
+				"1. 寻找天境村庄（&7aether_villages&r）交易天境物资；JEI 搜 &7@deep_aether&r 与 &7@aether_redux&r 查进阶装备。"
+				"2. 天境扩展专属按键：隐身斗篷 &e[;]&r｜云母套冲刺 &e「[」&r｜滑行魔石之眼 &e「]」&r｜Redux 火球 &e[F8]&r。"
+				""
+				"&c▶ 防卡关提示"
+				"• 天境全部内容与主线并行，随时可停下来回主世界或下界推进。"
 			]
 			icon: "aether:gravitite_chestplate"
-			shape: "circle"
-			size: 1.0d
-			dependencies: ["3A00000000000003"]
+			shape: "rsquare"
+			optional: true
+			dependencies: ["3B00000000000007"]
 			tasks: [
 				{
 					id: "4A00000000000006"
 					type: "checkmark"
-					title: "我已了解天境装备与村庄路线"
+					title: "了解天境三大扩展与快捷键"
 				}
 			]
 			rewards: [
@@ -162,6 +185,139 @@
 					id: "5A00000000000008"
 					type: "xp_levels"
 					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000002"
+			x: -1.6d
+			y: 2.0d
+			title: "&6青铜地牢：滑行魔石（可选）"
+			subtitle: "天境初见杀 Boss · 只吃镐子伤害！"
+			description: [
+				"&6▶ 为什么打"
+				"掉落【青铜钥匙】开启宝库获取天境稀有饰品与武器，玩家击杀必掉 &e4 枚晨星金币&r。"
+				""
+				"&b▶ 怎么操作"
+				"1. 在浮岛悬崖侧找雕刻石入口（探险家指南针搜 &7bronze_dungeon&r）。"
+				"2. 进 Boss 房用&e镐子&r敲醒沉睡的石块核心，利用 &e[X]&r 侧翻躲避它的直线撞击。"
+				""
+				"&c▶ 防卡关提示（必看！）"
+				"• &c滑行魔石只吃镐子伤害！&r 任何剑、斧、弓箭与法术全部免疫，务必先按 &e[R]&r 切回挖掘模式拿镐子敲！"
+			]
+			icon: "aether:bronze_dungeon_key"
+			shape: "octagon"
+			size: 1.2d
+			optional: true
+			dependencies: ["3A00000000000001"]
+			tasks: [
+				{
+					id: "4A00000000000002"
+					type: "kill"
+					entity: "aether:slider"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000003"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5A00000000000004"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "3B00000000000008"
+			x: 1.6d
+			y: 2.0d
+			title: "&e白银地牢：武神女王（可选）"
+			subtitle: "先攒 10 枚胜利奖牌才能对话开战！"
+			description: [
+				"&6▶ 为什么打"
+				"掉落【白银钥匙】开宝库获女武神飞行套/长枪，玩家击杀必掉 &e5 枚晨星金币&r。"
+				""
+				"&b▶ 怎么操作"
+				"1. 寻找空中白色帕特农神殿（探险家指南针搜 &7silver_dungeon&r）。"
+				"2. 先在神殿各房间击败普通女武神，攒齐 &e10 枚【胜利奖牌】&r（&7aether:victory_medal&r）。"
+				"3. 带着 10 枚奖牌右键与王座上的武神女王对话挑衅，才能正式开战！"
+				""
+				"&c▶ 防卡关提示"
+				"• &c凑不够 10 枚胜利奖牌直接打她是不会开战的&r；若刷完一层不够，在神殿房间里等一会会继续刷女武神。"
+			]
+			icon: "aether:victory_medal"
+			shape: "octagon"
+			size: 1.2d
+			optional: true
+			dependencies: ["3A00000000000001"]
+			tasks: [
+				{
+					id: "4A00000000000003"
+					type: "kill"
+					entity: "aether:valkyrie_queen"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000014"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5B00000000000015"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3B00000000000009"
+			x: 4.8d
+			y: 2.0d
+			title: "&c黄金地牢：烈阳巨灵（可选）"
+			subtitle: "本体完全免疫直接攻击 · 左键反弹白色冰球破盾！"
+			description: [
+				"&6▶ 为什么打"
+				"掉落【黄金钥匙】开宝库获凤凰火套/太阳祭坛，玩家击杀必掉 &e5 枚晨星金币&r。"
+				""
+				"&b▶ 怎么操作"
+				"1. 寻找球形金树浮岛入口（探险家指南针搜 &7gold_dungeon&r），右键与烈阳巨灵反复对话激怒开战。"
+				"2. 走位躲避红色火球，&b盯紧它吐出的白色冰球，左键把冰球打回去砸中它&r才能造成伤害！"
+				""
+				"&c▶ 防卡关提示（必看！）"
+				"• &c烈阳巨灵免疫所有直接近战、弓箭与火焰伤害&r，必须靠反弹白色冰球反复砸击才能击杀！"
+			]
+			icon: "aether:gold_dungeon_key"
+			shape: "octagon"
+			size: 1.2d
+			optional: true
+			dependencies: ["3A00000000000001"]
+			tasks: [
+				{
+					id: "4A00000000000004"
+					type: "kill"
+					entity: "aether:sun_spirit"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000016"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 6
+				}
+				{
+					id: "5B00000000000017"
+					type: "xp_levels"
+					xp_levels: 4
 				}
 			]
 		}

@@ -24,11 +24,13 @@ LootJS.modifiers(event => {
 
   // 要塞、下界堡垒、猪灵堡垒与灾变遗迹等高阶结构箱子：稀有墨水与符文石板
   // 注意：LootJS 2.13 的方法名为 addLootTableModifier（旧写法 addTableModifier 不存在，会导致整段不生效）
-  event.addLootTableModifier(/.*(stronghold|fortress|bastion|cataclysm).*/)
+  // 限定箱表。原版下界要塞叫 nether_bridge，Structory 的要塞塔顶箱未放在 chests 目录下。
+  const highTierChests = /^(?:minecraft:chests\/(?:stronghold_.*|nether_bridge|bastion_.*)|(?:betterstrongholds|betterfortresses|cataclysm):chests\/.*|magistuarmory:chests\/stronghold_corridor|structory_towers:top\/fortress_top)$/
+  event.addLootTableModifier(highTierChests)
     .randomChance(0.18)
     .addLoot('irons_spellbooks:rare_ink')
 
-  event.addLootTableModifier(/.*(stronghold|fortress|bastion|cataclysm).*/)
+  event.addLootTableModifier(highTierChests)
     .randomChance(0.12)
     .addLoot('simplyswords:runic_tablet')
 })

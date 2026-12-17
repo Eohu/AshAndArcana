@@ -1,0 +1,311 @@
+{
+	id: "2B00000000000002"
+	group: "1000000000000003"
+	order_index: 0
+	filename: "13_utilities_guide"
+	title: "&b实用工具指南"
+	icon: "explorerscompass:explorerscompass"
+	subtitle: ["全程无前置随时查阅：精妙背包、双罗盘/石碑/地图、全方块连锁、试验假人与村庄悬赏"]
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3000000000000020"
+			x: -3.0d
+			y: -1.5d
+			title: "&e精妙背包：随身扩容与自动拾取"
+			subtitle: "按 [B] 一键开包，装满自动拾取/磁铁/喂食/合成升级"
+			description: [
+				"&6▶ 为什么做"
+				"彻底解决刷地牢格子爆满痛点，支持层层升格与丰富功能升级卡。"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成背包后放入 &e[H]&r 饰品栏【背部槽】，之后随时按 &e[B]&r 隔空开包。"
+				"2. 把本任务送的 &a【拾取升级】&r 塞进背包右侧升级槽；用铁/金/钻/下界合金可逐级扩容。"
+				"3. JEI 搜 &7@sophisticatedbackpacks upgrade&r 查磁铁、自动喂食、堆叠倍率、随身工作台升级。"
+				""
+				"&c▶ 防卡关提示"
+				"• 背包升级为铁/金/钻背包时会&a完整保留内部物品与升级卡&r，放心直接放工作台升阶。"
+			]
+			icon: "sophisticatedbackpacks:backpack"
+			optional: true
+			tasks: [
+				{
+					id: "4100000000000012"
+					type: "item"
+					item: "sophisticatedbackpacks:backpack"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000013"
+					type: "item"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+				}
+				{
+					id: "5100000000000014"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3000000000000021"
+			x: -1.0d
+			y: -1.5d
+			title: "&d传送石碑与 Xaero 双地图"
+			subtitle: "跨维度免费跃迁 × 路标标记不迷路"
+			description: [
+				"&6▶ 为什么做"
+				"消灭长途跑图与 Boss 战翻车跑尸的痛苦，建立主世界/下界/末地/天境/彼岸全图传送网。"
+				""
+				"&b▶ 怎么操作"
+				"1. 右键激活村庄或自制 &d【传送石碑】&r；手握 &d传送卷轴&r 长按右键可随时残血瞬移回碑。"
+				"2. 地图按键：&e[M]&r 打开 Xaero 世界大地图，&e[Y]&r 管理路径点，&e[Insert]&r 快速新建当前坐标路标。"
+				""
+				"&c▶ 防卡关提示"
+				"• &c黄金习惯&r：挑战任何 Boss 前务必先在遗迹门口插一座石碑，翻车 3 秒直达战场！"
+			]
+			icon: "waystones:waystone"
+			optional: true
+			tasks: [
+				{
+					id: "4000000000000015"
+					type: "checkmark"
+					title: "掌握石碑传送与地图按键"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000016"
+					type: "item"
+					item: "waystones:warp_scroll"
+					count: 3
+				}
+				{
+					id: "5100000000000017"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3000000000000022"
+			x: 1.0d
+			y: -1.5d
+			title: "&a自然指南针：精准定位群系"
+			subtitle: "告别无头苍蝇跑图，直找冻洋/雪原/热带草原/深暗"
+			description: [
+				"&6▶ 为什么做"
+				"直锁任何 Boss 栖息群系与资源生态（霜冻巨兽雪原、太阳鸟草原、冰海冻洋、远古城市深暗之域）。"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成 &a【自然指南针】&r（JEI 搜 &7naturescompass&r），手持右键打开列表搜索目标群系名。"
+				"2. 选中后点击【开始搜索】，跟随指针方向与左上角实时距离直奔目的地。"
+				""
+				"&c▶ 防卡关提示"
+				"• 仅搜索当前所在维度的群系；搜索冻洋请输 &7frozen_ocean&r，找深暗输 &7deep_dark&r。"
+			]
+			icon: "naturescompass:naturescompass"
+			optional: true
+			tasks: [
+				{
+					id: "4100000000000018"
+					type: "item"
+					item: "naturescompass:naturescompass"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000019"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 2
+				}
+				{
+					id: "510000000000001A"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 4
+				}
+				{
+					id: "510000000000001B"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "300000000000007F"
+			x: 3.0d
+			y: -1.5d
+			title: "&6探险家指南针：直找 Boss 遗迹"
+			subtitle: "前期随时可做！一键锁定全维度地牢与灾变祭坛"
+			description: [
+				"&6▶ 为什么做"
+				"直接给出任意遗迹、地牢、下界城堡、天境地牢与灾变 Boss 舞台的精确坐标，零盲找！"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成 &6【探险家指南针】&r（JEI 搜 &7explorerscompass&r），手持右键搜结构名。"
+				"2. 常用结构关键词：&7wrought_chamber / lich_tower / ancient_city / bronze_dungeon / burning_arena / soul_black_smith / acropolis&r。"
+				""
+				"&c▶ 防卡关提示"
+				"• 必须处于目标结构所属维度内才能搜到（下界遗迹需进下界后再右键搜索）。"
+			]
+			icon: "explorerscompass:explorerscompass"
+			optional: true
+			tasks: [
+				{
+					id: "410000000000006D"
+					type: "item"
+					item: "explorerscompass:explorerscompass"
+				}
+			]
+			rewards: [
+				{
+					id: "510000000000006E"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "510000000000006F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 5
+				}
+				{
+					id: "5200000000000070"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+		}
+		{
+			id: "3B00000000000005"
+			x: -2.0d
+			y: 1.5d
+			title: "&a高效采集与防坑：连锁、尸骸、Lootr 与配方切换"
+			subtitle: "4 个必知底层体验神模组一图掌握"
+			description: [
+				"&6▶ 为什么看"
+				"省下 80% 重复挖矿时间，且彻底避免死亡爆装、配方撞车与联机抢箱子。"
+				""
+				"&b▶ 怎么操作"
+				"1. &aOre Excavation 连锁&r：&e[按住 ~]&r（Tab 上方键）触发 &e64 格全方块连锁&r 挖矿/砍树，按 &e[\\]&r 切 1×2 / 3×3 形状。"
+				"2. &bPolymorph 配方切换&r：工作台多个模组配方冲突时，点输出栏上方&e小箭头按钮&r切换目标产物。"
+				"3. &7Corpse 尸骸&r：死亡不喷装备，跑回死亡点右键尸骸一键穿回全套装备。"
+				"4. &6Lootr 独立战利品&r：带金边特效的地牢箱子联机时&a每人独立一份&r，放心摸完不用留！"
+				""
+				"&c▶ 防卡关提示"
+				"• 连锁采集消耗饥饿度与工具耐久，开荒期记得在背包里塞自动喂食升级。"
+			]
+			icon: "minecraft:diamond_pickaxe"
+			optional: true
+			tasks: [
+				{
+					id: "4B00000000000005"
+					type: "checkmark"
+					title: "了解连锁、尸骸、Lootr 与配方切换"
+				}
+			]
+			rewards: [
+				{
+					id: "5B0000000000000D"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5B0000000000000E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "3B00000000000006"
+			x: 0.0d
+			y: 1.5d
+			title: "&c配装试伤与视听：试验假人、越肩与光影"
+			subtitle: "实测神化词条/法术连招 DPS × 画面快捷调校"
+			description: [
+				"&6▶ 为什么做"
+				"在家里插木桩实测不同武器、职业专精共鸣、神化词条与法术连招的真实秒伤 DPS！"
+				""
+				"&b▶ 怎么操作"
+				"1. 合成 &e【试验假人】&r（&7dummmmmmy:target_dummy&r）插地即用，还能右键给它&e穿上整套护甲&r模拟高甲 Boss！"
+				"2. 视角快捷键：进战 &e[R]&r 自动切越肩视角，&e[Z]&r 左右换肩，&e[J]&r 自由环顾。"
+				"3. 光影快捷键：&e[K]&r 一键开关光影（默认关保高帧），&e[P]&r 在 MakeUp（轻快）与 Complementary（唯美）间切换。"
+				""
+				"&c▶ 防卡关提示"
+				"• 空手 &eShift+左键&r 试验假人即可快速回收带走。"
+			]
+			icon: "dummmmmmy:target_dummy"
+			optional: true
+			tasks: [
+				{
+					id: "4B00000000000006"
+					type: "item"
+					item: "dummmmmmy:target_dummy"
+				}
+			]
+			rewards: [
+				{
+					id: "5B0000000000000F"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5B00000000000010"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+		}
+		{
+			id: "3A00000000000027"
+			x: 2.0d
+			y: 1.5d
+			title: "&e村庄悬赏经济：Bountiful 悬赏板"
+			subtitle: "顺手接单赚晨星金币、神秘卷轴袋与宝石粉尘"
+			description: [
+				"&6▶ 为什么做"
+				"本包已将&e晨星金币、神秘卷轴袋与神化宝石粉尘&r直接注入 Bountiful 悬赏奖励池，日常刷单就能狂逛公会商店。"
+				""
+				"&b▶ 怎么操作"
+				"1. 去村庄找 &e【悬赏板】&r（也可自制 &7bountiful:bountyboard&r + 悬赏令 &7bountiful:decree&r 放家里）。"
+				"2. 右键接取限期悬赏单，凑齐指定素材后回悬赏板提交领奖，金币直奔右侧 &b【晨星公会商店】&r 变现。"
+				""
+				"&c▶ 防卡关提示"
+				"• 村庄悬赏 100% 可选，随时可做，绝不阻塞任何主线进度。"
+			]
+			icon: "bountiful:bountyboard"
+			optional: true
+			tasks: [
+				{
+					id: "4A00000000000029"
+					type: "checkmark"
+					title: "了解 Bountiful 村庄悬赏板"
+				}
+			]
+			rewards: [
+				{
+					id: "5A00000000000053"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+				{
+					id: "5A00000000000054"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+	]
+}

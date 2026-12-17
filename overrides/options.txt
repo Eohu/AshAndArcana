@@ -42,7 +42,7 @@ key_key.structure_gel.open_building_tool_gui:key.keyboard.f9
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.p
 key_iris.keybind.reload:key.keyboard.unknown
-key_curios.key.open.desc:key.keyboard.h
+key_key.curios.open.desc:key.keyboard.h
 key_gui.xaero_new_waypoint:key.keyboard.insert
 key_gui.xaero_waypoints_key:key.keyboard.y
 key_oreexcavation.key.excavate:key.keyboard.grave.accent

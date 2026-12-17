@@ -17,6 +17,50 @@
     "kubejs:necromancer_bloodreaper_scythe_t2",
     "kubejs:necromancer_crimson_scimitar_t1",
     {
+      "id": "simplyswords:diamond_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:gold_scythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:iron_scythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:magiscythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherite_scythe",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_cutlass",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runic_scythe",
+      "required": false
+    },
+    {
       "id": "spartanweaponry:aluminum_saber",
       "required": false
     },
@@ -41,11 +85,27 @@
       "required": false
     },
     {
+      "id": "spartanweaponry:diamond_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:diamond_scythe",
+      "required": false
+    },
+    {
       "id": "spartanweaponry:electrum_saber",
       "required": false
     },
     {
       "id": "spartanweaponry:electrum_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:golden_scythe",
       "required": false
     },
     {
@@ -57,11 +117,27 @@
       "required": false
     },
     {
+      "id": "spartanweaponry:iron_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:iron_scythe",
+      "required": false
+    },
+    {
       "id": "spartanweaponry:lead_saber",
       "required": false
     },
     {
       "id": "spartanweaponry:lead_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:netherite_scythe",
       "required": false
     },
     {
@@ -97,11 +173,27 @@
       "required": false
     },
     {
+      "id": "spartanweaponry:stone_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:stone_scythe",
+      "required": false
+    },
+    {
       "id": "spartanweaponry:tin_saber",
       "required": false
     },
     {
       "id": "spartanweaponry:tin_scythe",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_saber",
+      "required": false
+    },
+    {
+      "id": "spartanweaponry:wooden_scythe",
       "required": false
     },
     {

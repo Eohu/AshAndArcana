@@ -1,11 +1,11 @@
 {
 	id: "2000000000000106"
 	group: "1000000000000003"
-	order_index: 0
+	order_index: 1
 	filename: "06_adventurer_shop"
 	title: "&b晨星公会商店"
 	icon: "kubejs:adventurer_coin"
-	subtitle: ["完成任务、玩家击杀全纪元 Boss（必掉 3~8 币）、开地牢箱或提交底部悬赏均可赚取【晨星金币】，无限兑换重铸神材与圣物"]
+	subtitle: ["任务、Boss 击杀（必掉 3~8 币）、地牢箱、村庄悬赏板与底部回收单均可赚币，无限次兑换神材与圣物"]
 	default_quest_shape: "rsquare"
 	default_hide_dependency_lines: false
 	quests: [
@@ -16,9 +16,7 @@
 			title: "&d【角色转职】转职圣球"
 			subtitle: "售价：8 枚晨星金币（可无限重复兑换）"
 			description: [
-				"手持右键重新开启六大角色选择弹窗"
-				""
-					"想体验其他职业流派？使用转职圣球即可随时重新呼出角色选择窗口，切换你的常驻属性与 [Q] 主动觉醒技（注：不会重复发放初始装备）。"
+				"手持右键重新打开六大职业选择弹窗，自由切换常驻属性与 &e[Q]&r 主动觉醒技（不重复发放初始装备）。"
 			]
 			icon: "origins:orb_of_origin"
 			shape: "rsquare"
@@ -49,9 +47,7 @@
 			title: "&b【法术盲盒】神秘卷轴袋"
 			subtitle: "售价：3 枚晨星金币（可无限重复兑换）"
 			description: [
-				"右键开启随机获得各学派法术卷轴"
-				""
-				"快速扩充法术库的首选补给！"
+				"手持右键开启必出 3 张随机学派真实法术卷轴，前期快速扩充法术库首选！"
 			]
 			icon: "kubejs:mystery_scroll_pouch"
 			shape: "rsquare"
@@ -82,9 +78,7 @@
 			title: "&9【奥术墨迹】稀有墨水 ×2"
 			subtitle: "售价：5 枚晨星金币（可无限重复兑换）"
 			description: [
-				"中阶法术撰写与卷轴升星材料"
-				""
-				"在卷轴撰写台或奥术铁砧中大幅提升法术等级。"
+				"中阶法术撰写与奥术铁砧升星材料，省去炼金锅逐级熬煮时间。"
 			]
 			icon: "irons_spellbooks:rare_ink"
 			shape: "rsquare"
@@ -116,9 +110,7 @@
 			title: "&5【高阶墨迹】史诗墨水"
 			subtitle: "售价：10 枚晨星金币（可无限重复兑换）"
 			description: [
-				"高阶禁咒撰写与升阶核心墨水"
-				""
-				"省去繁琐低阶墨水合成，直达史诗法术境界。"
+				"高阶禁咒撰写与升星核心墨水，直达史诗法术境界。"
 			]
 			icon: "irons_spellbooks:epic_ink"
 			shape: "rsquare"
@@ -149,9 +141,7 @@
 			title: "&e【符文基底】空白符文 ×2"
 			subtitle: "售价：4 枚晨星金币（可无限重复兑换）"
 			description: [
-				"锻造八大学派属性符文与升级法球必备"
-				""
-				"非酋福音，随时补充空白符文石！"
+				"锻造八大学派属性符文与奥术铁砧升级法球的基础石材。"
 			]
 			icon: "irons_spellbooks:blank_rune"
 			shape: "rsquare"
@@ -183,9 +173,7 @@
 			title: "&b【符文神兵】符文石板"
 			subtitle: "售价：10 枚晨星金币（可无限重复兑换）"
 			description: [
-				"将钻石武器锻造升华为符文特效神兵"
-				""
-				"在锻造台搭配任意钻石刀剑戟锤即可铸就符文武器。"
+				"在锻造台搭配任意 Simply Swords 钻石武器 + 1 个奥术锭，直通符文特效神兵！"
 			]
 			icon: "simplyswords:runic_tablet"
 			shape: "rsquare"
@@ -216,9 +204,7 @@
 			title: "&5【史诗重铸包】玄奥沙 ×3 + 宝石粉 ×6"
 			subtitle: "售价：8 枚晨星金币（可无限重复兑换）"
 			description: [
-				"高阶重铸台洗炼史诗词条补给包"
-				""
-				"助你快速洗出心仪的武器暴击与施法词条。"
+				"高阶重铸台洗炼史诗词条补给包，快速成型暴击/吸血/法强毕业底装。"
 			]
 			icon: "apotheosis:epic_material"
 			shape: "rsquare"
@@ -256,9 +242,7 @@
 			title: "&6【神话神铸包】神铸珍珠 ×2 + 镶孔符石"
 			subtitle: "售价：12 枚晨星金币（可无限重复兑换）"
 			description: [
-				"打造顶级暗金神话词条与额外宝石孔位"
-				""
-				"包含 2 颗神铸珍珠与 1 枚可直接为装备打孔的【镶孔符石】！"
+				"含 2 颗神话神铸珍珠 + 1 枚铁砧加孔专用【镶孔符石】，直冲顶级暗金神装！"
 			]
 			icon: "apotheosis:mythic_material"
 			shape: "rsquare"
@@ -295,9 +279,7 @@
 			title: "&c【攻坚急救】强效治疗药水 ×3"
 			subtitle: "售价：3 枚晨星金币（可无限重复兑换）"
 			description: [
-				"巨型 Boss 战救命瞬间回血秘药"
-				""
-				"挑战焰魔与灾变诸神前建议常备一组！"
+				"巨型 Boss 战瞬回救命秘药，开荒焰魔与灾变诸神前常备一组！"
 			]
 			icon: "irons_spellbooks:greater_healing_potion"
 			shape: "rsquare"
@@ -329,9 +311,7 @@
 			title: "&a【猎魔秘药】强效闪避 + 强效橡肤药剂"
 			subtitle: "售价：4 枚晨星金币（可无限重复兑换）"
 			description: [
-				"大幅提升闪避能力与护甲抗性"
-				""
-				"内含【强效闪避药剂 ×2】与【强效橡肤药剂 ×2】。"
+				"含【强效闪避药剂 ×2】与【强效橡肤药剂 ×2】，Boss 攻坚大幅提升容错。"
 			]
 			icon: "irons_spellbooks:greater_evasion_elixir"
 			shape: "rsquare"
@@ -369,9 +349,7 @@
 			title: "&d【星界跃迁】传送卷轴 ×5"
 			subtitle: "售价：2 枚晨星金币（可无限重复兑换）"
 			description: [
-				"地牢残血脱险一键返程卷轴"
-				""
-				"长按右键即可瞬间传回任意已激活的传送石碑。"
+				"长按右键瞬间传回任意已激活的传送石碑，地牢残血保命返程必备。"
 			]
 			icon: "waystones:warp_scroll"
 			shape: "rsquare"
@@ -403,9 +381,7 @@
 			title: "&6【奥术至宝】传说墨水"
 			subtitle: "售价：22 枚晨星金币（可无限重复兑换）"
 			description: [
-				"最高品质法术升星圣物"
-				""
-				"将你的终极奥术推向满星传说品阶！"
+				"最高品质法术升星圣物，将你的招牌禁咒推向满星传说品阶！"
 			]
 			icon: "irons_spellbooks:legendary_ink"
 			shape: "rsquare"
@@ -430,15 +406,45 @@
 			]
 		}
 		{
+			id: "3000000000000111"
+			x: -3.3d
+			y: 4.4d
+			title: "&e【公会回收】奥术源质换金币"
+			subtitle: "提交：8 份奥术源质 → 赚取 2 枚晨星金币（可无限重复）"
+			description: [
+				"把地牢溢出的奥术源质变现为晨星金币，盘活中后期商店循环！"
+			]
+			icon: "irons_spellbooks:arcane_essence"
+			shape: "diamond"
+			size: 1.1d
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "4100000000000112"
+					type: "item"
+					item: "irons_spellbooks:arcane_essence"
+					count: 8L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000113"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 2
+				}
+			]
+		}
+		{
 			id: "3000000000000107"
 			x: -1.1d
 			y: 4.4d
-			title: "&8【神兵进阶】下界合金升级锻造模板"
+			title: "&8【神兵进阶】下界合金升级模板"
 			subtitle: "售价：12 枚晨星金币（可无限重复兑换）"
 			description: [
-				"钻石装备升级下界合金必备模板"
-				""
-				"不想反复刷猪灵堡垒？直接在公会兑换，原版下界合金武器与符文武器路线随时可走。"
+				"免反复刷猪灵堡垒，随时升级下界合金装备、二/三阶神器或星穹下界合金。"
 			]
 			icon: "minecraft:netherite_upgrade_smithing_template"
 			shape: "rsquare"
@@ -466,12 +472,10 @@
 			id: "3000000000000108"
 			x: 1.1d
 			y: 4.4d
-			title: "&3【炼狱召唤】回响碎片 ×2"
+			title: "&3【深暗/炼狱保底】回响碎片 ×2"
 			subtitle: "售价：6 枚晨星金币（可无限重复兑换）"
 			description: [
-				"合成【寻魂烬铃】召唤提洛斯的关键材料"
-				""
-				"免去深暗之域潜行硬刚坚守者，直接备齐召唤原初受火者的材料。"
+				"用于合成【寻魂烬铃】唤提洛斯，或保底合成【深渊之心】直通第七章深暗彼岸！"
 			]
 			icon: "minecraft:echo_shard"
 			shape: "rsquare"
@@ -497,49 +501,13 @@
 			]
 		}
 		{
-			id: "3000000000000111"
-			x: -3.3d
-			y: 4.4d
-			title: "&e【公会悬赏】奥术源质换金币"
-			subtitle: "提交：8 份奥术源质 → 赚取 2 枚晨星金币（可无限重复）"
-			description: [
-				"将多余的地牢奥术源质变现为晨星金币"
-				""
-				"搭配玩家击杀全纪元 Boss 必掉金币机制，彻底盘活中后期公会商店经济！"
-			]
-			icon: "irons_spellbooks:arcane_essence"
-			shape: "diamond"
-			size: 1.1d
-			optional: true
-			can_repeat: true
-			tasks: [
-				{
-					id: "4100000000000112"
-					type: "item"
-					item: "irons_spellbooks:arcane_essence"
-					count: 8L
-					consume_items: true
-				}
-			]
-			rewards: [
-				{
-					id: "5100000000000113"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 2
-				}
-			]
-		}
-		{
 			id: "3000000000000114"
 			x: 3.3d
 			y: 4.4d
-			title: "&e【公会悬赏】神化宝石粉换金币"
+			title: "&e【公会回收】神化宝石粉换金币"
 			subtitle: "提交：4 份宝石粉 → 赚取 2 枚晨星金币（可无限重复）"
 			description: [
-				"将溢出神化宝石砸粉变现为晨星金币"
-				""
-				"闲置宝石不再吃灰，随时换取转职圣球、重铸包与传说墨水！"
+				"把多余神化宝石砸粉变现为晨星金币，随时换转职圣球、重铸包与传说墨水！"
 			]
 			icon: "apotheosis:gem_dust"
 			shape: "diamond"
@@ -561,42 +529,6 @@
 					type: "item"
 					item: "kubejs:adventurer_coin"
 					count: 2
-				}
-			]
-		}
-		{
-			id: "3A00000000000027"
-			x: 1.1d
-			y: 6.6d
-			title: "&e【村庄悬赏】Bountiful 悬赏板联动"
-			subtitle: "晨星金币新来源 · 可选"
-			description: [
-				"在村庄寻找 &eBountiful 悬赏板&r：本整合包已把晨星金币加入 Bountiful 的悬赏奖励池。",
-				"完成悬赏后可获得晨星金币并回到本商店兑换重铸材料、卷轴与转职圣球；Bountiful 的悬赏令和悬赏板也可自行合成。",
-				"村庄悬赏与主线完全无关，不会阻塞任何通关任务。"
-			]
-			icon: "bountiful:bountyboard"
-			shape: "rsquare"
-			size: 1.1d
-			optional: true
-			tasks: [
-				{
-					id: "4A00000000000029"
-					type: "checkmark"
-					title: "我已了解并体验村庄悬赏板"
-				}
-			]
-			rewards: [
-				{
-					id: "5A00000000000053"
-					type: "item"
-					item: "kubejs:adventurer_coin"
-					count: 2
-				}
-				{
-					id: "5A00000000000054"
-					type: "xp_levels"
-					xp_levels: 1
 				}
 			]
 		}

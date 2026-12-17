@@ -1,33 +1,39 @@
 {
 	id: "2A00000000000002"
-	group: "1000000000000002"
-	order_index: 4
+	group: "1000000000000005"
+	order_index: 1
 	filename: "06_otherside"
-	title: "&5第六章 · 深暗彼岸"
-	icon: "minecraft:sculk_catalyst"
-	subtitle: ["远古城市传送门、监守者可选挑战与彼岸装备；与旧主线并行"]
+	title: "&5第七章 · 深暗彼岸（Otherside）"
+	icon: "deeperdarker:heart_of_the_deep"
+	subtitle: ["平行深渊维度：保底合深渊之心、清空门框点门、监守者神装与远程开箱黑科技"]
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
 		{
-			id: "3A00000000000005"
-			x: -4.0d
+			id: "3C00000000000001"
+			x: -4.2d
 			y: 0.0d
-			title: "&8远古城市：被遗忘的彼岸之门"
-			subtitle: "强化深板岩框架"
+			title: "&8深渊之心：远古城市与保底合成"
+			subtitle: "无需硬刚监守者 · 本包提供保底配方直通彼岸"
 			description: [
-				"在 &8深暗群系&r 找到远古城市，城市中心有 &8强化深板岩&r 框架的彼岸传送门。"
-				"必须把框架内部的所有方块（包括幽匿）清空，否则无法点亮。"
-				"Heart of the Deep 通常来自监守者；若暂时不想击杀监守者，可使用保底合成：&e4× 回响碎片 + 4× 幽匿 + 1× 紫水晶碎片 → Heart of the Deep&r（详见 JEI）。"
+				"&6▶ 为什么做"
+				"拿到开启深暗彼岸传送门的唯一钥匙【深渊之心】，解锁三阶神器主题材料与彼岸顶级黑科技。"
+				""
+				"&b▶ 怎么操作"
+				"1. 探险家指南针搜 &7ancient_city&r（或自然指南针搜 &7deep_dark&r）定位远古城市。"
+				"2. 两条获取路线任选：① 击杀监守者掉落；② &e本包保底合成&r：&b4× 回响碎片 + 4× 幽匿 + 1× 紫水晶碎片&r（JEI 搜 &7heart_of_the_deep&r）。"
+				""
+				"&c▶ 防卡关提示"
+				"• 不想潜行摸远古箱子？回响碎片可直接去【晨星公会商店】花 &e6 币&r 换 2 块！"
 			]
-			icon: "minecraft:sculk_catalyst"
-			shape: "circle"
-			size: 1.0d
+			icon: "deeperdarker:heart_of_the_deep"
+			shape: "diamond"
+			size: 1.3d
 			tasks: [
 				{
-					id: "4A00000000000007"
-					type: "checkmark"
-					title: "我已找到远古城市传送门并清空框架内部"
+					id: "4C00000000000001"
+					type: "item"
+					item: "deeperdarker:heart_of_the_deep"
 				}
 			]
 			rewards: [
@@ -40,24 +46,31 @@
 				{
 					id: "5A0000000000000A"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 2
 				}
 			]
 		}
 		{
 			id: "3A00000000000006"
-			x: -1.0d
+			x: -1.2d
 			y: 0.0d
-			title: "&5点亮彼岸之门"
-			subtitle: "进入深暗彼岸"
+			title: "&5开启彼岸：清空门框与步入深暗"
+			subtitle: "框内残留任意幽匿方块都点不亮门！"
 			description: [
-				"对强化深板岩传送门框架使用 Heart of the Deep（或保底合成的替代品）。"
-				"彼岸环境危险，建议携带夜视、建筑方块、抗性装备和足够补给；与旧主线并行，不阻塞登神桂冠。"
+				"&6▶ 为什么来"
+				"探索幽匿彼岸古庙，获取【强化回声碎片】与监守者套装，同时可在远古城市顺路找【唤魔实验室】驯服唤魔师魔宠。"
+				""
+				"&b▶ 怎么操作"
+				"1. 找到远古城市中央巨大的&8强化深板岩传送门框&r。"
+				"2. &c先把门框内部所有幽匿脉络/尖啸体/方块彻底敲干净&r，再手持【深渊之心】右键门框点亮进入。"
+				""
+				"&c▶ 防卡关提示"
+				"• 彼岸全程昏暗且怪伤极高，进门前务必带好&e夜视药水护符&r和一座传送石碑！"
 			]
-			icon: "deeperdarker:heart_of_the_deep"
-			shape: "circle"
-			size: 1.0d
-			dependencies: ["3A00000000000005"]
+			icon: "minecraft:sculk_catalyst"
+			shape: "hexagon"
+			size: 1.3d
+			dependencies: ["3C00000000000001"]
 			tasks: [
 				{
 					id: "4A00000000000008"
@@ -81,19 +94,24 @@
 		}
 		{
 			id: "3A00000000000007"
-			x: 2.0d
-			y: 0.0d
-			title: "&c击败监守者（可选）"
-			subtitle: "可选挑战"
+			x: -1.2d
+			y: 2.6d
+			title: "&c可选挑战：正面击败监守者"
+			subtitle: "掉落监守者甲壳 + 5 枚晨星金币"
 			description: [
-				"监守者掉落 Heart of the Deep 与 Warden Carapace；这是可选挑战，不是开启彼岸的唯一途径。"
-				"若不想正面作战，可采用保底合成 Heart of the Deep 后直接前往彼岸。"
+				"&6▶ 为什么打"
+				"掉落【监守者甲壳】（&7deeperdarker:warden_carapace&r，升级监守者套核心材料），玩家击杀必掉 &e5 枚晨星金币&r。"
+				""
+				"&b▶ 怎么操作"
+				"1. 建议穿戴重铸史诗甲并备齐位移/回血法术，在开阔地带拉开距离风筝，躲避穿墙音爆。"
+				""
+				"&c▶ 防卡关提示"
+				"• 100% 可选挑战，不击败监守者也能靠保底配方进入彼岸并通关主线。"
 			]
-			icon: "minecraft:warden_spawn_egg"
-			shape: "circle"
-			size: 1.0d
+			icon: "deeperdarker:warden_carapace"
+			shape: "octagon"
 			optional: true
-			dependencies: ["3A00000000000005"]
+			dependencies: ["3C00000000000001"]
 			tasks: [
 				{
 					id: "4A00000000000009"
@@ -107,34 +125,40 @@
 					id: "5A0000000000000D"
 					type: "item"
 					item: "kubejs:adventurer_coin"
-					count: 4
+					count: 5
 				}
 				{
 					id: "5A0000000000000E"
 					type: "xp_levels"
-					xp_levels: 2
+					xp_levels: 3
 				}
 			]
 		}
 		{
-			id: "3A00000000000008"
-			x: 5.0d
+			id: "3C00000000000002"
+			x: 1.8d
 			y: 0.0d
-			title: "&9彼岸回声与守者神兵"
-			subtitle: "Deeper and Darker 装备"
+			title: "&9强化回声与监守者神装"
+			subtitle: "三阶本命神器主题材料 × 锻造台升级下界合金装备"
 			description: [
-				"收集回响碎片并合成强化回声碎片；Deeper and Darker 的守者剑、音律法杖和其他装备可用于你的后期流派。"
-				"这些装备也是本命神器三阶保底路线之外的可选主题材料，不影响主线的达成。"
+				"&6▶ 为什么做"
+				"合成【强化回声碎片】既可走&e三阶本命神器彼岸省料路线&r，也可把下界合金装升级为强力监守者套/剑。"
+				""
+				"&b▶ 怎么操作"
+				"1. 搜刮彼岸古庙与幽匿生物收集材料，合成 &9【强化回声碎片】&r（JEI 搜 &7@deeperdarker&r）。"
+				"2. 在锻造台用监守者升级模板把下界合金装备升级为 &3warden_sword / warden_helmet~boots&r。"
+				""
+				"&c▶ 防卡关提示"
+				"• 监守者全套提供高额韧性与黑暗免疫，是应对第三纪元灾变神明的顶级防具底材之一。"
 			]
 			icon: "deeperdarker:reinforced_echo_shard"
-			shape: "circle"
-			size: 1.0d
+			shape: "rsquare"
 			dependencies: ["3A00000000000006"]
 			tasks: [
 				{
-					id: "4A0000000000000A"
-					type: "checkmark"
-					title: "我已了解彼岸回声与守者装备路线"
+					id: "4C00000000000002"
+					type: "item"
+					item: "deeperdarker:reinforced_echo_shard"
 				}
 			]
 			rewards: [
@@ -142,10 +166,53 @@
 					id: "5A0000000000000F"
 					type: "item"
 					item: "kubejs:adventurer_coin"
-					count: 2
+					count: 4
 				}
 				{
 					id: "5A00000000000010"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+		}
+		{
+			id: "3B0000000000000A"
+			x: 4.8d
+			y: 0.0d
+			title: "&b彼岸黑科技：灵魂鞘翅、传讯器与音律法杖"
+			subtitle: "三大高爽点毕业神器快捷键速查"
+			description: [
+				"&6▶ 为什么做"
+				"彼岸独有 3 件极大提升跑图、仓储与战斗体验的神器（JEI 搜 &7@deeperdarker&r 查合成）："
+				""
+				"&b▶ 怎么操作"
+				"1. &b【灵魂鞘翅】&r（&7soul_elytra&r）：飞行中按 &e[F7]&r 自带灵魂喷射加速，彻底省掉烟花火箭！"
+				"2. &d【幽匿传讯器】&r（&7sculk_transmitter&r）：潜行右键绑定家里箱子后，按 &e[F6]&r 随时跨维度远程存取物资！"
+				"3. &5【音律法杖】&r（&7sonorous_staff&r）：发射高伤穿透音爆，法师与战法流极佳副武器。"
+				""
+				"&c▶ 防卡关提示"
+				"• 传讯器绑定的箱子需处于已加载区块，跨维度使用时可先用区块加载或放出生点常载区。"
+			]
+			icon: "deeperdarker:soul_elytra"
+			shape: "rsquare"
+			optional: true
+			dependencies: ["3C00000000000002"]
+			tasks: [
+				{
+					id: "4B00000000000009"
+					type: "checkmark"
+					title: "了解彼岸三大黑科技与按键"
+				}
+			]
+			rewards: [
+				{
+					id: "5B00000000000018"
+					type: "item"
+					item: "kubejs:adventurer_coin"
+					count: 3
+				}
+				{
+					id: "5B00000000000019"
 					type: "xp_levels"
 					xp_levels: 2
 				}
