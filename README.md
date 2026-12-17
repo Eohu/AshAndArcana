@@ -1,12 +1,12 @@
 # 《灰烬与奥术 (Ash & Arcana)》v3.0.0 — 剑与魔法整合包
 
 > **适用版本**：Minecraft `1.20.1` · Forge `47.4.28`
-> **核心定位**：118 个模组 + 双光影 × 六大职业专属神器与专精共鸣 × 14 章 FTB Quests × 天境/深暗彼岸双维度 × 史诗战斗武器动作 × 铁之咒语八大学派 × 三纪元巨型 Boss 讨伐
+> **核心定位**：120 个模组 + 双光影 × 六大职业专属神器与专精共鸣 × 14 章 FTB Quests × 天境/深暗彼岸双维度 × 史诗战斗武器动作 × 铁之咒语八大学派 × 三纪元巨型 Boss 讨伐
 > **硬件专项**：按 **16 GB 物理内存** 设计，推荐分配 `8 GB ~ 10 GB`；默认关闭光影，游戏内可按 `K` 随时开关。
 
 ### 模组规模
 
-本版本内置 **118 个 jar + 2 个可选光影**。相比 v2.0 新增了 Shoulder Surfing、Loot Beams、Legendary Tooltips、Equipment Compare、Sound Physics Remastered 等视听工具；Epic Knights、Spartan Weaponry、Epic Fight × Spartan、Celestisynth、Aquamirae、Alshanex's Familiars（含 FamiliarsLib）、Weapon Leveling 等战斗与魔法生态；The Aether、Aether: Redux、Deep Aether、Aether Villages、Deeper and Darker 两个新维度；Pufferfish's Skills、Relics、More Relics、Reliquified Artifacts、Bountiful 三条辅助成长线；以及 Terralith、When Dungeons Arise、Dungeons Enhanced、Towns and Towers、Structory、YUNG 六个重制结构。
+本版本内置 **120 个 jar + 2 个可选光影**。相比 v2.0 新增了 Shoulder Surfing、Loot Beams: Refork、Legendary Tooltips、Equipment Compare、Sound Physics Remastered 等视听工具；Epic Knights、Spartan Weaponry、Epic Fight × Spartan、Celestisynth、Aquamirae、Alshanex's Familiars（含 FamiliarsLib）、Weapon Leveling 等战斗与魔法生态；The Aether、Aether: Redux、Deep Aether、Aether Villages、Deeper and Darker 两个新维度；Pufferfish's Skills、Relics、More Relics、Reliquified Artifacts、Bountiful 三条辅助成长线；以及 Terralith、When Dungeons Arise、Dungeons Enhanced、Towns and Towers、Structory、YUNG 六个重制结构。
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### 1. 从 GitHub 仓库拉取并打包为 `.zip`
 
-仓库已内置全部 `118` 个模组 `.jar`、双光影、配置与任务书。拉取仓库后生成离线整合包：
+仓库已内置全部 `120` 个模组 `.jar`、双光影、配置与任务书。拉取仓库后生成离线整合包：
 
 ```powershell
 git clone https://github.com/Eohu/AshAndArcana.git
@@ -32,7 +32,7 @@ node scripts/build_full_zip.mjs
 
 1. 打开 PCL2（或 HMCL / BakaXL / CurseForge）。
 2. 将 **`Ash-and-Arcana-3.0.0.zip`** 直接拖入启动器窗口，不需要先手动解压。
-3. 压缩包内已有全部模组本体，启动器不需要逐个远程下载模组；只需安装 `1.20.1 + Forge 47.4.28` 核心。
+3. 压缩包内已有全部模组本体，启动器不需要逐个远程下载模组；只需安装 `1.20.1 + Forge 47.4.28` 核心（**推荐使用 Java 17 启动**）。
 4. v3.0 加入大规模地形、天境与彼岸维度；**建议新建存档**体验完整内容。
 
 > 注：v3.0 官方分发使用本项目生成的离线 `.zip`。仓库根目录的 `modrinth.index.json` 与旧 `.mrpack` 构建脚本属于 v2 遗留格式，不再作为官方分发方式维护。

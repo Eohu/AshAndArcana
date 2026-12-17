@@ -2,7 +2,7 @@
   "mc_version": "1.20.1",
   "loader": "forge",
   "forge_version": "47.4.28",
-  "total_count": 120,
+  "total_count": 122,
   "missing": [],
   "stillMissingModIds": [],
   "items": [
@@ -1848,21 +1848,85 @@
       "category": "qol",
       "is_dependency": false,
       "required_by": null,
-      "project_id": "QWTmZu53",
-      "slug": "loot-beams",
-      "title": "Loot Beams: Relooted!",
+      "project_id": "rp7ooqvq",
+      "slug": "loot-beams-refork",
+      "title": "Loot Beams: Refork",
       "client_side": "required",
       "server_side": "unsupported",
-      "version_id": "Tj2fhhuD",
-      "version_number": "1.20.1",
+      "version_id": "X6SxYqR0",
+      "version_number": "forge-1.20.1-3.2.10",
       "version_type": "release",
-      "filename": "lootbeams-1.20.1-1.2.2.jar",
+      "filename": "Loot Beams Refork-forge-1.20.1-3.2.10.jar",
       "folder": "mods",
-      "url": "https://cdn.modrinth.com/data/QWTmZu53/versions/Tj2fhhuD/lootbeams-1.20.1-1.2.2.jar",
-      "size": 179606,
+      "url": "https://cdn.modrinth.com/data/rp7ooqvq/versions/X6SxYqR0/Loot%20Beams%20Refork-forge-1.20.1-3.2.10.jar",
+      "size": 534454,
       "hashes": {
-        "sha512": "d83a154745f206d5837d703196ed664132c91cdbf865ebd8981d0315162683cdbf033e82dbe68eaf4dee48b8ea93e5586f0c918a453e6fd1a4c34dad27ff6605",
-        "sha1": "2e32454be3a099299a3256f5a2e9a5deac04b4cb"
+        "sha512": "787d85830d282a93ecf361406ef6197ff37847b8b84cbe34a694cea1acd59ccb394864951ac6f2abc1f8e94dede445925292608747b73d040660acdf0cae56d9",
+        "sha1": "11360e13b1b1df8af7799df901ee51b6e3091b97"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "6gKEW2ql",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Loot Beams: Refork",
+      "project_id": "6gKEW2ql",
+      "slug": "nirvana-library",
+      "title": "Nirvana Library",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "wzv9dD6L",
+      "version_number": "forge-1.20.1-2.2.0",
+      "version_type": "release",
+      "filename": "Nirvana Lib-forge-1.20.1-2.2.0.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/6gKEW2ql/versions/wzv9dD6L/Nirvana%20Lib-forge-1.20.1-2.2.0.jar",
+      "size": 1270905,
+      "hashes": {
+        "sha512": "e6f13c3ab9dbbd9d786df6bf02804e9a905900c3b3f8b907a25de8b594b78edbc1448afa7dce4f68457cbea3cc7af7fb5bc507896b04858c7607ded16d6b4f19",
+        "sha1": "e1956acfadbc0f8f2c2dfb433332714b4f4d57cf"
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "HIuqnQpi",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "hYykXjDp",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "category": "library",
+      "is_dependency": true,
+      "required_by": "Nirvana Library",
+      "project_id": "HIuqnQpi",
+      "slug": "common-network",
+      "title": "Common Network",
+      "client_side": "required",
+      "server_side": "required",
+      "version_id": "TkOARDQh",
+      "version_number": "1.0.6-1.20.1",
+      "version_type": "release",
+      "filename": "common-networking-forge-1.0.6-1.20.1.jar",
+      "folder": "mods",
+      "url": "https://cdn.modrinth.com/data/HIuqnQpi/versions/TkOARDQh/common-networking-forge-1.0.6-1.20.1.jar",
+      "size": 21680,
+      "hashes": {
+        "sha512": "91395315ec984af809036fd1ca39d98d0f0dca76a4a6f76876f0a818725965bba22c41f6fcb1fb5d4151c51eaa41e682f4eaae05c99ba1e210fc0ec4030a32a6",
+        "sha1": "68dae58372f8332d7b8596e908f85433c0e0cb0d"
       },
       "dependencies": []
     },
